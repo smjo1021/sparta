@@ -1,0 +1,1 @@
+{"name":"MR","rank":0,"size":1,"unix_us":"1795841937580227","tinit":"2026-11-27T23:58:57.227","mode":"fundamental","compression":false,"file_version":2}

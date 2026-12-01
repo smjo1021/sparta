@@ -1,0 +1,4 @@
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/downloads/cpp_dummy/build/CMakeFiles/solverdummy.dir
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/downloads/cpp_dummy/build/CMakeFiles/test.dir
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/downloads/cpp_dummy/build/CMakeFiles/edit_cache.dir
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/downloads/cpp_dummy/build/CMakeFiles/rebuild_cache.dir

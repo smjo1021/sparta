@@ -1,0 +1,23 @@
+Collecting pyprecice
+  Downloading pyprecice-3.5.0.tar.gz (212 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting numpy (from pyprecice)
+  Using cached numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting mpi4py (from pyprecice)
+  Using cached mpi4py-4.1.2-cp314-cp314-macosx_11_0_arm64.whl.metadata (16 kB)
+Using cached mpi4py-4.1.2-cp314-cp314-macosx_11_0_arm64.whl (1.4 MB)
+Using cached numpy-2.5.5-cp314-cp314-macosx_14_0_arm64.whl (5.5 MB)
+Building wheels for collected packages: pyprecice
+  Building wheel for pyprecice (pyproject.toml): started
+  Building wheel for pyprecice (pyproject.toml): finished with status 'done'
+  Created wheel for pyprecice: filename=pyprecice-3.5.0-cp314-cp314-macosx_26_0_arm64.whl size=115049 sha256=fa665cfbe4c1fdf13a25d75641a5758f90660eaf24fdd7b93c1733d43d1d1ea5
+  Stored in directory: /Users/ay807100/Library/Caches/pip/wheels/85/60/8e/017df8bcc5a3439a47687a6422e837b6ab5a4aebc1e8ab7cae
+Successfully built pyprecice
+Installing collected packages: numpy, mpi4py, pyprecice
+
+Successfully installed mpi4py-4.1.2 numpy-2.5.5 pyprecice-3.5.0

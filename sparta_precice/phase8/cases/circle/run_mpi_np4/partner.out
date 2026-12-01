@@ -1,0 +1,16 @@
+(0) 23:58:09 [m2n::M2NConfiguration]:183 in xmlTagCallback: [36mWARNING: ][0mpreCICE was compiled with OpenMPI and configured to use <m2n:mpi />, which can cause issues in connection build-up. Consider switching to sockets if you encounter problems. Ignore this warning if participants find each other and the simulation starts.
+(0) 23:58:09 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 23:58:09 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 23:58:09 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 23:58:09 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle/run_mpi_np4"
+(0) 23:58:09 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 23:58:09 [impl::ParticipantImpl]:211 in configure: [0mI am participant "MR"
+(0) 23:58:09 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 23:58:09 [com::MPISinglePortsCommunication]:167 in requestConnection: [31mERROR: [0mMPI_Open_port failed with message: MPI_ERR_INTERN: internal error
+Traceback (most recent call last):
+  File "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/partners/partner_radeq.py", line 37, in <module>
+    p.initialize()
+    ~~~~~~~~~~~~^^
+  File "cyprecice/cyprecice.pyx", line 119, in cyprecice.Participant.initialize
+RuntimeError: MPI_Open_port failed with message: MPI_ERR_INTERN: internal error
+(0) 23:58:09 [impl::ParticipantImpl]:167 in ~ParticipantImpl: [0mImplicitly finalizing in destructor

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Phase 7, D5 option (b): SPARTA FIRST, MR second, fixed window; Temperature exchange initialized by MR. serial-implicit, IQN-ILS on Temperature -->
+<precice-configuration>
+  <log><sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" /></log>
+  <data:scalar name="HeatFlux" />
+  <data:scalar name="Temperature" />
+  <mesh name="SPARTA-Mesh" dimensions="2"><use-data name="HeatFlux" /><use-data name="Temperature" /></mesh>
+  <mesh name="MR-Mesh" dimensions="2"><use-data name="HeatFlux" /><use-data name="Temperature" /></mesh>
+  <participant name="SPARTA">
+    <provide-mesh name="SPARTA-Mesh" />
+    <write-data name="HeatFlux" mesh="SPARTA-Mesh" />
+    <read-data name="Temperature" mesh="SPARTA-Mesh" />
+  </participant>
+  <participant name="MR">
+    <provide-mesh name="MR-Mesh" />
+    <receive-mesh name="SPARTA-Mesh" from="SPARTA" />
+    <mapping:nearest-neighbor direction="read" from="SPARTA-Mesh" to="MR-Mesh" constraint="consistent" />
+    <mapping:nearest-neighbor direction="write" from="MR-Mesh" to="SPARTA-Mesh" constraint="consistent" />
+    <read-data name="HeatFlux" mesh="MR-Mesh" />
+    <write-data name="Temperature" mesh="MR-Mesh" />
+  </participant>
+  <m2n:sockets acceptor="MR" connector="SPARTA" exchange-directory="." />
+  <coupling-scheme:serial-implicit>
+    <participants first="SPARTA" second="MR" />
+    <max-time-windows value="8" />
+    <time-window-size value="1.0" />
+    <max-iterations value="10" />
+    <exchange data="HeatFlux" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="Temperature" mesh="SPARTA-Mesh" from="MR" to="SPARTA" initialize="true" />
+    <relative-convergence-measure limit="0.15" data="Temperature" mesh="SPARTA-Mesh" />
+    <acceleration:IQN-ILS>
+      <data name="Temperature" mesh="SPARTA-Mesh" />
+      <initial-relaxation value="0.5" />
+      <max-used-iterations value="20" />
+      <time-windows-reused value="2" />
+      <filter type="QR2" limit="0.15" />
+    </acceleration:IQN-ILS>
+  </coupling-scheme:serial-implicit>
+</precice-configuration>

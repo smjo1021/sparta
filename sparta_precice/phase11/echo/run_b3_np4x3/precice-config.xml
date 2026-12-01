@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Phase 11 Test B: echo patterns both ways between two parallel SPARTA participants; parallel-explicit, 4 windows -->
+<precice-configuration>
+  <log><sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" /></log>
+  <data:scalar name="TagA" /><data:scalar name="TagB" />
+  <data:vector name="CxyA" /><data:vector name="CxyB" />
+  <data:scalar name="FluxA" /><data:scalar name="FluxB" />
+  <mesh name="Mesh-A" dimensions="2"><use-data name="TagA" /><use-data name="TagB" /><use-data name="CxyA" /><use-data name="CxyB" /><use-data name="FluxA" /><use-data name="FluxB" /></mesh>
+  <mesh name="Mesh-B" dimensions="2"><use-data name="TagA" /><use-data name="TagB" /><use-data name="CxyA" /><use-data name="CxyB" /><use-data name="FluxA" /><use-data name="FluxB" /></mesh>
+  <participant name="SPARTA-A">
+    <provide-mesh name="Mesh-A" />
+    <receive-mesh name="Mesh-B" from="SPARTA-B" />
+    <mapping:nearest-neighbor direction="read" from="Mesh-B" to="Mesh-A" constraint="consistent" />
+    <write-data name="TagA" mesh="Mesh-A" /><write-data name="CxyA" mesh="Mesh-A" /><write-data name="FluxA" mesh="Mesh-A" />
+    <read-data name="TagB" mesh="Mesh-A" /><read-data name="CxyB" mesh="Mesh-A" /><read-data name="FluxB" mesh="Mesh-A" />
+  </participant>
+  <participant name="SPARTA-B">
+    <provide-mesh name="Mesh-B" />
+    <receive-mesh name="Mesh-A" from="SPARTA-A" />
+    <mapping:nearest-neighbor direction="read" from="Mesh-A" to="Mesh-B" constraint="consistent" />
+    <write-data name="TagB" mesh="Mesh-B" /><write-data name="CxyB" mesh="Mesh-B" /><write-data name="FluxB" mesh="Mesh-B" />
+    <read-data name="TagA" mesh="Mesh-B" /><read-data name="CxyA" mesh="Mesh-B" /><read-data name="FluxA" mesh="Mesh-B" />
+  </participant>
+  <m2n:sockets acceptor="SPARTA-A" connector="SPARTA-B" exchange-directory="." />
+  <coupling-scheme:parallel-explicit>
+    <participants first="SPARTA-A" second="SPARTA-B" />
+    <max-time-windows value="4" />
+    <time-window-size value="1.0" />
+    <exchange data="TagA" mesh="Mesh-A" from="SPARTA-A" to="SPARTA-B" />
+    <exchange data="CxyA" mesh="Mesh-A" from="SPARTA-A" to="SPARTA-B" />
+    <exchange data="FluxA" mesh="Mesh-A" from="SPARTA-A" to="SPARTA-B" />
+    <exchange data="TagB" mesh="Mesh-B" from="SPARTA-B" to="SPARTA-A" />
+    <exchange data="CxyB" mesh="Mesh-B" from="SPARTA-B" to="SPARTA-A" />
+    <exchange data="FluxB" mesh="Mesh-B" from="SPARTA-B" to="SPARTA-A" />
+  </coupling-scheme:parallel-explicit>
+</precice-configuration>

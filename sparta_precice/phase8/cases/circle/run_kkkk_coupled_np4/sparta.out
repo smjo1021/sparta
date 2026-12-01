@@ -1,0 +1,214 @@
+SPARTA (27 Aug 2026)
+KOKKOS mode is enabled (/Users/ay807100/Documents/Codebase/sparta_new/sparta/src/KOKKOS/kokkos.cpp:50)
+  requested 0 GPU(s) per node
+  requested 1 thread(s) per MPI task
+Running on 4 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.000167 secs
+  create/ghost percent = 64.6707 35.3293
+Reading surface file ...
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541063193294 0.303541063193294 = cell-wise and global flow volume
+  CPU time = 0.000332 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 55.4217 12.9518 1.80723 23.494 6.3253 17.4699 0
+  surf2grid time = 7.8e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 39.7436 17.9487 8.97436 7.69231 6.41026 12.8205
+(0) 00:04:49 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 00:04:49 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 00:04:49 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 00:04:49 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle/run_kkkk_coupled_np4"
+(0) 00:04:49 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 00:04:49 [impl::ParticipantImpl]:211 in configure: [0mI am participant "SPARTA"
+(3) 00:04:49 [com::Communication]:34 in connectIntraComm: [0mConnecting Secondary rank #2 to Primary rank
+(0) 00:04:49 [com::Communication]:28 in connectIntraComm: [0mConnecting Primary rank to 3 Secondary ranks
+(2) 00:04:49 [com::Communication]:34 in connectIntraComm: [0mConnecting Secondary rank #1 to Primary rank
+(1) 00:04:49 [com::Communication]:34 in connectIntraComm: [0mConnecting Secondary rank #0 to Primary rank
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE_FEATURE_MPI_COMMUNICATION=Y;PRECICE_FEATURE_PETSC_MAPPING=Y;PRECICE_FEATURE_GINKGO_MAPPING=Y;PRECICE_FEATURE_PYTHON_ACTIONS=Y;PRECICE_BINDINGS_C=Y;PRECICE_BINDINGS_FORTRAN=Y;CXX=AppleClang;CXXFLAGS= -O3 -DNDEBUG;LDFLAGS=
+Creating particles ...
+Created 18416 particles
+  CPU time = 0.000269 secs
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+(0) 00:04:49 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(2) 00:04:49 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(3) 00:04:49 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(1) 00:04:49 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(2) 00:04:49 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(2) 00:04:49 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(2) 00:04:49 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(1) 00:04:49 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(1) 00:04:49 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(1) 00:04:49 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(3) 00:04:49 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(3) 00:04:49 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(3) 00:04:49 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(0) 00:04:49 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 00:04:49 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 00:04:49 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(2) 00:04:49 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(3) 00:04:49 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(1) 00:04:49 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(1) 00:04:49 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(0) 00:04:49 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(2) 00:04:49 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(2) 00:04:49 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(3) 00:04:49 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(3) 00:04:49 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(1) 00:04:49 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 00:04:49 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(0) 00:04:49 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 00:04:49 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(1) 00:04:49 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(2) 00:04:49 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(3) 00:04:49 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(1) 00:04:49 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(2) 00:04:49 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(3) 00:04:49 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 00:04:49 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Memory usage per proc in Mbytes:
+  particles (ave,min,max) = 1.56269 1.56269 1.56269
+  grid      (ave,min,max) = 1.51537 1.51532 1.51546
+  surf      (ave,min,max) = 0.101849 0.101845 0.101852
+  modify    (ave,min,max) = 0.0224113 0.0209274 0.0238953
+  total     (ave,min,max) = 3.20232 3.20084 3.20375
+Step CPU Np Natt Ncoll Nscoll Ngrid Maxlevel 
+       0 0    18416        0        0        0      450        1 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 8), t 1, Dt 1, max-dt 1
+     250 0.026405999999999985    18101      136       85       15     1596        2 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 8), t 2, Dt 1, max-dt 1
+     500 0.057055999999999996    18651      169      120        8     2028        3 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 8), t 3, Dt 1, max-dt 1
+     750 0.084251999999999994    20502      200      133       13     2301        4 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 8), t 4, Dt 1, max-dt 1
+    1000 0.115118    21949        1        1       13     2595        5 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 8), t 5, Dt 1, max-dt 1
+    1250 0.14810000000000001    22933      278      213       11     3033        6 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 8), t 6, Dt 1, max-dt 1
+    1500 0.18309900000000001    23793      289      225       11     3279        7 
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 8), t 7, Dt 1, max-dt 1
+    1750 0.22036699999999998    24574      315      226       14     3522        8 
+(1) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(1) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+(0) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+(0) 00:04:49 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+(2) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(2) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+(2) 00:04:49 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+(3) 00:04:49 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(3) 00:04:49 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+(3) 00:04:49 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+(1) 00:04:49 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+Fix precice: coupling finished at step 2000, stopping run
+    2000 0.25754499999999997    25137        0        0        9     3570        8 
+Loop time of 0.257556 on 4 procs for 2000 steps with 25137 particles
+Performance: 7765.302 timesteps/s, 195.196 Mparticle-step/s
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Move    | 0.089481   | 0.1005     | 0.11377    |   3.0 | 39.02
+Coll    | 0.010255   | 0.015481   | 0.026756   |   5.3 |  6.01
+Sort    | 0.010313   | 0.010943   | 0.011837   |   0.6 |  4.25
+Comm    | 0.004949   | 0.0054897  | 0.00577    |   0.4 |  2.13
+Modify  | 0.079815   | 0.087961   | 0.094079   |   1.8 | 34.15
+Output  | 0.000312   | 0.000423   | 0.000488   |   0.0 |  0.16
+MPI Sync| 0.004328   | 0.035975   | 0.061471   |  11.3 | 13.97
+Other   |            | 0.0007853  |            |       |  0.30
+
+Particle moves    = 43095885 (43.1M)
+Cells touched     = 46150529 (46.2M)
+Particle comms    = 80231 (80.2K)
+Boundary collides = 6359 (6.36K)
+Boundary exits    = 37981 (38K)
+SurfColl checks   = 2768842 (2.77M)
+SurfColl occurs   = 27560 (27.6K)
+Surf reactions    = 0 (0K)
+Collide attempts  = 435434 (0.435M)
+Collide occurs    = 317403 (0.317M)
+Gas reactions     = 0 (0K)
+Particles stuck   = 0
+Axisymm bad moves = 0
+
+Particle-moves/CPUsec/proc: 4.18316e+07
+Particle-moves/step: 21547.9
+Cell-touches/particle/step: 1.07088
+Particle comm iterations/step: 1
+Particle fraction communicated: 0.00186169
+Particle fraction colliding with boundary: 0.000147555
+Particle fraction exiting boundary: 0.000881314
+Surface-checks/particle/step: 0.0642484
+Surface-collisions/particle/step: 0.000639504
+Surface-reactions/particle/step: 0
+Collision-attempts/particle/step: 0.0101038
+Collisions/particle/step: 0.00736504
+Gas-reactions/particle/step: 0
+
+Particles: 6284.25 ave 6757 max 5943 min
+Histogram: 1 1 0 0 1 0 0 0 0 1
+Cells:     892.5 ave 1937 max 401 min
+Histogram: 2 0 1 0 0 0 0 0 0 1
+GhostCell: 180.5 ave 294 max 28 min
+Histogram: 1 0 0 0 1 0 0 0 1 1
+EmptyCell: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+Surfs:     50 ave 50 max 50 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+GhostSurf: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0

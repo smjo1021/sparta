@@ -1,0 +1,502 @@
+(0) 01:11:31 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 01:11:31 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 01:11:31 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 01:11:31 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase7/runs/thin-explicit-seed1_np1"
+(0) 01:11:31 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 01:11:31 [impl::ParticipantImpl]:211 in configure: [0mI am participant "MR"
+(0) 01:11:31 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 01:11:31 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 01:11:31 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 01:11:31 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh MR-Mesh
+(0) 01:11:31 [partition::ReceivedPartition]:69 in communicate: [0mReceive global mesh SPARTA-Mesh
+(0) 01:11:31 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 01:11:31 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 01:11:31 [impl::ParticipantImpl]:1635 in computeMappings: [0mComputing "nearest-neighbor" mapping from mesh "MR-Mesh" to mesh "SPARTA-Mesh" in "write" direction.
+(0) 01:11:31 [mapping::NearestNeighborMapping]:80 in computeMapping: [0mMapping distance min:0 max:0 avg: 0 var: 0 cnt: 50
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=0 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:31 [impl::ParticipantImpl]:1635 in computeMappings: [0mComputing "nearest-neighbor" mapping from mesh "SPARTA-Mesh" to mesh "MR-Mesh" in "read" direction.
+(0) 01:11:31 [mapping::NearestNeighborMapping]:80 in computeMapping: [0mMapping distance min:0 max:0 avg: 0 var: 0 cnt: 50
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:31 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 120), t 0, Dt 1, max-dt 1
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:31 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:31 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 120), t 1, Dt 1, max-dt 1
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:31 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:31 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 120), t 2, Dt 1, max-dt 1
+(0) 01:11:31 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 120), t 3, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 120), t 4, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 120), t 5, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 120), t 6, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 120), t 7, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=9 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 9 (max: 120), t 8, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=9 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=10 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 10 (max: 120), t 9, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=10 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=11 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 11 (max: 120), t 10, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=11 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=12 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 12 (max: 120), t 11, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=12 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:32 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=13 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:32 [impl::ParticipantImpl]:458 in advance: [0mtime-window 13 (max: 120), t 12, Dt 1, max-dt 1
+(0) 01:11:32 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=13 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=14 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 14 (max: 120), t 13, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=14 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=15 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 15 (max: 120), t 14, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=15 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=16 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 16 (max: 120), t 15, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=16 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=17 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 17 (max: 120), t 16, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=17 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=18 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 18 (max: 120), t 17, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=18 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=19 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 19 (max: 120), t 18, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=19 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=20 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 20 (max: 120), t 19, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=20 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=21 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 21 (max: 120), t 20, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=21 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:33 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=22 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:33 [impl::ParticipantImpl]:458 in advance: [0mtime-window 22 (max: 120), t 21, Dt 1, max-dt 1
+(0) 01:11:33 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=22 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=23 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 23 (max: 120), t 22, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=23 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=24 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 24 (max: 120), t 23, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=24 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=25 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 25 (max: 120), t 24, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=25 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=26 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 26 (max: 120), t 25, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=26 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=27 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 27 (max: 120), t 26, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=27 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=28 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 28 (max: 120), t 27, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=28 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=29 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 29 (max: 120), t 28, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=29 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=30 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 30 (max: 120), t 29, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=30 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:34 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=31 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:34 [impl::ParticipantImpl]:458 in advance: [0mtime-window 31 (max: 120), t 30, Dt 1, max-dt 1
+(0) 01:11:34 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=31 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=32 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 32 (max: 120), t 31, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=32 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=33 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 33 (max: 120), t 32, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=33 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=34 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 34 (max: 120), t 33, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=34 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=35 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 35 (max: 120), t 34, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=35 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=36 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 36 (max: 120), t 35, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=36 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=37 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 37 (max: 120), t 36, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=37 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=38 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 38 (max: 120), t 37, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=38 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=39 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 39 (max: 120), t 38, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=39 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=40 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 40 (max: 120), t 39, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=40 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:35 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=41 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:35 [impl::ParticipantImpl]:458 in advance: [0mtime-window 41 (max: 120), t 40, Dt 1, max-dt 1
+(0) 01:11:35 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=41 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=42 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 42 (max: 120), t 41, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=42 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=43 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 43 (max: 120), t 42, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=43 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=44 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 44 (max: 120), t 43, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=44 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=45 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 45 (max: 120), t 44, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=45 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=46 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 46 (max: 120), t 45, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=46 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=47 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 47 (max: 120), t 46, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=47 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=48 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 48 (max: 120), t 47, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=48 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=49 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 49 (max: 120), t 48, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=49 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:36 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=50 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:36 [impl::ParticipantImpl]:458 in advance: [0mtime-window 50 (max: 120), t 49, Dt 1, max-dt 1
+(0) 01:11:36 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=50 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=51 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 51 (max: 120), t 50, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=51 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=52 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 52 (max: 120), t 51, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=52 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=53 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 53 (max: 120), t 52, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=53 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=54 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 54 (max: 120), t 53, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=54 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=55 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 55 (max: 120), t 54, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=55 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=56 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 56 (max: 120), t 55, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=56 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=57 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 57 (max: 120), t 56, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=57 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=58 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 58 (max: 120), t 57, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=58 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:37 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=59 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:37 [impl::ParticipantImpl]:458 in advance: [0mtime-window 59 (max: 120), t 58, Dt 1, max-dt 1
+(0) 01:11:37 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=59 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=60 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 60 (max: 120), t 59, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=60 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=61 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 61 (max: 120), t 60, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=61 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=62 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 62 (max: 120), t 61, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=62 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=63 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 63 (max: 120), t 62, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=63 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=64 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 64 (max: 120), t 63, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=64 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=65 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 65 (max: 120), t 64, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=65 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=66 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 66 (max: 120), t 65, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=66 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=67 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 67 (max: 120), t 66, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=67 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=68 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 68 (max: 120), t 67, Dt 1, max-dt 1
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=68 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:38 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:38 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=69 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:38 [impl::ParticipantImpl]:458 in advance: [0mtime-window 69 (max: 120), t 68, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=69 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=70 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 70 (max: 120), t 69, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=70 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=71 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 71 (max: 120), t 70, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=71 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=72 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 72 (max: 120), t 71, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=72 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=73 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 73 (max: 120), t 72, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=73 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=74 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 74 (max: 120), t 73, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=74 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=75 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 75 (max: 120), t 74, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=75 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=76 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 76 (max: 120), t 75, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=76 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=77 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 77 (max: 120), t 76, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=77 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:39 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=78 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:39 [impl::ParticipantImpl]:458 in advance: [0mtime-window 78 (max: 120), t 77, Dt 1, max-dt 1
+(0) 01:11:39 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=78 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=79 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 79 (max: 120), t 78, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=79 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=80 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 80 (max: 120), t 79, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=80 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=81 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 81 (max: 120), t 80, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=81 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=82 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 82 (max: 120), t 81, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=82 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=83 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 83 (max: 120), t 82, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=83 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=84 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 84 (max: 120), t 83, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=84 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=85 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 85 (max: 120), t 84, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=85 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=86 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 86 (max: 120), t 85, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=86 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:40 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=87 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:40 [impl::ParticipantImpl]:458 in advance: [0mtime-window 87 (max: 120), t 86, Dt 1, max-dt 1
+(0) 01:11:40 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=87 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=88 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 88 (max: 120), t 87, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=88 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=89 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 89 (max: 120), t 88, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=89 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=90 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 90 (max: 120), t 89, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=90 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=91 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 91 (max: 120), t 90, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=91 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=92 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 92 (max: 120), t 91, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=92 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=93 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 93 (max: 120), t 92, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=93 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=94 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 94 (max: 120), t 93, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=94 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=95 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 95 (max: 120), t 94, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=95 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:41 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=96 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:41 [impl::ParticipantImpl]:458 in advance: [0mtime-window 96 (max: 120), t 95, Dt 1, max-dt 1
+(0) 01:11:41 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=96 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=97 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 97 (max: 120), t 96, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=97 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=98 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 98 (max: 120), t 97, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=98 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=99 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 99 (max: 120), t 98, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=99 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=100 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 100 (max: 120), t 99, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=100 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=101 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 101 (max: 120), t 100, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=101 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=102 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 102 (max: 120), t 101, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=102 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=103 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 103 (max: 120), t 102, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=103 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=104 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 104 (max: 120), t 103, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=104 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=105 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 105 (max: 120), t 104, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=105 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:42 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=106 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:42 [impl::ParticipantImpl]:458 in advance: [0mtime-window 106 (max: 120), t 105, Dt 1, max-dt 1
+(0) 01:11:42 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=106 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=107 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 107 (max: 120), t 106, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=107 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=108 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 108 (max: 120), t 107, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=108 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=109 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 109 (max: 120), t 108, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=109 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=110 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 110 (max: 120), t 109, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=110 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=111 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 111 (max: 120), t 110, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=111 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=112 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 112 (max: 120), t 111, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=112 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=113 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 113 (max: 120), t 112, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=113 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=114 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 114 (max: 120), t 113, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=114 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:43 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=115 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:43 [impl::ParticipantImpl]:458 in advance: [0mtime-window 115 (max: 120), t 114, Dt 1, max-dt 1
+(0) 01:11:43 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=115 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=116 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mtime-window 116 (max: 120), t 115, Dt 1, max-dt 1
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=116 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=117 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mtime-window 117 (max: 120), t 116, Dt 1, max-dt 1
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=117 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=118 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mtime-window 118 (max: 120), t 117, Dt 1, max-dt 1
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=118 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=119 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mtime-window 119 (max: 120), t 118, Dt 1, max-dt 1
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=119 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=120 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mtime-window 120 (max: 120), t 119, Dt 1, max-dt 1
+(0) 01:11:44 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=120 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:11:44 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:11:44 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 120, final time: 120
+(0) 01:11:44 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+PARTNER: finished after 120 windows (substeps per window: 1075)

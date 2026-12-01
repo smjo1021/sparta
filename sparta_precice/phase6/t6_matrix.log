@@ -1,0 +1,37 @@
+=================== circle np=4
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase6/cases/circle in=in.native np=4 tag=native exit=0
+Loop time of 0.245482 on 4 procs for 2000 steps with 25113 particles
+coupled np=4 sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 0.24213 on 4 procs for 2000 steps with 25113 particles
+PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+last block (step 2000) attribute col(s) not compared: native ['681.37288439515862'], coupled ['690.18891739036781'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+fix adapt lines in input: 1
+=================== sphere np=1
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase6/cases/sphere in=in.native np=1 tag=native exit=0
+Loop time of 7.33834 on 1 procs for 2000 steps with 28975 particles
+coupled np=1 sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 7.48821 on 1 procs for 2000 steps with 28975 particles
+PARTNER: finished after 8 windows
+dump columns compared: 5100 values, identical
+last block (step 2000) attribute col(s) not compared: native ['778.23003971613537'], coupled ['779.03973675142504'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+fix adapt lines in input: 1
+=================== sphere np=4
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase6/cases/sphere in=in.native np=4 tag=native exit=0
+Loop time of 2.55875 on 4 procs for 2000 steps with 28825 particles
+coupled np=4 sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 2.51991 on 4 procs for 2000 steps with 28825 particles
+PARTNER: finished after 8 windows
+dump columns compared: 5100 values, identical
+last block (step 2000) attribute col(s) not compared: native ['611.90699198516995'], coupled ['612.90568060892133'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+fix adapt lines in input: 1
+T6 MATRIX FAIL=0

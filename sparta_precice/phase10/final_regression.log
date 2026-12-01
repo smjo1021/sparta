@@ -1,0 +1,68 @@
+=================== T2.2 package binary, fix unused, 5 baseline cases x {1,4} ranks
+adjust_circle np1: OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+adjust_circle np4: OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+adjust_sphere np1: OK: 9 blocks, 2700 rows compared, max |diff| = 0.000e+00
+adjust_sphere np4: OK: 9 blocks, 2700 rows compared, max |diff| = 0.000e+00
+custom_file np1: OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+custom_file np4: OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+emit_surf np1: OK: 4 blocks, 200 rows compared, max |diff| = 0.000e+00
+emit_surf np4: OK: 4 blocks, 200 rows compared, max |diff| = 0.000e+00
+sphere_dist np1: OK: 5 blocks, 6000 rows compared, max |diff| = 0.000e+00
+sphere_dist np4: OK: 5 blocks, 6000 rows compared, max |diff| = 0.000e+00
+=================== T5.1 temperature read path vs native file path (np 1,4)
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 1300 values, identical
+stats rows identical: 21 rows
+T5 RESULT: PASS
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 1300 values, identical
+stats rows identical: 21 rows
+T5 RESULT: PASS
+=================== T5.2 emission read path vs native (np 1,4)
+sparta_exit=0 3 windows; PARTNER: finished after 3 windows
+dump columns compared: 1350 values, identical
+stats rows identical: 4 rows
+T5 RESULT: PASS
+sparta_exit=0 3 windows; PARTNER: finished after 3 windows
+dump columns compared: 1350 values, identical
+stats rows identical: 4 rows
+T5 RESULT: PASS
+=================== T6 closed loop vs native fix surf/temp: circle np1, np4; sphere np4 (MR-first explicit layout)
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 5100 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T7.0 SPARTA-first explicit vs native (np 1)
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T7.2 implicit Aitken tol 0.15 (np 1): converges every window
+sparta_exit=0 10 windows; PARTNER: finished after 8 windows
+windows 8 converged 8 iterations 10
+=================== T8.1 fix balance circle np4; T8.2 distributed sphere + balance np4 (ownership check live)
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 5100 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T9.1 C++ partner, circle np4
+sparta_exit=0 8 windows; PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== shipped example, implicit config, np 4 (runs to completion, every window converged)
+sparta_exit=0 10 advances; partner_radeq: done
+windows 8 converged 8 iterations 10
+FINAL REGRESSION FAIL=0

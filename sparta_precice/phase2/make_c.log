@@ -1,0 +1,1130 @@
+Installing package precice
+yes-precice exit=0
+# Settings for libraries used by specific SPARTA packages
+# this file is auto-edited when those packages are included/excluded
+
+PKG_INC =   -DSPARTA_PRECICE -std=c++17 
+PKG_PATH =  
+PKG_LIB =   
+PKG_CPP_DEPENDS = 
+PKG_LINK_DEPENDS = 
+
+PKG_SYSINC =  $(precice_SYSINC) 
+PKG_SYSLIB =  $(precice_SYSLIB) 
+PKG_SYSPATH = 
+Makefile:110: adapt_grid.d: No such file or directory
+Makefile:110: balance_grid.d: No such file or directory
+Makefile:110: collide.d: No such file or directory
+Makefile:110: collide_vss.d: No such file or directory
+Makefile:110: comm.d: No such file or directory
+Makefile:110: compute.d: No such file or directory
+Makefile:110: compute_boundary.d: No such file or directory
+Makefile:110: compute_count.d: No such file or directory
+Makefile:110: compute_distsurf_grid.d: No such file or directory
+Makefile:110: compute_dt_grid.d: No such file or directory
+Makefile:110: compute_eflux_grid.d: No such file or directory
+Makefile:110: compute_gas_collision_grid.d: No such file or directory
+Makefile:110: compute_gas_collision_tally.d: No such file or directory
+Makefile:110: compute_gas_reaction_grid.d: No such file or directory
+Makefile:110: compute_gas_reaction_tally.d: No such file or directory
+Makefile:110: compute_grid.d: No such file or directory
+Makefile:110: compute_isurf_grid.d: No such file or directory
+Makefile:110: compute_ke_particle.d: No such file or directory
+Makefile:110: compute_lambda_grid.d: No such file or directory
+Makefile:110: compute_pflux_grid.d: No such file or directory
+Makefile:110: compute_property_grid.d: No such file or directory
+Makefile:110: compute_property_surf.d: No such file or directory
+Makefile:110: compute_react_boundary.d: No such file or directory
+Makefile:110: compute_react_isurf_grid.d: No such file or directory
+Makefile:110: compute_react_surf.d: No such file or directory
+Makefile:110: compute_reduce.d: No such file or directory
+Makefile:110: compute_sonine_grid.d: No such file or directory
+Makefile:110: compute_surf.d: No such file or directory
+Makefile:110: compute_surf_collision_tally.d: No such file or directory
+Makefile:110: compute_surf_reaction_tally.d: No such file or directory
+Makefile:110: compute_temp.d: No such file or directory
+Makefile:110: compute_thermal_grid.d: No such file or directory
+Makefile:110: compute_tvib_grid.d: No such file or directory
+Makefile:110: create_box.d: No such file or directory
+Makefile:110: create_grid.d: No such file or directory
+Makefile:110: create_isurf.d: No such file or directory
+Makefile:110: create_particles.d: No such file or directory
+Makefile:110: custom.d: No such file or directory
+Makefile:110: cut2d.d: No such file or directory
+Makefile:110: cut3d.d: No such file or directory
+Makefile:110: domain.d: No such file or directory
+Makefile:110: dump.d: No such file or directory
+Makefile:110: dump_grid.d: No such file or directory
+Makefile:110: dump_image.d: No such file or directory
+Makefile:110: dump_movie.d: No such file or directory
+Makefile:110: dump_particle.d: No such file or directory
+Makefile:110: dump_surf.d: No such file or directory
+Makefile:110: dump_tally.d: No such file or directory
+Makefile:110: error.d: No such file or directory
+Makefile:110: finish.d: No such file or directory
+Makefile:110: fix.d: No such file or directory
+Makefile:110: fix_ablate.d: No such file or directory
+Makefile:110: fix_ablate_multi_inner.d: No such file or directory
+Makefile:110: fix_adapt.d: No such file or directory
+Makefile:110: fix_ambipolar.d: No such file or directory
+Makefile:110: fix_ave_grid.d: No such file or directory
+Makefile:110: fix_ave_histo.d: No such file or directory
+Makefile:110: fix_ave_histo_weight.d: No such file or directory
+Makefile:110: fix_ave_surf.d: No such file or directory
+Makefile:110: fix_ave_time.d: No such file or directory
+Makefile:110: fix_balance.d: No such file or directory
+Makefile:110: fix_controller.d: No such file or directory
+Makefile:110: fix_custom.d: No such file or directory
+Makefile:110: fix_dt_reset.d: No such file or directory
+Makefile:110: fix_emit.d: No such file or directory
+Makefile:110: fix_emit_face.d: No such file or directory
+Makefile:110: fix_emit_face_file.d: No such file or directory
+Makefile:110: fix_emit_surf.d: No such file or directory
+Makefile:110: fix_field_grid.d: No such file or directory
+Makefile:110: fix_field_particle.d: No such file or directory
+Makefile:110: fix_grid_check.d: No such file or directory
+Makefile:110: fix_halt.d: No such file or directory
+Makefile:110: fix_move_surf.d: No such file or directory
+Makefile:110: fix_precice.d: No such file or directory
+Makefile:110: fix_print.d: No such file or directory
+Makefile:110: fix_surf_temp.d: No such file or directory
+Makefile:110: fix_temp_global_rescale.d: No such file or directory
+Makefile:110: fix_temp_rescale.d: No such file or directory
+Makefile:110: fix_vibmode.d: No such file or directory
+Makefile:110: geometry.d: No such file or directory
+Makefile:110: grid.d: No such file or directory
+Makefile:110: grid_adapt.d: No such file or directory
+Makefile:110: grid_collate.d: No such file or directory
+Makefile:110: grid_comm.d: No such file or directory
+Makefile:110: grid_custom.d: No such file or directory
+Makefile:110: grid_id.d: No such file or directory
+Makefile:110: grid_surf.d: No such file or directory
+Makefile:110: hashlittle.d: No such file or directory
+Makefile:110: image.d: No such file or directory
+Makefile:110: input.d: No such file or directory
+Makefile:110: irregular.d: No such file or directory
+Makefile:110: library.d: No such file or directory
+Makefile:110: main.d: No such file or directory
+Makefile:110: marching_cubes.d: No such file or directory
+Makefile:110: marching_squares.d: No such file or directory
+Makefile:110: math_eigen.d: No such file or directory
+Makefile:110: math_extra.d: No such file or directory
+Makefile:110: memory.d: No such file or directory
+Makefile:110: mixture.d: No such file or directory
+Makefile:110: modify.d: No such file or directory
+Makefile:110: move_surf.d: No such file or directory
+Makefile:110: output.d: No such file or directory
+Makefile:110: particle.d: No such file or directory
+Makefile:110: particle_custom.d: No such file or directory
+Makefile:110: random_knuth.d: No such file or directory
+Makefile:110: random_mars.d: No such file or directory
+Makefile:110: rcb.d: No such file or directory
+Makefile:110: react.d: No such file or directory
+Makefile:110: react_bird.d: No such file or directory
+Makefile:110: react_qk.d: No such file or directory
+Makefile:110: react_tce.d: No such file or directory
+Makefile:110: react_tce_qk.d: No such file or directory
+Makefile:110: read_grid.d: No such file or directory
+Makefile:110: read_isurf.d: No such file or directory
+Makefile:110: read_particles.d: No such file or directory
+Makefile:110: read_restart.d: No such file or directory
+Makefile:110: read_surf.d: No such file or directory
+Makefile:110: region.d: No such file or directory
+Makefile:110: region_block.d: No such file or directory
+Makefile:110: region_cylinder.d: No such file or directory
+Makefile:110: region_intersect.d: No such file or directory
+Makefile:110: region_plane.d: No such file or directory
+Makefile:110: region_sphere.d: No such file or directory
+Makefile:110: region_union.d: No such file or directory
+Makefile:110: remove_surf.d: No such file or directory
+Makefile:110: run.d: No such file or directory
+Makefile:110: scale_particles.d: No such file or directory
+Makefile:110: spapython.d: No such file or directory
+Makefile:110: sparta.d: No such file or directory
+Makefile:110: stats.d: No such file or directory
+Makefile:110: surf.d: No such file or directory
+Makefile:110: surf_collate.d: No such file or directory
+Makefile:110: surf_collide.d: No such file or directory
+Makefile:110: surf_collide_adiabatic.d: No such file or directory
+Makefile:110: surf_collide_cll.d: No such file or directory
+Makefile:110: surf_collide_diffuse.d: No such file or directory
+Makefile:110: surf_collide_impulsive.d: No such file or directory
+Makefile:110: surf_collide_piston.d: No such file or directory
+Makefile:110: surf_collide_specular.d: No such file or directory
+Makefile:110: surf_collide_td.d: No such file or directory
+Makefile:110: surf_collide_transparent.d: No such file or directory
+Makefile:110: surf_collide_vanish.d: No such file or directory
+Makefile:110: surf_comm.d: No such file or directory
+Makefile:110: surf_custom.d: No such file or directory
+Makefile:110: surf_react.d: No such file or directory
+Makefile:110: surf_react_adsorb.d: No such file or directory
+Makefile:110: surf_react_global.d: No such file or directory
+Makefile:110: surf_react_prob.d: No such file or directory
+Makefile:110: timer.d: No such file or directory
+Makefile:110: universe.d: No such file or directory
+Makefile:110: update.d: No such file or directory
+Makefile:110: utils.d: No such file or directory
+Makefile:110: variable.d: No such file or directory
+Makefile:110: write_grid.d: No such file or directory
+Makefile:110: write_isurf.d: No such file or directory
+Makefile:110: write_restart.d: No such file or directory
+Makefile:110: write_surf.d: No such file or directory
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../write_surf.cpp > write_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../write_restart.cpp > write_restart.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../write_isurf.cpp > write_isurf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../write_grid.cpp > write_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../variable.cpp > variable.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../utils.cpp > utils.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../update.cpp > update.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../universe.cpp > universe.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../timer.cpp > timer.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_react_prob.cpp > surf_react_prob.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_react_global.cpp > surf_react_global.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_react_adsorb.cpp > surf_react_adsorb.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_react.cpp > surf_react.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_custom.cpp > surf_custom.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_comm.cpp > surf_comm.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_vanish.cpp > surf_collide_vanish.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_transparent.cpp > surf_collide_transparent.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_td.cpp > surf_collide_td.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_specular.cpp > surf_collide_specular.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_piston.cpp > surf_collide_piston.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_impulsive.cpp > surf_collide_impulsive.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_diffuse.cpp > surf_collide_diffuse.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_cll.cpp > surf_collide_cll.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide_adiabatic.cpp > surf_collide_adiabatic.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collide.cpp > surf_collide.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf_collate.cpp > surf_collate.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../surf.cpp > surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../stats.cpp > stats.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../sparta.cpp > sparta.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../spapython.cpp > spapython.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../scale_particles.cpp > scale_particles.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../run.cpp > run.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../remove_surf.cpp > remove_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_union.cpp > region_union.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_sphere.cpp > region_sphere.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_plane.cpp > region_plane.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_intersect.cpp > region_intersect.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_cylinder.cpp > region_cylinder.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region_block.cpp > region_block.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../region.cpp > region.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../read_surf.cpp > read_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../read_restart.cpp > read_restart.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../read_particles.cpp > read_particles.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../read_isurf.cpp > read_isurf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../read_grid.cpp > read_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../react_tce_qk.cpp > react_tce_qk.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../react_tce.cpp > react_tce.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../react_qk.cpp > react_qk.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../react_bird.cpp > react_bird.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../react.cpp > react.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../rcb.cpp > rcb.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../random_mars.cpp > random_mars.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../random_knuth.cpp > random_knuth.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../particle_custom.cpp > particle_custom.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../particle.cpp > particle.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../output.cpp > output.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../move_surf.cpp > move_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../modify.cpp > modify.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../mixture.cpp > mixture.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../memory.cpp > memory.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../math_extra.cpp > math_extra.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../math_eigen.cpp > math_eigen.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../marching_squares.cpp > marching_squares.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../marching_cubes.cpp > marching_cubes.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../main.cpp > main.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../library.cpp > library.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../irregular.cpp > irregular.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../input.cpp > input.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../image.cpp > image.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../hashlittle.cpp > hashlittle.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_surf.cpp > grid_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_id.cpp > grid_id.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_custom.cpp > grid_custom.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_comm.cpp > grid_comm.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_collate.cpp > grid_collate.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid_adapt.cpp > grid_adapt.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../grid.cpp > grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../geometry.cpp > geometry.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_vibmode.cpp > fix_vibmode.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_temp_rescale.cpp > fix_temp_rescale.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_temp_global_rescale.cpp > fix_temp_global_rescale.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_surf_temp.cpp > fix_surf_temp.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_print.cpp > fix_print.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_precice.cpp > fix_precice.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_move_surf.cpp > fix_move_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_halt.cpp > fix_halt.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_grid_check.cpp > fix_grid_check.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_field_particle.cpp > fix_field_particle.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_field_grid.cpp > fix_field_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_emit_surf.cpp > fix_emit_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_emit_face_file.cpp > fix_emit_face_file.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_emit_face.cpp > fix_emit_face.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_emit.cpp > fix_emit.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_dt_reset.cpp > fix_dt_reset.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_custom.cpp > fix_custom.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_controller.cpp > fix_controller.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_balance.cpp > fix_balance.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ave_time.cpp > fix_ave_time.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ave_surf.cpp > fix_ave_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ave_histo_weight.cpp > fix_ave_histo_weight.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ave_histo.cpp > fix_ave_histo.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ave_grid.cpp > fix_ave_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ambipolar.cpp > fix_ambipolar.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_adapt.cpp > fix_adapt.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ablate_multi_inner.cpp > fix_ablate_multi_inner.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix_ablate.cpp > fix_ablate.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../fix.cpp > fix.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../finish.cpp > finish.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../error.cpp > error.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_tally.cpp > dump_tally.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_surf.cpp > dump_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_particle.cpp > dump_particle.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_movie.cpp > dump_movie.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_image.cpp > dump_image.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump_grid.cpp > dump_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../dump.cpp > dump.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../domain.cpp > domain.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../cut3d.cpp > cut3d.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../cut2d.cpp > cut2d.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../custom.cpp > custom.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../create_particles.cpp > create_particles.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../create_isurf.cpp > create_isurf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../create_grid.cpp > create_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../create_box.cpp > create_box.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_tvib_grid.cpp > compute_tvib_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_thermal_grid.cpp > compute_thermal_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_temp.cpp > compute_temp.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_surf_reaction_tally.cpp > compute_surf_reaction_tally.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_surf_collision_tally.cpp > compute_surf_collision_tally.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_surf.cpp > compute_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_sonine_grid.cpp > compute_sonine_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_reduce.cpp > compute_reduce.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_react_surf.cpp > compute_react_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_react_isurf_grid.cpp > compute_react_isurf_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_react_boundary.cpp > compute_react_boundary.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_property_surf.cpp > compute_property_surf.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_property_grid.cpp > compute_property_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_pflux_grid.cpp > compute_pflux_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_lambda_grid.cpp > compute_lambda_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_ke_particle.cpp > compute_ke_particle.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_isurf_grid.cpp > compute_isurf_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_grid.cpp > compute_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_gas_reaction_tally.cpp > compute_gas_reaction_tally.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_gas_reaction_grid.cpp > compute_gas_reaction_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_gas_collision_tally.cpp > compute_gas_collision_tally.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_gas_collision_grid.cpp > compute_gas_collision_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_eflux_grid.cpp > compute_eflux_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_dt_grid.cpp > compute_dt_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_distsurf_grid.cpp > compute_distsurf_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_count.cpp > compute_count.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute_boundary.cpp > compute_boundary.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../compute.cpp > compute.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../comm.cpp > comm.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../collide_vss.cpp > collide_vss.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../collide.cpp > collide.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../balance_grid.cpp > balance_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11 -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -M ../adapt_grid.cpp > adapt_grid.d
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../adapt_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../balance_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../collide.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../collide_vss.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../comm.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_boundary.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_count.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_distsurf_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_dt_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_eflux_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_gas_collision_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_gas_collision_tally.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_gas_reaction_grid.cpp
+../adapt_grid.cpp:1750:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1750 |     sprintf(expandfile,"%s" BIGINT_FORMAT "%s",file,update->ntimestep,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+1 warning generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_gas_reaction_tally.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_isurf_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_ke_particle.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_lambda_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_pflux_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_property_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_property_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_react_boundary.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_react_isurf_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_react_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_reduce.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_sonine_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_surf_collision_tally.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_surf_reaction_tally.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_temp.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_thermal_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../compute_tvib_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../create_box.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../create_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../create_isurf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../create_particles.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../custom.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../cut2d.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../cut3d.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../domain.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_grid.cpp
+../custom.cpp:589:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  589 |       sprintf(filecurrent,"%s" BIGINT_FORMAT "%s",
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../custom.cpp:628:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  628 |       sprintf(filecurrent,"%s" BIGINT_FORMAT "%s",
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../custom.cpp:1332:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1332 |       sprintf(filewhich,"%s%d%s",fname,iproc+1,ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_image.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_movie.cpp
+../dump.cpp:118:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  118 |     sprintf(multiname,"%s%d%s",filename,me,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:406:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  406 |       sprintf(filecurrent,"%s" BIGINT_FORMAT "%s",
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:411:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  411 |       sprintf(pad,"%%s%%0%d%s%%s",padflag,&bif[1]);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:412:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  412 |       sprintf(filecurrent,pad,filestar,update->ntimestep,ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:475:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  475 |         offset += sprintf(&sbuf[offset],vformat[j],mybuf[m]);
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:477:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  477 |         offset += sprintf(&sbuf[offset],vformat[j],
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:480:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  480 |         offset += sprintf(&sbuf[offset],vformat[j],
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:483:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  483 |         offset += sprintf(&sbuf[offset],vformat[j],
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:486:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  486 |         offset += sprintf(&sbuf[offset],vformat[j],
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:501:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  501 |         offset += sprintf(&sbuf[offset],vformat[j],str);
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:505:15: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  505 |     offset += sprintf(&sbuf[offset],"\n");
+      |               ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:590:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  590 |       sprintf(multiname,"%s%d%s",filename,icluster,ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:649:9: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  649 |         sprintf(format_bigint_user,"%s%s%s",format_int_user,&str[1],ptr+1);
+      |         ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../dump.cpp:698:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  698 |       sprintf(multiname,"%s%d%s",filename,icluster,ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_particle.cpp
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+14 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../dump_tally.cpp
+3 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../error.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../finish.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ablate.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ablate_multi_inner.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_adapt.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ambipolar.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ave_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ave_histo.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ave_histo_weight.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ave_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_ave_time.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_balance.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_controller.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_custom.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_dt_reset.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_emit.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_emit_face.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_emit_face_file.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_emit_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_field_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_field_particle.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_grid_check.cpp
+In file included from ../fix_emit_face_file.cpp:19:
+../fix_emit_face_file.h:129:16: warning: 'create_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  129 |   virtual void create_task(int);
+      |                ^
+../fix_emit.h:46:16: note: overridden virtual function is here
+   46 |   virtual void create_task(int) = 0;
+      |                ^
+In file included from ../fix_emit_face_file.cpp:19:
+../fix_emit_face_file.h:130:16: warning: 'perform_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  130 |   virtual void perform_task();
+      |                ^
+../fix_emit.h:47:16: note: overridden virtual function is here
+   47 |   virtual void perform_task() = 0;
+      |                ^
+In file included from ../fix_emit_face_file.cpp:19:
+../fix_emit_face_file.h:135:7: warning: 'option' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  135 |   int option(int, char **);
+      |       ^
+../fix_emit.h:53:15: note: overridden virtual function is here
+   53 |   virtual int option(int, char **);
+      |               ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_halt.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_move_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_precice.cpp
+In file included from ../fix_emit_surf.cpp:17:
+../fix_emit_surf.h:34:8: warning: 'init' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   34 |   void init();
+      |        ^
+../fix_emit.h:27:16: note: overridden virtual function is here
+   27 |   virtual void init();
+      |                ^
+In file included from ../fix_emit_surf.cpp:17:
+../fix_emit_surf.h:37:8: warning: 'custom_surf_changed' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   37 |   void custom_surf_changed();
+      |        ^
+../fix.h:97:16: note: overridden virtual function is here
+   97 |   virtual void custom_surf_changed() {}
+      |                ^
+In file included from ../fix_emit_surf.cpp:17:
+../fix_emit_surf.h:125:16: warning: 'create_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  125 |   virtual void create_task(int);
+      |                ^
+../fix_emit.h:46:16: note: overridden virtual function is here
+   46 |   virtual void create_task(int) = 0;
+      |                ^
+In file included from ../fix_emit_surf.cpp:17:
+../fix_emit_surf.h:126:16: warning: 'perform_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  126 |   virtual void perform_task();
+      |                ^
+../fix_emit.h:47:16: note: overridden virtual function is here
+   47 |   virtual void perform_task() = 0;
+      |                ^
+In file included from ../fix_emit_surf.cpp:17:
+../fix_emit_surf.h:137:7: warning: 'option' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  137 |   int option(int, char **);
+      |       ^
+../fix_emit.h:53:15: note: overridden virtual function is here
+   53 |   virtual int option(int, char **);
+      |               ^
+3 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_print.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_surf_temp.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_temp_global_rescale.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_temp_rescale.cpp
+In file included from ../fix_temp_rescale.cpp:17:
+../fix_temp_rescale.h:33:7: warning: 'setmask' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   33 |   int setmask();
+      |       ^
+../fix.h:78:15: note: overridden virtual function is here
+   78 |   virtual int setmask() = 0;
+      |               ^
+In file included from ../fix_temp_rescale.cpp:17:
+../fix_temp_rescale.h:34:8: warning: 'init' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   34 |   void init();
+      |        ^
+../fix.h:80:16: note: overridden virtual function is here
+   80 |   virtual void init() {}
+      |                ^
+In file included from ../fix_temp_rescale.cpp:17:
+../fix_temp_rescale.h:36:10: warning: 'memory_usage' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   36 |   double memory_usage();
+      |          ^
+../fix.h:103:18: note: overridden virtual function is here
+  103 |   virtual double memory_usage() {return 0.0;}
+      |                  ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../fix_vibmode.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../geometry.cpp
+5 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_adapt.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_collate.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_comm.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_custom.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_id.cpp
+3 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../grid_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../hashlittle.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../image.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../input.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../irregular.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../library.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../main.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../marching_cubes.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../marching_squares.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../math_eigen.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../math_extra.cpp
+../input.cpp:780:9: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  780 |         sprintf(&str[ptr1+1-arg[iarg]],"%d",index);
+      |         ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../memory.cpp
+../math_extra.cpp:198:19: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  198 |   if (n < 100000) sprintf(outstr,"(%1.3gK)",1.0e-3*n);
+      |                   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../math_extra.cpp:199:28: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  199 |   else if (n < 1000000000) sprintf(outstr,"(%1.3gM)",1.0e-6*n);
+      |                            ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../math_extra.cpp:200:31: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  200 |   else if (n < 1000000000000) sprintf(outstr,"(%1.3gB)",1.0e-9*n);
+      |                               ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../math_extra.cpp:201:34: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  201 |   else if (n < 1000000000000000) sprintf(outstr,"(%1.3gT)",1.0e-12*n);
+      |                                  ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../math_extra.cpp:202:37: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  202 |   else if (n < 1000000000000000000) sprintf(outstr,"(%1.3gP)",1.0e-15*n);
+      |                                     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../math_extra.cpp:203:8: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  203 |   else sprintf(outstr,"(%1.3gE)",1.0e-18*n);
+      |        ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+6 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../mixture.cpp
+1 warning generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../modify.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../move_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../output.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../particle.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../particle_custom.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../random_knuth.cpp
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:14:
+../fix_emit_face_file.h:129:16: warning: 'create_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  129 |   virtual void create_task(int);
+      |                ^
+../fix_emit.h:46:16: note: overridden virtual function is here
+   46 |   virtual void create_task(int) = 0;
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:14:
+../fix_emit_face_file.h:130:16: warning: 'perform_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  130 |   virtual void perform_task();
+      |                ^
+../fix_emit.h:47:16: note: overridden virtual function is here
+   47 |   virtual void perform_task() = 0;
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:14:
+../fix_emit_face_file.h:135:7: warning: 'option' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  135 |   int option(int, char **);
+      |       ^
+../fix_emit.h:53:15: note: overridden virtual function is here
+   53 |   virtual int option(int, char **);
+      |               ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:15:
+../fix_emit_surf.h:34:8: warning: 'init' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   34 |   void init();
+      |        ^
+../fix_emit.h:27:16: note: overridden virtual function is here
+   27 |   virtual void init();
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:15:
+../fix_emit_surf.h:37:8: warning: 'custom_surf_changed' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   37 |   void custom_surf_changed();
+      |        ^
+../fix.h:97:16: note: overridden virtual function is here
+   97 |   virtual void custom_surf_changed() {}
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:15:
+../fix_emit_surf.h:125:16: warning: 'create_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  125 |   virtual void create_task(int);
+      |                ^
+../fix_emit.h:46:16: note: overridden virtual function is here
+   46 |   virtual void create_task(int) = 0;
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:15:
+../fix_emit_surf.h:126:16: warning: 'perform_task' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  126 |   virtual void perform_task();
+      |                ^
+../fix_emit.h:47:16: note: overridden virtual function is here
+   47 |   virtual void perform_task() = 0;
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:15:
+../fix_emit_surf.h:137:7: warning: 'option' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+  137 |   int option(int, char **);
+      |       ^
+../fix_emit.h:53:15: note: overridden virtual function is here
+   53 |   virtual int option(int, char **);
+      |               ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:25:
+../fix_temp_rescale.h:33:7: warning: 'setmask' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   33 |   int setmask();
+      |       ^
+../fix.h:78:15: note: overridden virtual function is here
+   78 |   virtual int setmask() = 0;
+      |               ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:25:
+../fix_temp_rescale.h:34:8: warning: 'init' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   34 |   void init();
+      |        ^
+../fix.h:80:16: note: overridden virtual function is here
+   80 |   virtual void init() {}
+      |                ^
+In file included from ../modify.cpp:23:
+In file included from ../style_fix.h:25:
+../fix_temp_rescale.h:36:10: warning: 'memory_usage' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]
+   36 |   double memory_usage();
+      |          ^
+../fix.h:103:18: note: overridden virtual function is here
+  103 |   virtual double memory_usage() {return 0.0;}
+      |                  ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../random_mars.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../rcb.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../react.cpp
+11 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../react_bird.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../react_qk.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../react_tce.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../react_tce_qk.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../read_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../read_isurf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../read_particles.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../read_restart.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../read_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_block.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_cylinder.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_intersect.cpp
+../read_restart.cpp:107:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  107 |       sprintf(hfile,"%s%s%s",file,"base",ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:426:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  426 |     sprintf(pattern,"%s%s%s",filename,"base",ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:909:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  909 |     sprintf(procfile,"%s%d%s",file,iproc,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:995:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  995 |     sprintf(procfile,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:1097:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1097 |     sprintf(procfile,"%s%d%s",file,iproc,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:1246:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1246 |     sprintf(procfile,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:1645:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1645 |     sprintf(procfile,"%s%d%s",file,iproc,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_restart.cpp:1738:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 1738 |     sprintf(procfile,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_plane.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_sphere.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../region_union.cpp
+../read_surf.cpp:542:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  542 |     sprintf(procfile,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_surf.cpp:567:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  567 |       sprintf(procfile,"%s%d%s",file,iproc,ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_surf.cpp:666:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  666 |     sprintf(hfile,"%s%s%s",file,"base",ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../read_surf.cpp:2303:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+ 2303 |     sprintf(pattern,"%s%s%s",filename,"base",ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+8 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../remove_surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../run.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../scale_particles.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../spapython.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../sparta.cpp
+4 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../stats.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collate.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_adiabatic.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_cll.cpp
+../stats.cpp:107:3: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  107 |   sprintf(format_bigint_def,"%%8%s",&bigint_format[1]);
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../stats.cpp:464:9: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  464 |         sprintf(format_bigint_user,"%s%s%s",format_int_user,&str[1],ptr+1);
+      |         ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_diffuse.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_impulsive.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_piston.cpp
+2 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_specular.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_td.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_transparent.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_collide_vanish.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_comm.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_custom.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_react.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_react_adsorb.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_react_global.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../surf_react_prob.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../timer.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../universe.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../update.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../utils.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../variable.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../write_grid.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../write_isurf.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../write_restart.cpp
+/Users/ay807100/homebrew/bin/mpicxx -O3 -std=c++11  -DSPARTA_GZIP -DSPARTA_UNORDERED_MAP -DSPARTA_PRECICE -std=c++17     -I/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/include  -c ../write_surf.cpp
+../write_isurf.cpp:71:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+   71 |     sprintf(file,"%s" BIGINT_FORMAT "%s",arg4_copy,update->ntimestep,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../variable.cpp:739:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  739 |     sprintf(data[ivar][1],"%.15g",answer);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../variable.cpp:747:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  747 |     sprintf(data[ivar][2],data[ivar][1],answer);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../variable.cpp:761:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  761 |     sprintf(data[ivar][0],"%.15g",dvalue[ivar]);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+1 warning generated.
+../write_restart.cpp:80:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+   80 |     sprintf(file,"%s" BIGINT_FORMAT "%s",arg[0],update->ntimestep,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_restart.cpp:199:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  199 |       sprintf(hfile,"%s%s%s",file,"base",ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_restart.cpp:251:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  251 |     sprintf(multiname,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_restart.cpp:384:7: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  384 |       sprintf(hfile,"%s%s%s",file,"base",ptr+1);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_restart.cpp:436:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  436 |     sprintf(multiname,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_surf.cpp:62:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+   62 |     sprintf(file,"%s" BIGINT_FORMAT "%s",arg[0],update->ntimestep,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_surf.cpp:946:3: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  946 |   sprintf(hfile,"%s%s%s",file,"base",ptr+1);
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+../write_surf.cpp:981:5: warning: 'sprintf' is deprecated: This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead. [-Wdeprecated-declarations]
+  981 |     sprintf(onefile,"%s%d%s",file,icluster,ptr+1);
+      |     ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here
+  278 | __deprecated_msg("This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.")
+      | ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'
+  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))
+      |                                                       ^
+5 warnings generated.
+3 warnings generated.
+3 warnings generated.
+/Users/ay807100/homebrew/bin/mpicxx -O      adapt_grid.o balance_grid.o collide.o collide_vss.o comm.o compute.o compute_boundary.o compute_count.o compute_distsurf_grid.o compute_dt_grid.o compute_eflux_grid.o compute_gas_collision_grid.o compute_gas_collision_tally.o compute_gas_reaction_grid.o compute_gas_reaction_tally.o compute_grid.o compute_isurf_grid.o compute_ke_particle.o compute_lambda_grid.o compute_pflux_grid.o compute_property_grid.o compute_property_surf.o compute_react_boundary.o compute_react_isurf_grid.o compute_react_surf.o compute_reduce.o compute_sonine_grid.o compute_surf.o compute_surf_collision_tally.o compute_surf_reaction_tally.o compute_temp.o compute_thermal_grid.o compute_tvib_grid.o create_box.o create_grid.o create_isurf.o create_particles.o custom.o cut2d.o cut3d.o domain.o dump.o dump_grid.o dump_image.o dump_movie.o dump_particle.o dump_surf.o dump_tally.o error.o finish.o fix.o fix_ablate.o fix_ablate_multi_inner.o fix_adapt.o fix_ambipolar.o fix_ave_grid.o fix_ave_histo.o fix_ave_histo_weight.o fix_ave_surf.o fix_ave_time.o fix_balance.o fix_controller.o fix_custom.o fix_dt_reset.o fix_emit.o fix_emit_face.o fix_emit_face_file.o fix_emit_surf.o fix_field_grid.o fix_field_particle.o fix_grid_check.o fix_halt.o fix_move_surf.o fix_precice.o fix_print.o fix_surf_temp.o fix_temp_global_rescale.o fix_temp_rescale.o fix_vibmode.o geometry.o grid.o grid_adapt.o grid_collate.o grid_comm.o grid_custom.o grid_id.o grid_surf.o hashlittle.o image.o input.o irregular.o library.o main.o marching_cubes.o marching_squares.o math_eigen.o math_extra.o memory.o mixture.o modify.o move_surf.o output.o particle.o particle_custom.o random_knuth.o random_mars.o rcb.o react.o react_bird.o react_qk.o react_tce.o react_tce_qk.o read_grid.o read_isurf.o read_particles.o read_restart.o read_surf.o region.o region_block.o region_cylinder.o region_intersect.o region_plane.o region_sphere.o region_union.o remove_surf.o run.o scale_particles.o spapython.o sparta.o stats.o surf.o surf_collate.o surf_collide.o surf_collide_adiabatic.o surf_collide_cll.o surf_collide_diffuse.o surf_collide_impulsive.o surf_collide_piston.o surf_collide_specular.o surf_collide_td.o surf_collide_transparent.o surf_collide_vanish.o surf_comm.o surf_custom.o surf_react.o surf_react_adsorb.o surf_react_global.o surf_react_prob.o timer.o universe.o update.o utils.o variable.o write_grid.o write_isurf.o write_restart.o write_surf.o     -L/Users/ay807100/homebrew/Cellar/precice/3.5.0_1/lib -lprecice   -o ../spa_mac_mpi
+size ../spa_mac_mpi
+__TEXT	__DATA	__OBJC	others	dec	hex
+1785856	65536	0	4295311360	4297162752	100218000
+make mac_mpi exit=0

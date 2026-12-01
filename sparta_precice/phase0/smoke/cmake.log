@@ -1,0 +1,20 @@
+-- The CXX compiler identification is AppleClang 21.0.0.21000334
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (1.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/smoke/build
+[ 50%] Building CXX object CMakeFiles/smoke.dir/smoke.cpp.o
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/smoke/smoke.cpp:5:53: error: no member named 'getVersionInformation' in namespace 'precice'
+    5 |   std::cout << "precice version info: " << precice::getVersionInformation() << std::endl;
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~
+1 error generated.
+gmake[2]: *** [CMakeFiles/smoke.dir/build.make:79: CMakeFiles/smoke.dir/smoke.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:87: CMakeFiles/smoke.dir/all] Error 2
+gmake: *** [Makefile:91: all] Error 2

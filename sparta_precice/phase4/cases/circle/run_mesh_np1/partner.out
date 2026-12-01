@@ -1,0 +1,52 @@
+(0) 23:20:46 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 23:20:46 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 23:20:46 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 23:20:46 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase4/cases/circle/run_mesh_np1"
+(0) 23:20:46 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 23:20:46 [impl::ParticipantImpl]:211 in configure: [0mI am participant "MR"
+(0) 23:20:46 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 23:20:46 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 23:20:46 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 23:20:46 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh MR-Mesh
+(0) 23:20:46 [partition::ReceivedPartition]:69 in communicate: [0mReceive global mesh SPARTA-Mesh
+(0) 23:20:46 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 23:20:46 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 23:20:46 [impl::ParticipantImpl]:1635 in computeMappings: [0mComputing "nearest-neighbor" mapping from mesh "SPARTA-Mesh" to mesh "MR-Mesh" in "read" direction.
+(0) 23:20:46 [mapping::NearestNeighborMapping]:80 in computeMapping: [0mMapping distance min:0 max:0 avg: 0 var: 0 cnt: 50
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlow" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "MassFlux" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Pressure" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Shear" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 23:20:46 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 4), t 0, Dt 1, max-dt 1
+PARTNER: mode mesh, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+(0) 23:20:46 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlow" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "MassFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Pressure" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Shear" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 4), t 1, Dt 1, max-dt 1
+(0) 23:20:46 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlow" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "MassFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Pressure" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Shear" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 4), t 2, Dt 1, max-dt 1
+(0) 23:20:46 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlow" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "MassFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Pressure" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Shear" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 4), t 3, Dt 1, max-dt 1
+(0) 23:20:46 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlow" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "MassFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Pressure" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::DataContext]:157 in mapData: [0mMapping "Shear" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 23:20:46 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 4, final time: 4
+(0) 23:20:46 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+PARTNER: finished after 4 windows

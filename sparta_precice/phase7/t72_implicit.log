@@ -1,0 +1,48 @@
+implicit-none np=1 sparta_exit=0; 80 advances; 20000, stopping run; partner: PARTNER: finished after 8 windows
+--- none iterations log
+  TimeWindow  TotalIterations  Iterations  Convergence
+     1      10      10       0
+     2      20      10       0
+     3      30      10       0
+     4      40      10       0
+     5      50      10       0
+     6      60      10       0
+     7      70      10       0
+     8      80      10       0--- none convergence log (MR side) head
+  TimeWindow  Iteration  ResRel(SPARTA-Mesh:Temperature)
+     1       1   8.54282279e-01
+     1       2   1.49725976e-01
+     1       3   1.19687287e-01
+     1       4   9.76699929e-02
+implicit-aitken np=1 sparta_exit=0; 80 advances; 20000, stopping run; partner: PARTNER: finished after 8 windows
+--- aitken iterations log
+  TimeWindow  TotalIterations  Iterations  Convergence
+     1      10      10       0
+     2      20      10       0
+     3      30      10       0
+     4      40      10       0
+     5      50      10       0
+     6      60      10       0
+     7      70      10       0
+     8      80      10       0--- aitken convergence log (MR side) head
+  TimeWindow  Iteration  ResRel(SPARTA-Mesh:Temperature)
+     1       1   8.54282279e-01
+     1       2   3.83767206e-01
+     1       3   1.22858143e-01
+     1       4   7.40181147e-02
+implicit-iqn np=1 sparta_exit=0; 80 advances; 20000, stopping run; partner: PARTNER: finished after 8 windows
+--- iqn iterations log
+  TimeWindow  TotalIterations  Iterations  Convergence
+     1      10      10       0
+     2      20      10       0
+     3      30      10       0
+     4      40      10       0
+     5      50      10       0
+     6      60      10       0
+     7      70      10       0
+     8      80      10       0--- iqn convergence log (MR side) head
+  TimeWindow  Iteration  ResRel(SPARTA-Mesh:Temperature)
+     1       1   8.54282279e-01
+     1       2   3.83767206e-01
+     1       3   1.19613950e-01
+     1       4   1.24278669e-01

@@ -1,0 +1,3 @@
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/partners/cpp/build/CMakeFiles/partner_radeq.dir
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/partners/cpp/build/CMakeFiles/edit_cache.dir
+/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/partners/cpp/build/CMakeFiles/rebuild_cache.dir

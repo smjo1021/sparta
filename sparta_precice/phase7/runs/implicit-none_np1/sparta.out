@@ -1,0 +1,353 @@
+SPARTA (27 Aug 2026)
+Running on 1 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.000112 secs
+  create/ghost percent = 72.3214 27.6786
+Reading surface file ...
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541063193296 0.303541063193294 = cell-wise and global flow volume
+  CPU time = 0.000351 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 62.963 9.68661 0.854701 19.6581 6.83761 4.8433 0
+  surf2grid time = 6.9e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 33.3333 11.5942 15.942 5.7971 7.24638 15.942
+(0) 01:06:03 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 01:06:03 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 01:06:03 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 01:06:03 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase7/runs/implicit-none_np1"
+(0) 01:06:03 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 01:06:03 [impl::ParticipantImpl]:211 in configure: [0mI am participant "SPARTA"
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE_FEATURE_MPI_COMMUNICATION=Y;PRECICE_FEATURE_PETSC_MAPPING=Y;PRECICE_FEATURE_GINKGO_MAPPING=Y;PRECICE_FEATURE_PYTHON_ACTIONS=Y;PRECICE_BINDINGS_C=Y;PRECICE_BINDINGS_FORTRAN=Y;CXX=AppleClang;CXXFLAGS= -O3 -DNDEBUG;LDFLAGS=
+Creating particles ...
+Created 18416 particles
+  CPU time = 0.00105 secs
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+(0) 01:06:03 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 01:06:03 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 01:06:03 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 01:06:03 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(0) 01:06:03 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(0) 01:06:03 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(0) 01:06:03 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 01:06:03 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 01:06:03 [impl::ParticipantImpl]:297 in initialize: [0mit 1 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Memory usage per proc in Mbytes:
+  particles (ave,min,max) = 3.125 3.125 3.125
+  grid      (ave,min,max) = 1.51379 1.51379 1.51379
+  surf      (ave,min,max) = 0.00514984 0.00514984 0.00514984
+  modify    (ave,min,max) = 0.0896454 0.0896454 0.0896454
+  total     (ave,min,max) = 4.73359 4.73359 4.73359
+Step CPU Np Natt Ncoll Nscoll Ngrid Maxlevel f_2[2] f_2[3] f_2[4] 
+       0 0    18416        0        0        0      450        1 0 0 0 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 250 window 1 iteration 2 repeat (re-sample)
+     250 0.051379999999999995    18062      146      100       18     1596        2 0 1 1 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 500 window 1 iteration 3 repeat (re-sample)
+     500 0.105446    18669      180      120       11     2226        3 0 2 2 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 750 window 1 iteration 4 repeat (re-sample)
+     750 0.16802100000000003    20544      229      165       14     2439        4 0 3 3 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 1000 window 1 iteration 5 repeat (re-sample)
+    1000 0.23918100000000003    21921        2        2       14     2604        5 0 4 4 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 1250 window 1 iteration 6 repeat (re-sample)
+    1250 0.31412500000000004    22898      259      189       14     3018        6 0 5 5 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 1500 window 1 iteration 7 repeat (re-sample)
+    1500 0.393513    23841      301      217       16     3249        7 0 6 6 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 1750 window 1 iteration 8 repeat (re-sample)
+    1750 0.47535499999999997    24490      331      246       14     3414        8 0 7 7 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 2000 window 1 iteration 9 repeat (re-sample)
+    2000 0.56180099999999999    25144        0        0       14     3657        8 0 8 8 
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+Fix precice: step 2250 window 1 iteration 10 repeat (re-sample)
+    2250 0.65144100000000005    25611      312      239       15     3735        8 0 9 9 
+(0) 01:06:03 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:03 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 2500 window 1 iteration 1 complete
+    2500 0.74420700000000006    26039      305      217       20     3879        8 1 0 10 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 2750 window 2 iteration 2 repeat (re-sample)
+    2750 0.83754800000000007    26337      319      237       19     3984        8 1 1 11 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 3000 window 2 iteration 3 repeat (re-sample)
+    3000 0.93131200000000003    26561        0        0        9     3990        8 1 2 12 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 3250 window 2 iteration 4 repeat (re-sample)
+    3250 1.0247579999999998    26691      364      260       18     4050        8 1 3 13 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 3500 window 2 iteration 5 repeat (re-sample)
+    3500 1.119354    26698      336      245       11     4095        8 1 4 14 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 3750 window 2 iteration 6 repeat (re-sample)
+    3750 1.224154    26782      355      248       30     4098        8 1 5 15 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 4000 window 2 iteration 7 repeat (re-sample)
+    4000 1.3415619999999999    26911        5        5       15     4155        8 1 6 16 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 4250 window 2 iteration 8 repeat (re-sample)
+    4250 1.4423719999999998    27041      376      287       11     4173        8 1 7 17 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 4500 window 2 iteration 9 repeat (re-sample)
+    4500 1.539857    27194      343      252       15     4197        8 1 8 18 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+Fix precice: step 4750 window 2 iteration 10 repeat (re-sample)
+    4750 1.6400189999999999    27276      334      225       15     4269        8 1 9 19 
+(0) 01:06:04 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 5000 window 2 iteration 1 complete
+    5000 1.7386969999999999    27372        0        0       13     4332        8 2 0 20 
+(0) 01:06:04 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 5250 window 3 iteration 2 repeat (re-sample)
+    5250 1.8364339999999999    27334      345      260       19     4329        8 2 1 21 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 5500 window 3 iteration 3 repeat (re-sample)
+    5500 1.934939    27240      358      258       14     4323        8 2 2 22 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 5750 window 3 iteration 4 repeat (re-sample)
+    5750 2.0326819999999999    27269      338      248       10     4308        8 2 3 23 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 6000 window 3 iteration 5 repeat (re-sample)
+    6000 2.1310530000000001    27222        1        1       17     4299        8 2 4 24 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 6250 window 3 iteration 6 repeat (re-sample)
+    6250 2.2291910000000001    27335      358      275       18     4224        8 2 5 25 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 6500 window 3 iteration 7 repeat (re-sample)
+    6500 2.329691    27356      355      250       22     4293        8 2 6 26 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 6750 window 3 iteration 8 repeat (re-sample)
+    6750 2.4298989999999998    27533      389      290       21     4317        8 2 7 27 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 7000 window 3 iteration 9 repeat (re-sample)
+    7000 2.5319690000000001    27380        0        0       17     4272        8 2 8 28 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+Fix precice: step 7250 window 3 iteration 10 repeat (re-sample)
+    7250 2.6326640000000001    27376      324      244       10     4296        8 2 9 29 
+(0) 01:06:05 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 7500 window 3 iteration 1 complete
+    7500 2.73339    27497      368      259       14     4377        8 3 0 30 
+(0) 01:06:05 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 7750 window 4 iteration 2 repeat (re-sample)
+    7750 2.8340109999999998    27517      380      282       12     4326        8 3 1 31 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 8000 window 4 iteration 3 repeat (re-sample)
+    8000 2.933481    27380        2        2       12     4311        8 3 2 32 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 8250 window 4 iteration 4 repeat (re-sample)
+    8250 3.031711    27473      344      253       17     4281        8 3 3 33 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 8500 window 4 iteration 5 repeat (re-sample)
+    8500 3.1315360000000001    27611      367      266       12     4353        7 3 4 34 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 8750 window 4 iteration 6 repeat (re-sample)
+    8750 3.2324820000000001    27601      392      284       19     4371        8 3 5 35 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 9000 window 4 iteration 7 repeat (re-sample)
+    9000 3.3336129999999997    27759        0        0       22     4365        8 3 6 36 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 9250 window 4 iteration 8 repeat (re-sample)
+    9250 3.4333619999999998    27711      368      284       16     4371        8 3 7 37 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 9500 window 4 iteration 9 repeat (re-sample)
+    9500 3.533814    27613      369      277       24     4395        8 3 8 38 
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+Fix precice: step 9750 window 4 iteration 10 repeat (re-sample)
+    9750 3.652358    27509      335      240       18     4413        8 3 9 39 
+(0) 01:06:06 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:06 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 10000 window 4 iteration 1 complete
+   10000 3.7548089999999998    27446        0        0        8     4464        8 4 0 40 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 10250 window 5 iteration 2 repeat (re-sample)
+   10250 3.8547359999999999    27473      378      272       11     4425        8 4 1 41 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 10500 window 5 iteration 3 repeat (re-sample)
+   10500 3.955006    27529      350      264       13     4371        8 4 2 42 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 10750 window 5 iteration 4 repeat (re-sample)
+   10750 4.0551370000000002    27553      353      252       13     4356        8 4 3 43 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 11000 window 5 iteration 5 repeat (re-sample)
+   11000 4.1550589999999996    27491        1        0       17     4371        8 4 4 44 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 11250 window 5 iteration 6 repeat (re-sample)
+   11250 4.2536639999999997    27445      328      236       14     4353        8 4 5 45 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 11500 window 5 iteration 7 repeat (re-sample)
+   11500 4.3534829999999998    27553      379      271       19     4392        8 4 6 46 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 11750 window 5 iteration 8 repeat (re-sample)
+   11750 4.4535729999999996    27557      326      240       20     4392        8 4 7 47 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 12000 window 5 iteration 9 repeat (re-sample)
+   12000 4.5537079999999994    27577        1        1       10     4401        8 4 8 48 
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+Fix precice: step 12250 window 5 iteration 10 repeat (re-sample)
+   12250 4.6529429999999996    27559      312      242        9     4395        8 4 9 49 
+(0) 01:06:07 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:07 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 12500 window 5 iteration 1 complete
+   12500 4.7524299999999995    27568      332      238       16     4407        8 5 0 50 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 12750 window 6 iteration 2 repeat (re-sample)
+   12750 4.8531249999999995    27616      356      252       18     4422        8 5 1 51 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 13000 window 6 iteration 3 repeat (re-sample)
+   13000 4.9535140000000002    27527        1        1       18     4347        8 5 2 52 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 13250 window 6 iteration 4 repeat (re-sample)
+   13250 5.0526270000000002    27413      353      234       19     4368        8 5 3 53 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 13500 window 6 iteration 5 repeat (re-sample)
+   13500 5.1521479999999995    27554      346      267       13     4338        8 5 4 54 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 13750 window 6 iteration 6 repeat (re-sample)
+   13750 5.2517459999999998    27560      367      271       18     4323        8 5 5 55 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 14000 window 6 iteration 7 repeat (re-sample)
+   14000 5.3543829999999994    27622        0        0       16     4305        8 5 6 56 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 14250 window 6 iteration 8 repeat (re-sample)
+   14250 5.4528869999999996    27504      352      255       19     4320        8 5 7 57 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 14500 window 6 iteration 9 repeat (re-sample)
+   14500 5.5517389999999995    27681      325      235       12     4254        8 5 8 58 
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+Fix precice: step 14750 window 6 iteration 10 repeat (re-sample)
+   14750 5.6509609999999997    27633      378      277       13     4242        8 5 9 59 
+(0) 01:06:08 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:08 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 15000 window 6 iteration 1 complete
+   15000 5.7508710000000001    27576        0        0       10     4272        8 6 0 60 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 15250 window 7 iteration 2 repeat (re-sample)
+   15250 5.8495749999999997    27691      359      261       11     4257        8 6 1 61 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 15500 window 7 iteration 3 repeat (re-sample)
+   15500 5.9488139999999996    27583      388      303       13     4263        8 6 2 62 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 15750 window 7 iteration 4 repeat (re-sample)
+   15750 6.048114    27569      358      261       16     4290        8 6 3 63 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 16000 window 7 iteration 5 repeat (re-sample)
+   16000 6.1495030000000002    27501        2        2       12     4275        8 6 4 64 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 16250 window 7 iteration 6 repeat (re-sample)
+   16250 6.2516609999999995    27581      357      251       25     4278        8 6 5 65 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 16500 window 7 iteration 7 repeat (re-sample)
+   16500 6.3512069999999996    27515      368      259       14     4356        8 6 6 66 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 16750 window 7 iteration 8 repeat (re-sample)
+   16750 6.4506389999999998    27546      328      232       16     4368        8 6 7 67 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 17000 window 7 iteration 9 repeat (re-sample)
+   17000 6.5513639999999995    27415        0        0       10     4272        8 6 8 68 
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+Fix precice: step 17250 window 7 iteration 10 repeat (re-sample)
+   17250 6.649654    27411      386      295       14     4377        8 6 9 69 
+(0) 01:06:09 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:09 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 17500 window 7 iteration 1 complete
+   17500 6.7504439999999999    27412      345      239       18     4371        8 7 0 70 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 17750 window 8 iteration 2 repeat (re-sample)
+   17750 6.8511920000000002    27399      354      253        9     4335        8 7 1 71 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 18000 window 8 iteration 3 repeat (re-sample)
+   18000 6.9505359999999996    27452        0        0       16     4317        8 7 2 72 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 18250 window 8 iteration 4 repeat (re-sample)
+   18250 7.0484470000000004    27524      349      251        6     4305        8 7 3 73 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 18500 window 8 iteration 5 repeat (re-sample)
+   18500 7.148021    27619      356      262       16     4275        8 7 4 74 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 18750 window 8 iteration 6 repeat (re-sample)
+   18750 7.2473539999999996    27514      333      238       12     4302        8 7 5 75 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 19000 window 8 iteration 7 repeat (re-sample)
+   19000 7.3474639999999996    27620        3        3       21     4290        8 7 6 76 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 19250 window 8 iteration 8 repeat (re-sample)
+   19250 7.4464870000000003    27471      346      249        9     4326        8 7 7 77 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 19500 window 8 iteration 9 repeat (re-sample)
+   19500 7.5469549999999996    27553      368      265       17     4341        8 7 8 78 
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+Fix precice: step 19750 window 8 iteration 10 repeat (re-sample)
+   19750 7.651402    27568      359      261        9     4434        8 7 9 79 
+(0) 01:06:10 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:10 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+Fix precice: step 20000 window 8 iteration 1 complete
+(0) 01:06:10 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+Fix precice: coupling finished at step 20000, stopping run
+   20000 7.753495    27554        2        2       18     4422        8 8 0 80 
+Loop time of 7.75351 on 1 procs for 20000 steps with 27554 particles
+Performance: 2579.478 timesteps/s, 71.075 Mparticle-step/s
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Move    | 2.7158     | 2.7158     | 2.7158     |   0.0 | 35.03
+Coll    | 1.5112     | 1.5112     | 1.5112     |   0.0 | 19.49
+Sort    | 0.60778    | 0.60778    | 0.60778    |   0.0 |  7.84
+Comm    | 0.003579   | 0.003579   | 0.003579   |   0.0 |  0.05
+Modify  | 2.9072     | 2.9072     | 2.9072     |   0.0 | 37.50
+Output  | 0.003535   | 0.003535   | 0.003535   |   0.0 |  0.05
+MPI Sync| 0.001011   | 0.001011   | 0.001011   |   0.0 |  0.01
+Other   |            | 0.003411   |            |       |  0.04
+
+Particle moves    = 535916042 (536M)
+Cells touched     = 581565140 (582M)
+Particle comms    = 0 (0K)
+Boundary collides = 99218 (99.2K)
+Boundary exits    = 438389 (0.438M)
+SurfColl checks   = 11466852 (11.5M)
+SurfColl occurs   = 302261 (0.302M)
+Surf reactions    = 0 (0K)
+Collide attempts  = 6565162 (6.57M)
+Collide occurs    = 4829392 (4.83M)
+Gas reactions     = 0 (0K)
+Particles stuck   = 0
+Axisymm bad moves = 0
+
+Particle-moves/CPUsec/proc: 6.91192e+07
+Particle-moves/step: 26795.8
+Cell-touches/particle/step: 1.08518
+Particle comm iterations/step: 1
+Particle fraction communicated: 0
+Particle fraction colliding with boundary: 0.000185137
+Particle fraction exiting boundary: 0.000818018
+Surface-checks/particle/step: 0.0213967
+Surface-collisions/particle/step: 0.000564008
+Surface-reactions/particle/step: 0
+Collision-attempts/particle/step: 0.0122504
+Collisions/particle/step: 0.00901147
+Gas-reactions/particle/step: 0
+
+Particles: 27554 ave 27554 max 27554 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Cells:     4422 ave 4422 max 4422 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+GhostCell: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+EmptyCell: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Surfs:     50 ave 50 max 50 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+GhostSurf: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0

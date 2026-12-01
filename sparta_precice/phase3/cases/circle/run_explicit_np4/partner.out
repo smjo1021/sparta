@@ -1,0 +1,20 @@
+(0) 23:08:20 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 23:08:20 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 23:08:20 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 23:08:20 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase3/cases/circle/run_explicit_np4"
+(0) 23:08:20 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 23:08:20 [impl::ParticipantImpl]:211 in configure: [0mI am participant "Probe"
+(0) 23:08:20 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 23:08:20 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 23:08:20 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 23:08:20 [partition::ReceivedPartition]:69 in communicate: [0mReceive global mesh SPARTA-Mesh
+(0) 23:08:20 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 23:08:20 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 23:08:20 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 2), t 0, Dt 1, max-dt 1
+PARTNER: saw 50 vertices of SPARTA-Mesh (dim 2)
+(0) 23:08:20 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:08:20 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 2), t 1, Dt 1, max-dt 1
+(0) 23:08:20 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 23:08:20 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 2, final time: 2
+(0) 23:08:20 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+PARTNER: finished after 2 windows

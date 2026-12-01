@@ -1,0 +1,5 @@
+Checking /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase11/crosswired/precice-config-aitken.xml for syntax and basic setup issues...
+[36mWARNING: [0mYou configured participant "SPARTA-B" in a parallel-implicit coupling scheme with "Aitken" acceleration, which is known to perform bad in parallel coupling schemes. See https://precice.org/configuration-acceleration.html#dynamic-aitken-under-relaxation for details. Consider switching to a serial-implicit coupling scheme or changing the acceleration method.
+[36mWARNING: [0mYou configured participant "SPARTA-B" in a parallel-implicit coupling scheme with "Aitken" acceleration, which is known to perform bad in parallel coupling schemes. See https://precice.org/configuration-acceleration.html#dynamic-aitken-under-relaxation for details. Consider switching to a serial-implicit coupling scheme or changing the acceleration method.
+[1m[38;2;000;128;000mNo major issues detected
+[0m

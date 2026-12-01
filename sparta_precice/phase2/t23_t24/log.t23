@@ -1,0 +1,51 @@
+SPARTA (27 Aug 2026)
+Running on 1 MPI task(s)
+################################################################################
+# hypersonic flow around a 2D circle
+# non-reacting argon flow
+# grid adptation
+# diffuse surface with temperature adjustment
+#
+# Note:
+#  - The "comm/sort” option to the “global” command is used to match MPI runs.
+#  - The “twopass” option is used to match Kokkos runs.
+# The "comm/sort" and "twopass" options should not be used for production runs.
+################################################################################
+
+seed	    	    12345
+dimension   	    2
+global		    nrho 4.247e19 fnum 7e14 gridcut 0.01                     comm/style all comm/sort yes
+timestep            3.5e-7
+
+boundary	    o ro p
+create_box          -0.2 0.65 0.0 0.4 -0.5 0.5
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+create_grid 	    30 15 1 block * * *
+Created 450 child grid cells
+  CPU time = 0.00021 secs
+  create/ghost percent = 60 40
+
+species             ar.species Ar
+mixture             all vstream 2634.1 0 0 temp 200.0
+
+collide             vss all ar.vss
+collide_modify      vremax 1000 yes
+
+read_surf	    circle.surf group 1
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541 0.303541 = cell-wise and global flow volume
+  CPU time = 0.000453 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 40.1766 21.6336 0.883002 30.4636 6.84327 7.06402 0
+  surf2grid time = 0.000138 secs
+  map/comm1/comm2/comm3/comm4/split percent = 20.2899 5.7971 12.3188 4.34783 11.5942 23.913
+
+fix                 pc precice all 250 precice-config.xml SPARTA SPARTA-Mesh
+ERROR: Unrecognized fix style (/Users/ay807100/Documents/Codebase/sparta_new/sparta/src/modify.cpp:372)
+Last command: fix                 pc precice all 250 precice-config.xml SPARTA SPARTA-Mesh

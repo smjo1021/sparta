@@ -1,0 +1,585 @@
+SPARTA (27 Aug 2026)
+Running on 1 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.000136 secs
+  create/ghost percent = 75.7353 24.2647
+Reading surface file ...
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541063193296 0.303541063193294 = cell-wise and global flow volume
+  CPU time = 0.000346 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 61.8497 10.4046 0.867052 19.9422 6.93642 5.20231 0
+  surf2grid time = 6.9e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 33.3333 10.1449 18.8406 5.7971 5.7971 17.3913
+(0) 01:12:02 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 01:12:02 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 01:12:02 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 01:12:02 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase7/runs/thin-explicit-seed3_np1"
+(0) 01:12:02 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 01:12:02 [impl::ParticipantImpl]:211 in configure: [0mI am participant "SPARTA"
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE_FEATURE_MPI_COMMUNICATION=Y;PRECICE_FEATURE_PETSC_MAPPING=Y;PRECICE_FEATURE_GINKGO_MAPPING=Y;PRECICE_FEATURE_PYTHON_ACTIONS=Y;PRECICE_BINDINGS_C=Y;PRECICE_BINDINGS_FORTRAN=Y;CXX=AppleClang;CXXFLAGS= -O3 -DNDEBUG;LDFLAGS=
+Creating particles ...
+Created 18416 particles
+  CPU time = 0.00109 secs
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+(0) 01:12:02 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 01:12:02 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 01:12:02 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 01:12:02 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh SPARTA-Mesh
+(0) 01:12:02 [partition::ProvidedPartition]:87 in communicate: [0mGather mesh SPARTA-Mesh
+(0) 01:12:02 [partition::ProvidedPartition]:104 in communicate: [0mSend global mesh SPARTA-Mesh
+(0) 01:12:02 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 01:12:02 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 01:12:02 [impl::ParticipantImpl]:297 in initialize: [0mtime-window 1 (max: 120), t 0, Dt 1, max-dt 1
+Memory usage per proc in Mbytes:
+  particles (ave,min,max) = 3.125 3.125 3.125
+  grid      (ave,min,max) = 1.51379 1.51379 1.51379
+  surf      (ave,min,max) = 0.00514984 0.00514984 0.00514984
+  modify    (ave,min,max) = 0.0896454 0.0896454 0.0896454
+  total     (ave,min,max) = 4.73359 4.73359 4.73359
+Step CPU Np Natt Ncoll Nscoll Ngrid Maxlevel 
+       0 0    18416        0        0        0      450        1 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 2 (max: 120), t 1, Dt 1, max-dt 1
+Fix precice: step 250 window 1 iteration 1 complete
+     250 0.058488000000000012    18088      127       87       16     1596        2 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 3 (max: 120), t 2, Dt 1, max-dt 1
+Fix precice: step 500 window 2 iteration 1 complete
+     500 0.11975    18585      215      151       17     2085        3 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 4 (max: 120), t 3, Dt 1, max-dt 1
+Fix precice: step 750 window 3 iteration 1 complete
+     750 0.18851400000000001    20434      253      157       18     2394        4 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 5 (max: 120), t 4, Dt 1, max-dt 1
+Fix precice: step 1000 window 4 iteration 1 complete
+    1000 0.26488800000000001    21995        8        8       17     2730        5 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 6 (max: 120), t 5, Dt 1, max-dt 1
+Fix precice: step 1250 window 5 iteration 1 complete
+    1250 0.34692099999999998    23108      296      218       18     3465        6 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 7 (max: 120), t 6, Dt 1, max-dt 1
+Fix precice: step 1500 window 6 iteration 1 complete
+    1500 0.43570999999999999    24051      316      216       12     3990        7 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 8 (max: 120), t 7, Dt 1, max-dt 1
+Fix precice: step 1750 window 7 iteration 1 complete
+    1750 0.52958499999999997    24809      367      277       11     4347        8 
+(0) 01:12:02 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:02 [impl::ParticipantImpl]:458 in advance: [0mtime-window 9 (max: 120), t 8, Dt 1, max-dt 1
+Fix precice: step 2000 window 8 iteration 1 complete
+    2000 0.62735999999999992    25509        2        2       18     4518        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 10 (max: 120), t 9, Dt 1, max-dt 1
+Fix precice: step 2250 window 9 iteration 1 complete
+    2250 0.72694100000000006    25914      312      242       12     4557        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 11 (max: 120), t 10, Dt 1, max-dt 1
+Fix precice: step 2500 window 10 iteration 1 complete
+    2500 0.82889900000000005    26285      349      252       14     4620        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 12 (max: 120), t 11, Dt 1, max-dt 1
+Fix precice: step 2750 window 11 iteration 1 complete
+    2750 0.93263999999999991    26532      339      241       16     4680        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 13 (max: 120), t 12, Dt 1, max-dt 1
+Fix precice: step 3000 window 12 iteration 1 complete
+    3000 1.0377259999999999    26789        2        2       10     4707        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 14 (max: 120), t 13, Dt 1, max-dt 1
+Fix precice: step 3250 window 13 iteration 1 complete
+    3250 1.1421319999999999    26860      340      258       19     4584        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 15 (max: 120), t 14, Dt 1, max-dt 1
+Fix precice: step 3500 window 14 iteration 1 complete
+    3500 1.2603169999999999    26950      347      244       14     4620        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 16 (max: 120), t 15, Dt 1, max-dt 1
+Fix precice: step 3750 window 15 iteration 1 complete
+    3750 1.3836499999999998    27179      361      262       14     4572        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 17 (max: 120), t 16, Dt 1, max-dt 1
+Fix precice: step 4000 window 16 iteration 1 complete
+    4000 1.4907889999999999    27288        1        1       11     4578        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 18 (max: 120), t 17, Dt 1, max-dt 1
+Fix precice: step 4250 window 17 iteration 1 complete
+    4250 1.5966130000000001    27238      352      255       12     4578        8 
+(0) 01:12:03 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:03 [impl::ParticipantImpl]:458 in advance: [0mtime-window 19 (max: 120), t 18, Dt 1, max-dt 1
+Fix precice: step 4500 window 18 iteration 1 complete
+    4500 1.704129    27354      373      274       12     4680        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 20 (max: 120), t 19, Dt 1, max-dt 1
+Fix precice: step 4750 window 19 iteration 1 complete
+    4750 1.812473    27592      372      279       10     4596        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 21 (max: 120), t 20, Dt 1, max-dt 1
+Fix precice: step 5000 window 20 iteration 1 complete
+    5000 1.9206649999999998    27616        0        0       18     4512        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 22 (max: 120), t 21, Dt 1, max-dt 1
+Fix precice: step 5250 window 21 iteration 1 complete
+    5250 2.0282429999999998    27508      347      256       13     4575        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 23 (max: 120), t 22, Dt 1, max-dt 1
+Fix precice: step 5500 window 22 iteration 1 complete
+    5500 2.1366179999999999    27628      360      235       19     4536        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 24 (max: 120), t 23, Dt 1, max-dt 1
+Fix precice: step 5750 window 23 iteration 1 complete
+    5750 2.2455120000000002    27685      359      254       24     4482        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 25 (max: 120), t 24, Dt 1, max-dt 1
+Fix precice: step 6000 window 24 iteration 1 complete
+    6000 2.3541409999999998    27598        1        1       15     4434        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 26 (max: 120), t 25, Dt 1, max-dt 1
+Fix precice: step 6250 window 25 iteration 1 complete
+    6250 2.4616409999999997    27578      329      248       16     4395        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 27 (max: 120), t 26, Dt 1, max-dt 1
+Fix precice: step 6500 window 26 iteration 1 complete
+    6500 2.5695289999999997    27454      322      230       19     4407        8 
+(0) 01:12:04 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:04 [impl::ParticipantImpl]:458 in advance: [0mtime-window 28 (max: 120), t 27, Dt 1, max-dt 1
+Fix precice: step 6750 window 27 iteration 1 complete
+    6750 2.6778879999999998    27551      347      257       15     4470        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 29 (max: 120), t 28, Dt 1, max-dt 1
+Fix precice: step 7000 window 28 iteration 1 complete
+    7000 2.786448    27633        1        1        9     4386        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 30 (max: 120), t 29, Dt 1, max-dt 1
+Fix precice: step 7250 window 29 iteration 1 complete
+    7250 2.893713    27631      352      277       11     4365        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 31 (max: 120), t 30, Dt 1, max-dt 1
+Fix precice: step 7500 window 30 iteration 1 complete
+    7500 3.0016949999999998    27638      360      267       14     4383        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 32 (max: 120), t 31, Dt 1, max-dt 1
+Fix precice: step 7750 window 31 iteration 1 complete
+    7750 3.1098029999999999    27532      379      274       15     4344        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 33 (max: 120), t 32, Dt 1, max-dt 1
+Fix precice: step 8000 window 32 iteration 1 complete
+    8000 3.2179690000000001    27468        2        2       16     4353        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 34 (max: 120), t 33, Dt 1, max-dt 1
+Fix precice: step 8250 window 33 iteration 1 complete
+    8250 3.3251589999999998    27466      311      232        9     4299        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 35 (max: 120), t 34, Dt 1, max-dt 1
+Fix precice: step 8500 window 34 iteration 1 complete
+    8500 3.4333329999999997    27502      373      261       22     4344        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 36 (max: 120), t 35, Dt 1, max-dt 1
+Fix precice: step 8750 window 35 iteration 1 complete
+    8750 3.5413770000000002    27442      369      270       18     4395        8 
+(0) 01:12:05 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:05 [impl::ParticipantImpl]:458 in advance: [0mtime-window 37 (max: 120), t 36, Dt 1, max-dt 1
+Fix precice: step 9000 window 36 iteration 1 complete
+    9000 3.6490019999999999    27314        1        1       18     4287        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 38 (max: 120), t 37, Dt 1, max-dt 1
+Fix precice: step 9250 window 37 iteration 1 complete
+    9250 3.7554569999999998    27339      324      247       19     4317        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 39 (max: 120), t 38, Dt 1, max-dt 1
+Fix precice: step 9500 window 38 iteration 1 complete
+    9500 3.8626719999999999    27354      391      296       16     4290        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 40 (max: 120), t 39, Dt 1, max-dt 1
+Fix precice: step 9750 window 39 iteration 1 complete
+    9750 3.9700019999999996    27407      377      258        8     4347        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 41 (max: 120), t 40, Dt 1, max-dt 1
+Fix precice: step 10000 window 40 iteration 1 complete
+   10000 4.078271    27521        0        0       13     4392        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 42 (max: 120), t 41, Dt 1, max-dt 1
+Fix precice: step 10250 window 41 iteration 1 complete
+   10250 4.185257    27490      357      272       15     4296        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 43 (max: 120), t 42, Dt 1, max-dt 1
+Fix precice: step 10500 window 42 iteration 1 complete
+   10500 4.2933110000000001    27488      330      227       14     4326        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 44 (max: 120), t 43, Dt 1, max-dt 1
+Fix precice: step 10750 window 43 iteration 1 complete
+   10750 4.4013750000000007    27482      343      252       16     4314        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 45 (max: 120), t 44, Dt 1, max-dt 1
+Fix precice: step 11000 window 44 iteration 1 complete
+   11000 4.5092560000000006    27495        2        2       16     4329        8 
+(0) 01:12:06 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:06 [impl::ParticipantImpl]:458 in advance: [0mtime-window 46 (max: 120), t 45, Dt 1, max-dt 1
+Fix precice: step 11250 window 45 iteration 1 complete
+   11250 4.6161000000000003    27542      346      259       12     4293        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 47 (max: 120), t 46, Dt 1, max-dt 1
+Fix precice: step 11500 window 46 iteration 1 complete
+   11500 4.7239930000000001    27506      351      238       16     4359        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 48 (max: 120), t 47, Dt 1, max-dt 1
+Fix precice: step 11750 window 47 iteration 1 complete
+   11750 4.8319720000000004    27480      345      233       13     4380        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 49 (max: 120), t 48, Dt 1, max-dt 1
+Fix precice: step 12000 window 48 iteration 1 complete
+   12000 4.9399980000000001    27478        1        1       12     4368        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 50 (max: 120), t 49, Dt 1, max-dt 1
+Fix precice: step 12250 window 49 iteration 1 complete
+   12250 5.0465580000000001    27515      356      263       17     4281        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 51 (max: 120), t 50, Dt 1, max-dt 1
+Fix precice: step 12500 window 50 iteration 1 complete
+   12500 5.1542120000000002    27527      349      257       13     4356        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 52 (max: 120), t 51, Dt 1, max-dt 1
+Fix precice: step 12750 window 51 iteration 1 complete
+   12750 5.262416    27549      350      253       15     4368        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 53 (max: 120), t 52, Dt 1, max-dt 1
+Fix precice: step 13000 window 52 iteration 1 complete
+   13000 5.3703940000000001    27528        1        1       14     4293        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 54 (max: 120), t 53, Dt 1, max-dt 1
+Fix precice: step 13250 window 53 iteration 1 complete
+   13250 5.4771710000000002    27457      333      252       15     4308        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 55 (max: 120), t 54, Dt 1, max-dt 1
+Fix precice: step 13500 window 54 iteration 1 complete
+   13500 5.5850550000000005    27481      337      242       15     4332        8 
+(0) 01:12:07 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:07 [impl::ParticipantImpl]:458 in advance: [0mtime-window 56 (max: 120), t 55, Dt 1, max-dt 1
+Fix precice: step 13750 window 55 iteration 1 complete
+   13750 5.6933420000000003    27569      389      288       13     4380        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 57 (max: 120), t 56, Dt 1, max-dt 1
+Fix precice: step 14000 window 56 iteration 1 complete
+   14000 5.8019530000000001    27506        2        2       23     4305        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 58 (max: 120), t 57, Dt 1, max-dt 1
+Fix precice: step 14250 window 57 iteration 1 complete
+   14250 5.9092210000000005    27526      318      241       14     4257        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 59 (max: 120), t 58, Dt 1, max-dt 1
+Fix precice: step 14500 window 58 iteration 1 complete
+   14500 6.0171970000000004    27545      342      238       18     4299        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 60 (max: 120), t 59, Dt 1, max-dt 1
+Fix precice: step 14750 window 59 iteration 1 complete
+   14750 6.1250590000000003    27535      344      250       14     4350        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 61 (max: 120), t 60, Dt 1, max-dt 1
+Fix precice: step 15000 window 60 iteration 1 complete
+   15000 6.2330940000000004    27470        2        2       12     4329        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 62 (max: 120), t 61, Dt 1, max-dt 1
+Fix precice: step 15250 window 61 iteration 1 complete
+   15250 6.339823    27578      346      256       10     4272        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 63 (max: 120), t 62, Dt 1, max-dt 1
+Fix precice: step 15500 window 62 iteration 1 complete
+   15500 6.4475770000000008    27651      338      235        7     4311        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 64 (max: 120), t 63, Dt 1, max-dt 1
+Fix precice: step 15750 window 63 iteration 1 complete
+   15750 6.5559000000000003    27554      384      265       15     4335        8 
+(0) 01:12:08 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:08 [impl::ParticipantImpl]:458 in advance: [0mtime-window 65 (max: 120), t 64, Dt 1, max-dt 1
+Fix precice: step 16000 window 64 iteration 1 complete
+   16000 6.6636750000000005    27451        0        0       16     4272        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 66 (max: 120), t 65, Dt 1, max-dt 1
+Fix precice: step 16250 window 65 iteration 1 complete
+   16250 6.7704250000000004    27430      335      261       12     4218        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 67 (max: 120), t 66, Dt 1, max-dt 1
+Fix precice: step 16500 window 66 iteration 1 complete
+   16500 6.8778870000000003    27304      339      250       16     4242        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 68 (max: 120), t 67, Dt 1, max-dt 1
+Fix precice: step 16750 window 67 iteration 1 complete
+   16750 6.9876720000000008    27429      361      269       18     4266        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 69 (max: 120), t 68, Dt 1, max-dt 1
+Fix precice: step 17000 window 68 iteration 1 complete
+   17000 7.0955580000000005    27471        1        1       15     4278        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 70 (max: 120), t 69, Dt 1, max-dt 1
+Fix precice: step 17250 window 69 iteration 1 complete
+   17250 7.2025640000000006    27442      376      281       16     4281        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 71 (max: 120), t 70, Dt 1, max-dt 1
+Fix precice: step 17500 window 70 iteration 1 complete
+   17500 7.3101660000000006    27481      379      283       11     4290        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 72 (max: 120), t 71, Dt 1, max-dt 1
+Fix precice: step 17750 window 71 iteration 1 complete
+   17750 7.418749    27554      344      239       12     4326        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 73 (max: 120), t 72, Dt 1, max-dt 1
+Fix precice: step 18000 window 72 iteration 1 complete
+   18000 7.5272320000000006    27620        1        1       23     4245        8 
+(0) 01:12:09 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:09 [impl::ParticipantImpl]:458 in advance: [0mtime-window 74 (max: 120), t 73, Dt 1, max-dt 1
+Fix precice: step 18250 window 73 iteration 1 complete
+   18250 7.6342270000000001    27465      306      240       17     4227        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 75 (max: 120), t 74, Dt 1, max-dt 1
+Fix precice: step 18500 window 74 iteration 1 complete
+   18500 7.7417030000000002    27511      368      263       17     4287        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 76 (max: 120), t 75, Dt 1, max-dt 1
+Fix precice: step 18750 window 75 iteration 1 complete
+   18750 7.8494450000000002    27475      346      241       13     4323        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 77 (max: 120), t 76, Dt 1, max-dt 1
+Fix precice: step 19000 window 76 iteration 1 complete
+   19000 7.9578559999999996    27548        3        3       10     4296        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 78 (max: 120), t 77, Dt 1, max-dt 1
+Fix precice: step 19250 window 77 iteration 1 complete
+   19250 8.0653100000000002    27555      358      264       14     4308        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 79 (max: 120), t 78, Dt 1, max-dt 1
+Fix precice: step 19500 window 78 iteration 1 complete
+   19500 8.1734740000000006    27566      355      265       15     4371        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 80 (max: 120), t 79, Dt 1, max-dt 1
+Fix precice: step 19750 window 79 iteration 1 complete
+   19750 8.2815899999999996    27483      367      261       15     4287        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 81 (max: 120), t 80, Dt 1, max-dt 1
+Fix precice: step 20000 window 80 iteration 1 complete
+   20000 8.3896259999999998    27551        0        0       18     4323        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 82 (max: 120), t 81, Dt 1, max-dt 1
+Fix precice: step 20250 window 81 iteration 1 complete
+   20250 8.4975889999999996    27467      347      265       22     4335        8 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 83 (max: 120), t 82, Dt 1, max-dt 1
+Fix precice: step 20500 window 82 iteration 1 complete
+   20500 8.605105    27536      350      252       18     4335        7 
+(0) 01:12:10 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:10 [impl::ParticipantImpl]:458 in advance: [0mtime-window 84 (max: 120), t 83, Dt 1, max-dt 1
+Fix precice: step 20750 window 83 iteration 1 complete
+   20750 8.7140470000000008    27536      371      256       19     4392        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 85 (max: 120), t 84, Dt 1, max-dt 1
+Fix precice: step 21000 window 84 iteration 1 complete
+   21000 8.8224280000000004    27534        2        2       15     4353        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 86 (max: 120), t 85, Dt 1, max-dt 1
+Fix precice: step 21250 window 85 iteration 1 complete
+   21250 8.9302630000000001    27582      362      275       14     4362        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 87 (max: 120), t 86, Dt 1, max-dt 1
+Fix precice: step 21500 window 86 iteration 1 complete
+   21500 9.0388330000000003    27599      376      272       19     4386        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 88 (max: 120), t 87, Dt 1, max-dt 1
+Fix precice: step 21750 window 87 iteration 1 complete
+   21750 9.1469760000000004    27564      379      276        9     4359        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 89 (max: 120), t 88, Dt 1, max-dt 1
+Fix precice: step 22000 window 88 iteration 1 complete
+   22000 9.2558369999999996    27399        1        1       16     4362        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 90 (max: 120), t 89, Dt 1, max-dt 1
+Fix precice: step 22250 window 89 iteration 1 complete
+   22250 9.3706430000000012    27430      349      259       15     4377        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 91 (max: 120), t 90, Dt 1, max-dt 1
+Fix precice: step 22500 window 90 iteration 1 complete
+   22500 9.478803000000001    27508      368      274       17     4350        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 92 (max: 120), t 91, Dt 1, max-dt 1
+Fix precice: step 22750 window 91 iteration 1 complete
+   22750 9.5870069999999998    27466      372      268        6     4320        8 
+(0) 01:12:11 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:11 [impl::ParticipantImpl]:458 in advance: [0mtime-window 93 (max: 120), t 92, Dt 1, max-dt 1
+Fix precice: step 23000 window 92 iteration 1 complete
+   23000 9.6945189999999997    27449        3        3       10     4320        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 94 (max: 120), t 93, Dt 1, max-dt 1
+Fix precice: step 23250 window 93 iteration 1 complete
+   23250 9.8016180000000013    27455      356      286       13     4413        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 95 (max: 120), t 94, Dt 1, max-dt 1
+Fix precice: step 23500 window 94 iteration 1 complete
+   23500 9.9100520000000003    27584      325      225       18     4470        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 96 (max: 120), t 95, Dt 1, max-dt 1
+Fix precice: step 23750 window 95 iteration 1 complete
+   23750 10.027471    27639      375      274       14     4443        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 97 (max: 120), t 96, Dt 1, max-dt 1
+Fix precice: step 24000 window 96 iteration 1 complete
+   24000 10.136548000000001    27604        0        0        6     4482        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 98 (max: 120), t 97, Dt 1, max-dt 1
+Fix precice: step 24250 window 97 iteration 1 complete
+   24250 10.244543    27531      357      273       13     4467        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 99 (max: 120), t 98, Dt 1, max-dt 1
+Fix precice: step 24500 window 98 iteration 1 complete
+   24500 10.352596    27453      346      245       13     4350        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 100 (max: 120), t 99, Dt 1, max-dt 1
+Fix precice: step 24750 window 99 iteration 1 complete
+   24750 10.461225000000001    27613      359      265       15     4317        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 101 (max: 120), t 100, Dt 1, max-dt 1
+Fix precice: step 25000 window 100 iteration 1 complete
+   25000 10.569473    27566        1        1       19     4320        8 
+(0) 01:12:12 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:12 [impl::ParticipantImpl]:458 in advance: [0mtime-window 102 (max: 120), t 101, Dt 1, max-dt 1
+Fix precice: step 25250 window 101 iteration 1 complete
+   25250 10.676524000000001    27459      342      244       23     4275        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 103 (max: 120), t 102, Dt 1, max-dt 1
+Fix precice: step 25500 window 102 iteration 1 complete
+   25500 10.784771000000001    27571      382      279       19     4341        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 104 (max: 120), t 103, Dt 1, max-dt 1
+Fix precice: step 25750 window 103 iteration 1 complete
+   25750 10.893496000000001    27579      365      242       11     4407        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 105 (max: 120), t 104, Dt 1, max-dt 1
+Fix precice: step 26000 window 104 iteration 1 complete
+   26000 11.001723    27462        1        1       12     4359        7 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 106 (max: 120), t 105, Dt 1, max-dt 1
+Fix precice: step 26250 window 105 iteration 1 complete
+   26250 11.10866    27445      361      262       18     4350        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 107 (max: 120), t 106, Dt 1, max-dt 1
+Fix precice: step 26500 window 106 iteration 1 complete
+   26500 11.217177    27536      353      247       11     4368        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 108 (max: 120), t 107, Dt 1, max-dt 1
+Fix precice: step 26750 window 107 iteration 1 complete
+   26750 11.325158    27387      376      273       16     4431        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 109 (max: 120), t 108, Dt 1, max-dt 1
+Fix precice: step 27000 window 108 iteration 1 complete
+   27000 11.433444    27366        1        1       16     4359        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 110 (max: 120), t 109, Dt 1, max-dt 1
+Fix precice: step 27250 window 109 iteration 1 complete
+   27250 11.539965    27295      360      264       17     4365        8 
+(0) 01:12:13 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:13 [impl::ParticipantImpl]:458 in advance: [0mtime-window 111 (max: 120), t 110, Dt 1, max-dt 1
+Fix precice: step 27500 window 110 iteration 1 complete
+   27500 11.647285    27399      382      283       18     4353        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 112 (max: 120), t 111, Dt 1, max-dt 1
+Fix precice: step 27750 window 111 iteration 1 complete
+   27750 11.755126000000001    27502      363      265        7     4320        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 113 (max: 120), t 112, Dt 1, max-dt 1
+Fix precice: step 28000 window 112 iteration 1 complete
+   28000 11.863371000000001    27530        0        0       14     4350        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 114 (max: 120), t 113, Dt 1, max-dt 1
+Fix precice: step 28250 window 113 iteration 1 complete
+   28250 11.970905    27459      338      253       11     4305        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 115 (max: 120), t 114, Dt 1, max-dt 1
+Fix precice: step 28500 window 114 iteration 1 complete
+   28500 12.079345    27413      353      260       16     4434        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 116 (max: 120), t 115, Dt 1, max-dt 1
+Fix precice: step 28750 window 115 iteration 1 complete
+   28750 12.187668    27510      363      260       18     4365        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 117 (max: 120), t 116, Dt 1, max-dt 1
+Fix precice: step 29000 window 116 iteration 1 complete
+   29000 12.295717    27427        0        0       14     4332        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 118 (max: 120), t 117, Dt 1, max-dt 1
+Fix precice: step 29250 window 117 iteration 1 complete
+   29250 12.402009    27200      315      240       14     4227        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 119 (max: 120), t 118, Dt 1, max-dt 1
+Fix precice: step 29500 window 118 iteration 1 complete
+   29500 12.508866000000001    27263      349      255       20     4203        8 
+(0) 01:12:14 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:14 [impl::ParticipantImpl]:458 in advance: [0mtime-window 120 (max: 120), t 119, Dt 1, max-dt 1
+Fix precice: step 29750 window 119 iteration 1 complete
+   29750 12.616576999999999    27394      317      232       16     4161        8 
+(0) 01:12:15 [cplscheme::BaseCouplingScheme]:407 in secondExchange: [0mTime window completed
+(0) 01:12:15 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 120, final time: 120
+Fix precice: step 30000 window 120 iteration 1 complete
+(0) 01:12:15 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+Fix precice: coupling finished at step 30000, stopping run
+   30000 12.724400000000001    27470        2        2       13     4242        8 
+Loop time of 12.7244 on 1 procs for 30000 steps with 27470 particles
+Performance: 2357.673 timesteps/s, 64.765 Mparticle-step/s
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Move    | 4.1186     | 4.1186     | 4.1186     |   0.0 | 32.37
+Coll    | 2.3174     | 2.3174     | 2.3174     |   0.0 | 18.21
+Sort    | 0.93249    | 0.93249    | 0.93249    |   0.0 |  7.33
+Comm    | 0.004921   | 0.004921   | 0.004921   |   0.0 |  0.04
+Modify  | 5.3408     | 5.3408     | 5.3408     |   0.0 | 41.97
+Output  | 0.004326   | 0.004326   | 0.004326   |   0.0 |  0.03
+MPI Sync| 0.001356   | 0.001356   | 0.001356   |   0.0 |  0.01
+Other   |            | 0.004608   |            |       |  0.04
+
+Particle moves    = 811877041 (812M)
+Cells touched     = 881586667 (882M)
+Particle comms    = 0 (0K)
+Boundary collides = 150207 (0.15M)
+Boundary exits    = 662375 (0.662M)
+SurfColl checks   = 15779266 (15.8M)
+SurfColl occurs   = 461682 (0.462M)
+Surf reactions    = 0 (0K)
+Collide attempts  = 10062358 (10.1M)
+Collide occurs    = 7406177 (7.41M)
+Gas reactions     = 0 (0K)
+Particles stuck   = 0
+Axisymm bad moves = 0
+
+Particle-moves/CPUsec/proc: 6.38047e+07
+Particle-moves/step: 27062.6
+Cell-touches/particle/step: 1.08586
+Particle comm iterations/step: 1
+Particle fraction communicated: 0
+Particle fraction colliding with boundary: 0.000185012
+Particle fraction exiting boundary: 0.000815856
+Surface-checks/particle/step: 0.0194355
+Surface-collisions/particle/step: 0.00056866
+Surface-reactions/particle/step: 0
+Collision-attempts/particle/step: 0.0123939
+Collisions/particle/step: 0.00912229
+Gas-reactions/particle/step: 0
+
+Particles: 27470 ave 27470 max 27470 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Cells:     4242 ave 4242 max 4242 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+GhostCell: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+EmptyCell: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+Surfs:     50 ave 50 max 50 min
+Histogram: 1 0 0 0 0 0 0 0 0 0
+GhostSurf: 0 ave 0 max 0 min
+Histogram: 1 0 0 0 0 0 0 0 0 0

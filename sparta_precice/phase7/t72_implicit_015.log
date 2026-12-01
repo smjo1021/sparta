@@ -1,0 +1,6 @@
+implicit-none-015 np=1 sparta_exit=0; 9 advances; 2250, stopping run; partner: PARTNER: finished after 8 windows
+none: windows 8 total iterations 9 max 2 converged 8
+implicit-aitken-015 np=1 sparta_exit=0; 10 advances; 2500, stopping run; partner: PARTNER: finished after 8 windows
+aitken: windows 8 total iterations 10 max 3 converged 8
+implicit-iqn-015 np=1 sparta_exit=0; 10 advances; 2500, stopping run; partner: PARTNER: finished after 8 windows
+iqn: windows 8 total iterations 10 max 3 converged 8

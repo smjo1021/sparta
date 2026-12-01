@@ -1,0 +1,4 @@
+Checking /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/config/precice-config-radeq2d-mpi.xml for syntax and basic setup issues...
+[36mWARNING: [0mpreCICE was compiled with OpenMPI and configured to use <m2n:mpi />, which can cause issues in connection build-up. Consider switching to sockets if you encounter problems. Ignore this warning if participants find each other and the simulation starts.
+[1m[38;2;000;128;000mNo major issues detected
+[0m

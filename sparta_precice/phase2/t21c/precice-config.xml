@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- T0.3 draft: SPARTA (DSMC, second participant) coupled to a material-response solver "MR"
+     (first participant, sets the time-window size). Names follow plan Section 2.1.
+     Mappings live on the MR side (serial participant), see plan Section 9.3. -->
+<precice-configuration>
+  <log>
+    <sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" />
+  </log>
+
+  <data:scalar name="HeatFlux" />
+  <data:scalar name="Pressure" />
+  <data:vector name="Shear" />
+  <data:scalar name="MassFlux" />
+  <data:scalar name="Temperature" />
+
+  <mesh name="SPARTA-Mesh" dimensions="2">
+    <use-data name="HeatFlux" />
+    <use-data name="Pressure" />
+    <use-data name="Shear" />
+    <use-data name="MassFlux" />
+    <use-data name="Temperature" />
+  </mesh>
+
+  <mesh name="MR-Mesh" dimensions="2">
+    <use-data name="HeatFlux" />
+    <use-data name="Pressure" />
+    <use-data name="Shear" />
+    <use-data name="MassFlux" />
+    <use-data name="Temperature" />
+  </mesh>
+
+  <participant name="SPARTA">
+    <provide-mesh name="SPARTA-Mesh" />
+    <write-data name="HeatFlux" mesh="SPARTA-Mesh" />
+    <write-data name="Pressure" mesh="SPARTA-Mesh" />
+    <write-data name="Shear" mesh="SPARTA-Mesh" />
+    <write-data name="MassFlux" mesh="SPARTA-Mesh" />
+    <read-data name="Temperature" mesh="SPARTA-Mesh" />
+    <export:vtu directory="precice-exports" />
+  </participant>
+
+  <participant name="MR">
+    <provide-mesh name="MR-Mesh" />
+    <receive-mesh name="SPARTA-Mesh" from="SPARTA" />
+    <mapping:nearest-neighbor direction="read" from="SPARTA-Mesh" to="MR-Mesh" constraint="consistent" />
+    <mapping:nearest-neighbor direction="write" from="MR-Mesh" to="SPARTA-Mesh" constraint="consistent" />
+    <read-data name="HeatFlux" mesh="MR-Mesh" />
+    <read-data name="Pressure" mesh="MR-Mesh" />
+    <read-data name="Shear" mesh="MR-Mesh" />
+    <read-data name="MassFlux" mesh="MR-Mesh" />
+    <write-data name="Temperature" mesh="MR-Mesh" />
+  </participant>
+
+  <m2n:sockets acceptor="MR" connector="SPARTA" exchange-directory=".." />
+
+  <coupling-scheme:serial-implicit>
+    <participants first="MR" second="SPARTA" />
+    <max-time value="1.0e-3" />
+    <time-window-size value="-1" method="first-participant" />
+    <max-iterations value="20" />
+    <exchange data="Temperature" mesh="SPARTA-Mesh" from="MR" to="SPARTA" initialize="true" />
+    <exchange data="HeatFlux" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="Pressure" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="Shear" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="MassFlux" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <relative-convergence-measure limit="1e-4" data="Temperature" mesh="SPARTA-Mesh" />
+    <acceleration:aitken>
+      <data name="HeatFlux" mesh="SPARTA-Mesh" />
+      <initial-relaxation value="0.5" />
+    </acceleration:aitken>
+  </coupling-scheme:serial-implicit>
+</precice-configuration>

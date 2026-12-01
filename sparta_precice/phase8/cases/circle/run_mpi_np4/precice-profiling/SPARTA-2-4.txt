@@ -1,0 +1,1 @@
+{"name":"SPARTA","rank":2,"size":4,"unix_us":"1795841889851950","tinit":"2026-11-27T23:58:09.950","mode":"fundamental","compression":false,"file_version":2}

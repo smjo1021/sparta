@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Phase 5 T5.2: MR prescribes emission properties (2 scalars + one 2-D vector) on a conformal mesh; 3 windows. -->
+<precice-configuration>
+  <log><sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" /></log>
+  <data:scalar name="BlowingDensity" /><data:scalar name="BlowingTemperature" /><data:vector name="BlowingVelocity" />
+  <mesh name="SPARTA-Mesh" dimensions="2"><use-data name="BlowingDensity" /><use-data name="BlowingTemperature" /><use-data name="BlowingVelocity" /></mesh>
+  <mesh name="MR-Mesh" dimensions="2"><use-data name="BlowingDensity" /><use-data name="BlowingTemperature" /><use-data name="BlowingVelocity" /></mesh>
+  <participant name="SPARTA">
+    <provide-mesh name="SPARTA-Mesh" />
+    <read-data name="BlowingDensity" mesh="SPARTA-Mesh" /><read-data name="BlowingTemperature" mesh="SPARTA-Mesh" /><read-data name="BlowingVelocity" mesh="SPARTA-Mesh" />
+  </participant>
+  <participant name="MR">
+    <provide-mesh name="MR-Mesh" />
+    <receive-mesh name="SPARTA-Mesh" from="SPARTA" />
+    <mapping:nearest-neighbor direction="write" from="MR-Mesh" to="SPARTA-Mesh" constraint="consistent" />
+    <write-data name="BlowingDensity" mesh="MR-Mesh" /><write-data name="BlowingTemperature" mesh="MR-Mesh" /><write-data name="BlowingVelocity" mesh="MR-Mesh" />
+  </participant>
+  <m2n:sockets acceptor="MR" connector="SPARTA" exchange-directory="." />
+  <coupling-scheme:serial-explicit>
+    <participants first="MR" second="SPARTA" />
+    <max-time-windows value="3" />
+    <time-window-size value="1.0" />
+    <exchange data="BlowingDensity" mesh="SPARTA-Mesh" from="MR" to="SPARTA" />
+    <exchange data="BlowingTemperature" mesh="SPARTA-Mesh" from="MR" to="SPARTA" />
+    <exchange data="BlowingVelocity" mesh="SPARTA-Mesh" from="MR" to="SPARTA" />
+  </coupling-scheme:serial-explicit>
+</precice-configuration>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- SPARTA-to-SPARTA mirror example: two SPARTA participants, parallel-explicit, each reads the other one's heat flux; 8 windows. -->
+<precice-configuration>
+  <log><sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" /></log>
+  <data:scalar name="HeatFluxA" />
+  <data:scalar name="HeatFluxB" />
+  <mesh name="Mesh-A" dimensions="2"><use-data name="HeatFluxA" /><use-data name="HeatFluxB" /></mesh>
+  <mesh name="Mesh-B" dimensions="2"><use-data name="HeatFluxA" /><use-data name="HeatFluxB" /></mesh>
+  <participant name="SPARTA-A">
+    <provide-mesh name="Mesh-A" />
+    <receive-mesh name="Mesh-B" from="SPARTA-B" />
+    <mapping:nearest-neighbor direction="read" from="Mesh-B" to="Mesh-A" constraint="consistent" />
+    <write-data name="HeatFluxA" mesh="Mesh-A" />
+    <read-data name="HeatFluxB" mesh="Mesh-A" />
+  </participant>
+  <participant name="SPARTA-B">
+    <provide-mesh name="Mesh-B" />
+    <receive-mesh name="Mesh-A" from="SPARTA-A" />
+    <mapping:nearest-neighbor direction="read" from="Mesh-A" to="Mesh-B" constraint="consistent" />
+    <write-data name="HeatFluxB" mesh="Mesh-B" />
+    <read-data name="HeatFluxA" mesh="Mesh-B" />
+  </participant>
+  <m2n:sockets acceptor="SPARTA-A" connector="SPARTA-B" exchange-directory="." />
+  <coupling-scheme:parallel-explicit>
+    <participants first="SPARTA-A" second="SPARTA-B" />
+    <max-time-windows value="8" />
+    <time-window-size value="1.0" />
+    <exchange data="HeatFluxA" mesh="Mesh-A" from="SPARTA-A" to="SPARTA-B" />
+    <exchange data="HeatFluxB" mesh="Mesh-B" from="SPARTA-B" to="SPARTA-A" />
+  </coupling-scheme:parallel-explicit>
+</precice-configuration>

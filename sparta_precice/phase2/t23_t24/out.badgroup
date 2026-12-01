@@ -1,0 +1,30 @@
+SPARTA (27 Aug 2026)
+Running on 1 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.00012 secs
+  create/ghost percent = 73.3333 26.6667
+Reading surface file ...
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541063193296 0.303541063193294 = cell-wise and global flow volume
+  CPU time = 0.000159 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 25.1572 18.239 1.88679 43.3962 11.3208 10.6918 0
+  surf2grid time = 6.9e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 33.3333 10.1449 15.942 5.7971 8.69565 18.8406
+ERROR: Fix precice group ID does not exist (/Users/ay807100/Documents/Codebase/sparta_new/sparta/src/PRECICE/fix_precice.cpp:58)
+Last command: fix                 pc precice nogroup 250 precice-config.xml SPARTA SPARTA-Mesh
+--------------------------------------------------------------------------
+
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-CECSH7WH66J0LX-98203@1,0]
+   Exit code:    1
+--------------------------------------------------------------------------

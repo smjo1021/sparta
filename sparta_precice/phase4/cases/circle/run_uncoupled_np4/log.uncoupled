@@ -1,0 +1,146 @@
+SPARTA (27 Aug 2026)
+Running on 4 MPI task(s)
+################################################################################
+# hypersonic flow around a 2D circle
+# non-reacting argon flow
+# grid adptation
+# diffuse surface with temperature adjustment
+#
+# Note:
+#  - The "comm/sort” option to the “global” command is used to match MPI runs.
+#  - The “twopass” option is used to match Kokkos runs.
+# The "comm/sort" and "twopass" options should not be used for production runs.
+################################################################################
+
+seed	    	    12345
+dimension   	    2
+global		    nrho 4.247e19 fnum 7e14 gridcut 0.01                     comm/style all comm/sort yes
+timestep            3.5e-7
+
+boundary	    o ro p
+create_box          -0.2 0.65 0.0 0.4 -0.5 0.5
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+create_grid 	    30 15 1 block * * *
+Created 450 child grid cells
+  CPU time = 0.000201 secs
+  create/ghost percent = 68.6567 31.3433
+
+species             ar.species Ar
+mixture             all vstream 2634.1 0 0 temp 200.0
+
+collide             vss all ar.vss
+collide_modify      vremax 1000 yes
+
+read_surf	    circle.surf group 1
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541 0.303541 = cell-wise and global flow volume
+  CPU time = 0.000376 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 63.5638 11.4362 0.531915 19.4149 5.05319 6.64894 0
+  surf2grid time = 7.3e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 26.0274 15.0685 9.58904 15.0685 8.21918 15.0685
+
+compute             1 surf all all etot press shx shy mflux
+compute             2 surf all all etot norm flow
+fix                 1 ave/surf all 1 250 250 c_1[*] ave one
+fix                 2 ave/surf all 1 250 250 c_2[1] ave one
+compute             qsum reduce sum f_2
+
+surf_collide        1 diffuse 300.0 1.0
+surf_modify         1 collide 1
+
+fix                 in emit/face all xlo twopass
+create_particles    all n 0 twopass
+Created 18416 particles
+  CPU time = 0.000333 secs
+
+compute             3 grid all all nrho
+compute             4 thermal/grid all all temp
+fix                 3 ave/grid all 1 250 250 c_3[*] c_4[*] ave one
+
+compute             1b lambda/grid f_3[1] f_3[2] lambda knall
+
+fix                 10 adapt 250 all refine coarsen value c_1b[2] 2.0 4.5                     combine min thresh less more cells 2 2 1
+
+#dump                2 surf all 250 dump.circle.adjust id s_temperature f_1[*]
+
+stats_style         step cpu np nattempt ncoll nscoll ngrid maxlevel c_qsum
+stats_modify        flush yes format float %.17g
+stats               250
+
+dump                ds surf all 250 dump.surf.txt id f_1[*] f_2
+dump_modify         ds format float %.17g
+run                 1000
+Memory usage per proc in Mbytes:
+  particles (ave,min,max) = 1.5625 1.5625 1.5625
+  grid      (ave,min,max) = 1.51379 1.51379 1.51379
+  surf      (ave,min,max) = 0.00514984 0.00514984 0.00514984
+  modify    (ave,min,max) = 0.0228882 0.0214233 0.024353
+  total     (ave,min,max) = 3.10433 3.10287 3.1058
+Step CPU Np Natt Ncoll Nscoll Ngrid Maxlevel c_qsum 
+       0 0    18416        0        0        0      450        1 0 
+     250 0.016603999999999994    18071      106       65       10     1593        2 3434.6201452301866 
+     500 0.037112000000000006    18675      200      130       17     2106        3 2652.2073280764744 
+     750 0.062260999999999983    20563      245      170       19     2283        4 2281.0758279635984 
+    1000 0.092359999999999998    22097        9        8       19     2748        5 2039.0749189604478 
+Loop time of 0.092374 on 4 procs for 1000 steps with 22097 particles
+Performance: 10825.557 timesteps/s, 239.212 Mparticle-step/s
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Move    | 0.006157   | 0.024219   | 0.040216   |   7.8 | 26.22
+Coll    | 0.00235    | 0.009562   | 0.016013   |   5.0 | 10.35
+Sort    | 0.001226   | 0.0042267  | 0.005523   |   2.7 |  4.58
+Comm    | 0.0015     | 0.001718   | 0.001906   |   0.4 |  1.86
+Modify  | 0.008902   | 0.021277   | 0.026498   |   5.0 | 23.03
+Output  | 0.0002     | 0.00020975 | 0.000228   |   0.0 |  0.23
+MPI Sync| 0.001773   | 0.031084   | 0.072004   |  14.6 | 33.65
+Other   |            | 7.8e-05    |            |       |  0.08
+
+Particle moves    = 19375895 (19.4M)
+Cells touched     = 20549977 (20.5M)
+Particle comms    = 21359 (21.4K)
+Boundary collides = 2147 (2.15K)
+Boundary exits    = 18740 (18.7K)
+SurfColl checks   = 2281180 (2.28M)
+SurfColl occurs   = 15085 (15.1K)
+Surf reactions    = 0 (0K)
+Collide attempts  = 177757 (0.178M)
+Collide occurs    = 125430 (0.125M)
+Reactions         = 0 (0K)
+Particles stuck   = 0
+Axisymm bad moves = 0
+
+Particle-moves/CPUsec/proc: 5.24387e+07
+Particle-moves/step: 19375.9
+Cell-touches/particle/step: 1.06059
+Particle comm iterations/step: 1
+Particle fraction communicated: 0.00110235
+Particle fraction colliding with boundary: 0.000110808
+Particle fraction exiting boundary: 0.000967181
+Surface-checks/particle/step: 0.117733
+Surface-collisions/particle/step: 0.000778545
+Surf-reactions/particle/step: 0
+Collision-attempts/particle/step: 0.00917413
+Collisions/particle/step: 0.00647351
+Reactions/particle/step: 0
+
+Particles: 5524.25 ave 8206 max 660 min
+Histogram: 1 0 0 0 0 0 1 0 0 2
+Cells:      687 ave 1545 max 111 min
+Histogram: 1 0 1 1 0 0 0 0 0 1
+GhostCell: 49.75 ave 74 max 31 min
+Histogram: 2 0 0 0 0 0 0 1 0 1
+EmptyCell: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+Surfs:    50 ave 50 max 50 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+GhostSurf: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0

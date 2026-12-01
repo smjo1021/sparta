@@ -1,0 +1,9 @@
+Test project /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi_precice
+    Start 243: mac_mpi.in.circle.radeq.mpi_1
+1/2 Test #243: mac_mpi.in.circle.radeq.mpi_1 ....   Passed    1.49 sec
+    Start 244: mac_mpi.in.circle.radeq.mpi_4
+2/2 Test #244: mac_mpi.in.circle.radeq.mpi_4 ....   Passed    1.15 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   2.64 sec

@@ -1,0 +1,526 @@
+==> Auto-updating Homebrew...
+Adjust how often this is run with `$HOMEBREW_AUTO_UPDATE_SECS` or disable with
+`$HOMEBREW_NO_AUTO_UPDATE=1`. Hide these hints with `$HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+==> Downloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:832729e175b3c0864c8417ebc2bdcf1509e3856a08bd866c8bb0de806da6964e
+#=#=#                                                                          ##O#-#                                                                         ##O=#  #                                                                                                                                                  1.2%#######                                                                   10.8%###############################                                           43.2%####################################################                      73.0%######################################################################## 100.0%
+==> Pouring portable-ruby-4.0.10.arm64_big_sur.bottle.tar.gz
+==> Auto-updated Homebrew!
+Updated 2 taps (homebrew/core and homebrew/cask).
+==> New Formulae
+abtop: Terminal monitor for AI coding agent sessions
+ade: Graph construction, manipulation, and processing framework
+agent-deck: Terminal command center for AI coding agents
+agent-desktop: Native desktop automation CLI for AI agents
+apicula: Open source tools for Gowin FPGAs
+arm-optimized-routines: Optimized implementations of various library functions for Arm processors
+beszel: Lightweight server monitoring with historical data, Docker stats, and alerts
+beszel-agent: Agent for the Beszel lightweight server monitoring platform
+blint: Security linter and SBOM generator for binaries
+calcure: Modern TUI calendar and task manager
+csound-plugins: Additional opcodes for Csound
+curl-impersonate: Curl build that makes HTTP requests look like they came from a real browser
+cx: CLI for querying and managing Coralogix observability data
+designcraft-cli: Headless DesignCraft CLI and MCP server to script, export and validate layouts
+dezoomify-cli: Download zoomable images from museum websites, image galleries, and map viewers
+discordchatexporter: Saves Discord chat logs to a file
+dotnet@10: .NET Core
+drydock: Dashboard for a fleet of Git repositories
+emeraldian: Terminal UI for Obsidian vaults, with a graph and an assistant
+engram: Persistent memory system for AI coding agents
+entire-cli: Capture AI agent sessions in your Git workflow
+gam: Command-line management for Google Workspace
+gemini-api-cli: CLI for Gemini models, media generation, and managed agents
+globus-cli: Command-line interface to Globus
+goda: Go dependency analysis toolkit
+godu: Simple golang utility helping to discover large files/folders
+goose-lang: Systems programming language with flat, pointer-free data structures
+gridcraft-cli: Headless GridCraft CLI and MCP server to inspect, convert and script workbooks
+gtk4-layer-shell: GTK4 library to create desktop components using the Layer Shell Wayland protocol
+hoppr: Collects, processes and bundles components listed in CycloneDX SBOMs
+ikea-availability-checker: Check availability of IKEA products in stores and countries
+jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
+knife: Reverse engineering toolkit for PE, ELF, and Mach-O binaries
+krunkit: CLI tool to start VMs with libkrun
+lan-orangutan: Self-hosted network scanner and device inventory with a web dashboard
+libgovirt: GObject-based library to access oVirt REST API
+libkrun: Dynamic library providing KVM-based process isolation capabilities
+libkrunfw: Dynamic library bundling the guest payload consumed by libkrun
+libpkl: C library calling into Pkl's message passing API
+libxml++@2: C++ wrapper for libxml
+lightcraft-cli: Headless LightCraft CLI and MCP server to develop and export photos
+llamastash: Terminal-native local LLM orchestrator and proxy
+lovable-oj: Experimental next generation frontend tooling
+lsoff: List listening TCP and UDP ports
+mdspan: Reference implementation of mdspan targeting C++23
+meow: High-performance, rule-based tunneling proxy kernel
+muvm: Run programs from your system in a microVM
+nelm@1: Kubernetes deployment tool that manages and deploys Helm Charts
+netbird: Securely connects across any network with one identity-based platform
+nextpnr-himbaechel: Portable FPGA place and route tool for Gowin FPGAs
+oscar64: C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502
+otel-tui: Terminal OpenTelemetry viewer
+percona-xtrabackup@8.4: Open source hot backup tool for InnoDB and XtraDB databases
+php@8.5: General-purpose scripting language
+postgresql@19: Object-relational database system
+rea: Reverse engineering CLI and MCP server for agents
+roborev: Background code review with AI agents
+ryl: Fast YAML linter and formatter written in Rust
+safe-chain: Malware protection for npm, yarn, pnpm, pip, uv and other package managers
+sbom-tools: SBOM multi-tool: diff, quality, compliance, vulnerability tracking, VEXes, etc.
+sbomasm: Tool to assemble and edit SBOMs
+sbomqs: SBOM quality scorer and compliance checker
+sping: Real-time connectivity monitor with network diagnostics
+sqlmux: Terminal database client with tmux-style panes and Vim keybindings
+ssh-tpm-agent: SSH agent for Trusted Platform Module (TPM) key storage
+strobealign: Fast short-read aligner using dynamic seed size with strobemers
+svt-jpegxs: JPEG XS codec
+tennis: Print stylish CSV tables in your terminal
+tidemail: TUI email client, supports IMAP, Gmail & Outlook OAuth
+toit: High-level programming language and SDK
+upki: Implements platform-independent browser-grade certificate infrastructure
+upmd: Run tasks and dependency-aware workflows from Markdown
+uutils-grep: Cross-platform Rust rewrite of GNU grep
+uutils-sed: Cross-platform Rust rewrite of GNU sed
+vectorcraft-cli: Headless VectorCraft CLI and MCP server to convert, inspect and script artwork
+wordcraft-cli: Headless WordCraft CLI and MCP server to convert, inspect and script documents
+ziggy: Data serialization language for expressing clear API messages, config files, etc
+zmij: Fast floating-point-to-string conversion library for C and C++
+
+You have 49 outdated formulae installed.
+
+Warning: Your Homebrew's prefix is not /opt/homebrew.
+
+Some of Homebrew's bottles (binary packages) cannot be used with this prefix.
+
+Consider uninstalling Homebrew and reinstalling into the default prefix.
+
+==> Downloading bottle manifests
+✔︎ Bottle Manifest precice (3.5.0_1)
+==> Would install 1 formula:
+precice 3.5.0_1 (1.7MB)
+==> Would install 14 dependencies for precice:
+icu4c@79      79.1
+boost         1.92.0_1
+eigen         5.0.1
+metis         5.1.0
+libomp        23.1.6
+ginkgo        1.11.0
+mdspan        5.3.0
+kokkos        5.3.0
+openblas      0.3.34
+numpy         2.5.5
+fftw          3.3.11
+scalapack     2.2.3
+suite-sparse  7.14.1
+petsc         3.26.1
+==> Would upgrade 12 dependencies for precice:
+lz4              1.10.0     -> 1.11.1
+zstd             1.5.7_1    -> 1.6.0
+hwloc            2.14.0     -> 2.16.0
+ca-certificates  2026-10-20 -> 2026-11-05
+libevent         2.1.13     -> 2.1.13_1
+open-mpi         5.0.10     -> 5.0.11
+libaec           1.1.7      -> 1.1.8
+pkgconf          3.0.8      -> 3.0.11
+hdf5-mpi         2.2.0      -> 2.3.0
+cmake            4.4.4      -> 4.5.1
+sqlite           3.54.0     -> 3.54.1
+python@3.15      3.15.0     -> 3.15.2
+==> 6 homebrew/core formulae that would build from source
+boost
+open-mpi
+pkgconf
+suite-sparse
+petsc
+python@3.15
+Warning: Building boost from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Formula/b/boost.rb
+Already downloaded: /Users/ay807100/Library/Caches/Homebrew/downloads/d7737765be85f044ab833c01f0ffb7212f0950f95939c5031a87c8b1af54edde--boost.rb
+Warning: Building open-mpi from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Formula/o/open-mpi.rb
+Already downloaded: /Users/ay807100/Library/Caches/Homebrew/downloads/32e62ba7830261ca81ac7d214358cd72c3a190914304d0a89b1a17a51fd80456--open-mpi.rb
+Warning: Building pkgconf from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Formula/p/pkgconf.rb
+Already downloaded: /Users/ay807100/Library/Caches/Homebrew/downloads/25bf83cbb21e7484d5e4044f6f64b7b282b47ce3831d410e71019315ed82c5bf--pkgconf.rb
+Warning: Building suite-sparse from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Formula/s/suite-sparse.rb
+Already downloaded: /Users/ay807100/Library/Caches/Homebrew/downloads/ae259c7e9684dadbc901345a4fb15a3adb1433b7b502e834befa1d13a0f1cc1c--suite-sparse.rb
+Warning: Building petsc from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+Warning: Building python@3.15 from source as the bottle needs:
+- `HOMEBREW_CELLAR=/opt/homebrew/Cellar` (yours is /Users/ay807100/homebrew/Cellar)
+- `HOMEBREW_PREFIX=/opt/homebrew` (yours is /Users/ay807100/homebrew)
+Your prefix `/Users/ay807100/homebrew` is 24 characters long, but this bottle can only be relocated to a prefix with a maximum length of 13 characters.
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Formula/p/python@3.15.rb
+Already downloaded: /Users/ay807100/Library/Caches/Homebrew/downloads/67ac416cc86ac8a7b323d8999626ec3d44c4469e27ba5cc93dee0dd12733fad2--python@3.15.rb
+==> Downloading https://raw.githubusercontent.com/Homebrew/homebrew-core/2529bc841d75d0735d3d9afbedce2723e2cdeef7/Patches/python/3.13-sysconfig.diff
+==> Fetching downloads for: precice
+✔︎ Bottle precice (3.5.0_1)
+✔︎ Bottle Manifest icu4c@79 (79.1)
+✔︎ Bottle icu4c@79 (79.1)
+✔︎ Bottle Manifest lz4 (1.11.1)
+✔︎ Bottle lz4 (1.11.1)
+✔︎ Bottle Manifest zstd (1.6.0)
+✔︎ Bottle zstd (1.6.0)
+✔︎ API Source boost.rb
+✔︎ Formula boost (1.92.0)
+✔︎ Bottle Manifest eigen (5.0.1)
+✔︎ Bottle eigen (5.0.1)
+✔︎ Bottle Manifest metis (5.1.0)
+✔︎ Bottle metis (5.1.0)
+✔︎ Bottle Manifest hwloc (2.16.0)
+✔︎ Bottle hwloc (2.16.0)
+✔︎ Bottle Manifest ca-certificates (2026-11-05)
+✔︎ Bottle ca-certificates (2026-11-05)
+✔︎ Bottle Manifest libevent (2.1.13_1)
+✔︎ Bottle libevent (2.1.13_1)
+✔︎ API Source open-mpi.rb
+✔︎ Formula open-mpi (5.0.11)
+✔︎ Bottle Manifest libomp (23.1.6)
+✔︎ Bottle libomp (23.1.6)
+✔︎ Bottle Manifest ginkgo (1.11.0)
+✔︎ Bottle ginkgo (1.11.0)
+✔︎ Bottle Manifest mdspan (5.3.0)
+✔︎ Bottle mdspan (5.3.0)
+✔︎ Bottle Manifest kokkos (5.3.0)
+✔︎ Bottle kokkos (5.3.0)
+✔︎ Bottle Manifest openblas (0.3.34)
+✔︎ Bottle openblas (0.3.34)
+✔︎ Bottle Manifest numpy (2.5.5)
+✔︎ Bottle numpy (2.5.5)
+✔︎ Bottle Manifest fftw (3.3.11)
+✔︎ Bottle fftw (3.3.11)
+✔︎ Bottle Manifest libaec (1.1.8)
+✔︎ Bottle libaec (1.1.8)
+✔︎ API Source pkgconf.rb
+✔︎ Formula pkgconf (3.0.11)
+✔︎ Bottle Manifest hdf5-mpi (2.3.0)
+✔︎ Bottle hdf5-mpi (2.3.0)
+✔︎ Bottle Manifest scalapack (2.2.3)
+✔︎ Bottle scalapack (2.2.3)
+✔︎ Bottle Manifest cmake (4.5.1)
+✔︎ Bottle cmake (4.5.1)
+✔︎ API Source suite-sparse.rb
+✔︎ API Source petsc.rb
+✔︎ Formula petsc (3.26.1)
+✔︎ Bottle Manifest sqlite (3.54.1)
+✔︎ Bottle sqlite (3.54.1)
+✔︎ API Source python@3.15.rb
+✔︎ Resource python@3.15--flit-core
+✔︎ Resource python@3.15--pip
+✔︎ Formula python@3.15 (3.15.2)
+✔︎ Formula suite-sparse (7.14.1)
+==> Installing dependencies for precice: icu4c@79, lz4, boost, eigen, metis, hwloc, ca-certificates, libevent, open-mpi, libomp, ginkgo, mdspan, kokkos, openblas, numpy, fftw, libaec, pkgconf, scalapack, cmake, suite-sparse, petsc, sqlite and python@3.15
+==> Installing precice dependency: icu4c@79 (79.1)
+==> Pouring icu4c@79--79.1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/icu4c@79/79.1: 279 files, 88.6MB
+==> Upgrading precice dependency: lz4 (1.10.0 -> 1.11.1)
+==> Pouring lz4--1.11.1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/lz4/1.11.1: 28 files, 835.7KB
+==> Installing precice dependency: boost (1.92.0_1)
+[34m==>[0m [1m./bootstrap.sh --prefix=/Users/ay807100/homebrew/Cellar/boost/1.92.0_1 --lib[0m
+[34m==>[0m [1m./b2 headers[0m
+[34m==>[0m [1m./b2 --prefix=/Users/ay807100/homebrew/Cellar/boost/1.92.0_1 --libdir=/Users[0m
+🍺  /Users/ay807100/homebrew/Cellar/boost/1.92.0_1: 16,678 files, 358.5MB, built in 7 minutes
+==> Installing precice dependency: eigen (5.0.1)
+==> Pouring eigen--5.0.1.all.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/eigen/5.0.1: 615 files, 10.2MB
+==> Installing precice dependency: metis (5.1.0)
+==> Pouring metis--5.1.0.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/metis/5.1.0: 19 files, 12.6MB
+==> Upgrading precice dependency: hwloc (2.14.0 -> 2.16.0)
+==> Pouring hwloc--2.16.0.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/hwloc/2.16.0: 1,024 files, 11.3MB
+==> Upgrading precice dependency: ca-certificates (2026-10-20 -> 2026-11-05)
+==> Pouring ca-certificates--2026-11-05.all.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/ca-certificates/2026-11-05: 5 files, 196.1KB
+==> Upgrading precice dependency: libevent (2.1.13 -> 2.1.13_1)
+==> Pouring libevent--2.1.13_1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/libevent/2.1.13_1: 58 files, 2.3MB
+==> Upgrading precice dependency: open-mpi (5.0.10 -> 5.0.11)
+[34m==>[0m [1m./configure --disable-silent-rules --enable-ipv6 --enable-mca-no-build=reach[0m
+[34m==>[0m [1mmake all[0m
+[34m==>[0m [1mmake check[0m
+[34m==>[0m [1mmake install[0m
+🍺  /Users/ay807100/homebrew/Cellar/open-mpi/5.0.11: 2,347 files, 77.2MB, built in 9 minutes
+==> Installing precice dependency: libomp (23.1.6)
+==> Pouring libomp--23.1.6.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/libomp/23.1.6: 11 files, 1.8MB
+==> Installing precice dependency: ginkgo (1.11.0)
+==> Pouring ginkgo--1.11.0.arm64_tahoe.bottle.1.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/ginkgo/1.11.0: 194 files, 166.9MB
+==> Installing precice dependency: mdspan (5.3.0)
+==> Pouring mdspan--5.3.0.all.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/mdspan/5.3.0: 49 files, 390.9KB
+==> Installing precice dependency: kokkos (5.3.0)
+==> Pouring kokkos--5.3.0.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/kokkos/5.3.0: 601 files, 6.3MB
+==> Installing precice dependency: openblas (0.3.34)
+==> Pouring openblas--0.3.34.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/openblas/0.3.34: 30 files, 40.4MB
+==> Installing precice dependency: numpy (2.5.5)
+==> Pouring numpy--2.5.5.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/numpy/2.5.5: 1,855 files, 39.7MB
+==> Installing precice dependency: fftw (3.3.11)
+==> Pouring fftw--3.3.11.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/fftw/3.3.11: 74 files, 8.8MB
+==> Upgrading precice dependency: libaec (1.1.7 -> 1.1.8)
+==> Pouring libaec--1.1.8.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/libaec/1.1.8: 23 files, 225.2KB
+==> Upgrading precice dependency: pkgconf (3.0.8 -> 3.0.11)
+[34m==>[0m [1m./configure --disable-silent-rules --with-pkg-config-dir=/Users/ay807100/hom[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install[0m
+🍺  /Users/ay807100/homebrew/Cellar/pkgconf/3.0.11: 35 files, 754KB, built in 20 seconds
+==> Installing precice dependency: scalapack (2.2.3)
+==> Pouring scalapack--2.2.3.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/scalapack/2.2.3: 28 files, 4.5MB
+==> Upgrading precice dependency: cmake (4.4.4 -> 4.5.1)
+==> Pouring cmake--4.5.1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/cmake/4.5.1: 4,291 files, 70.8MB
+==> Installing precice dependency: suite-sparse (7.14.1)
+[34m==>[0m [1mcmake -S . -B build -DCMAKE_INSTALL_RPATH=@loader_path/../lib[0m
+[34m==>[0m [1mcmake --build build[0m
+[34m==>[0m [1mcmake --install build[0m
+🍺  /Users/ay807100/homebrew/Cellar/suite-sparse/7.14.1: 258 files, 50.7MB, built in 12 minutes
+==> Installing precice dependency: petsc (3.26.1)
+[34m==>[0m [1m./configure --with-debugging=0 --with-scalar-type=real --with-x=0 --CC=mpicc[0m
+[34m==>[0m [1mmake all[0m
+[34m==>[0m [1mmake install[0m
+🍺  /Users/ay807100/homebrew/Cellar/petsc/3.26.1: 8,177 files, 84.8MB, built in 4 minutes 36 seconds
+==> Upgrading precice dependency: sqlite (3.54.0 -> 3.54.1)
+==> Pouring sqlite--3.54.1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/sqlite/3.54.1: 13 files, 5.4MB
+==> Upgrading precice dependency: python@3.15 (3.15.0 -> 3.15.2)
+[34m==>[0m [1mPatching[0m
+[34m==>[0m [1mApplying python/3.13-sysconfig.diff[0m
+[34m==>[0m [1m./configure --enable-ipv6 --datarootdir=/Users/ay807100/homebrew/Cellar/pyth[0m
+[34m==>[0m [1mmake[0m
+[34m==>[0m [1mmake install PYTHONAPPSDIR=/Users/ay807100/homebrew/Cellar/python@3.15/3.15.[0m
+[34m==>[0m [1mmake frameworkinstallextras PYTHONAPPSDIR=/Users/ay807100/homebrew/Cellar/py[0m
+[34m==>[0m [1m/Users/ay807100/homebrew/Cellar/python@3.15/3.15.2/bin/python3.15 -m venv /p[0m
+[34m==>[0m [1m/private/tmp/s-qHCxPx6Y/pythonA3.15-20261127-61947-6xpbpm/Python-3.15.2/whl_[0m
+[34m==>[0m [1m/private/tmp/s-qHCxPx6Y/pythonA3.15-20261127-61947-6xpbpm/Python-3.15.2/whl_[0m
+[34m==>[0m [1m/Users/ay807100/homebrew/Cellar/python@3.15/3.15.2/bin/python3.15 -Im ensure[0m
+[34m==>[0m [1m/Users/ay807100/homebrew/Cellar/python@3.15/3.15.2/bin/python3.15 -Im pip in[0m
+🍺  /Users/ay807100/homebrew/Cellar/python@3.15/3.15.2: 10,548 files, 261.5MB, built in 5 minutes
+==> Installing precice
+==> Pouring precice--3.5.0_1.arm64_tahoe.bottle.tar.gz
+🍺  /Users/ay807100/homebrew/Cellar/precice/3.5.0_1: 47 files, 6.3MB
+==> `brew cleanup` has not been run in the last 30 days, running now...
+Disable this behaviour by setting `HOMEBREW_NO_INSTALL_CLEANUP=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+Removing: /Users/ay807100/Library/Caches/Homebrew/boost--1.92.0.tar.xz... (52.6MB)
+Removing: /Users/ay807100/homebrew/Cellar/ca-certificates/2026-09-25... (5 files, 204.4KB)
+Removing: /Users/ay807100/homebrew/Cellar/ca-certificates/2026-10-20... (5 files, 196.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/ca-certificates--2026-09-25... (112.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/ca-certificates--2026-10-20... (109.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/ca-certificates_bottle_manifest--2026-09-25... (8.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/ca-certificates_bottle_manifest--2026-10-20... (8.1KB)
+Removing: /Users/ay807100/homebrew/Cellar/cmake/4.4.4... (4,157 files, 67.2MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/cmake--4.4.4... (19.8MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/cmake_bottle_manifest--4.4.4-1... (21.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/freetype--2.15.0... (1.1MB)
+Removing: /Users/ay807100/homebrew/Cellar/glib/2.90.0... (501 files, 39.7MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/glib--2.90.0.tar.xz... (5.8MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/glib--gobject-introspection--1.86.0.tar.xz... (1.1MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/gnupg--2.5.24.tar.bz2... (8.4MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/gnupg--patch--0a0acd2f7f25723f3f84ec5c4ecf03b786d73ca61c48487d4d00c0559be89d66.patch... (2.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/gnupg--patch--93817449be3f93dcade3d79960e33e72959f54f95ff6108f22176bef28111f2b.patch... (1.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/gobject-introspection--mako--1.4.3.tar.gz... (412.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/harfbuzz--14.6.0... (3.9MB)
+Removing: /Users/ay807100/homebrew/Cellar/hwloc/2.14.0... (994 files, 11.2MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/hwloc--2.14.0... (4.5MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/hwloc--2.15.0... (4.5MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/hwloc_bottle_manifest--2.14.0... (24.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/hwloc_bottle_manifest--2.15.0... (23.6KB)
+Removing: /Users/ay807100/homebrew/Cellar/libaec/1.1.7... (23 files, 222.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libaec--1.1.7... (57.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libaec_bottle_manifest--1.1.7-1... (15.2KB)
+Removing: /Users/ay807100/homebrew/Cellar/libevent/2.1.13... (58 files, 2.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libevent--2.1.13... (723.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libevent_bottle_manifest--2.1.13... (10.7KB)
+Removing: /Users/ay807100/homebrew/Cellar/libpng/1.6.58... (28 files, 1.4MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libpng--1.6.58... (459.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libpng_bottle_manifest--1.6.58... (11.1KB)
+Removing: /Users/ay807100/homebrew/Cellar/lz4/1.10.0... (24 files, 759.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/lz4--1.10.0... (283KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/lz4_bottle_manifest--1.10.0-2... (13.1KB)
+Removing: /Users/ay807100/homebrew/Cellar/open-mpi/5.0.10... (2,326 files, 71.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/open-mpi--5.0.10.tar.bz2... (30.6MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/open-mpi_bottle_manifest--5.0.10... (114.8KB)
+Removing: /Users/ay807100/homebrew/Cellar/openjpeg/2.5.4... (512 files, 14.7MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/openjpeg--2.5.4... (2.2MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/openjpeg_bottle_manifest--2.5.4... (25.6KB)
+Removing: /Users/ay807100/homebrew/Cellar/openssl@4/4.0.3... (6,811 files, 23.8MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/openssl@4--4.0.3.tar.gz... (55.2MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/openssl@4_bottle_manifest--4.0.3... (19.5KB)
+Removing: /Users/ay807100/homebrew/Cellar/pkgconf/3.0.7... (35 files, 750.9KB)
+Removing: /Users/ay807100/homebrew/Cellar/pkgconf/3.0.8... (35 files, 751.7KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf--3.0.10.tar.xz... (429.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf--3.0.7.tar.xz... (427.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf--3.0.8.tar.xz... (428.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf_bottle_manifest--3.0.10... (13.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf_bottle_manifest--3.0.7... (16.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pkgconf_bottle_manifest--3.0.8... (13.9KB)
+Removing: /Users/ay807100/homebrew/Cellar/python-setuptools/84.0.0... (1,002 files, 3.1MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python-setuptools--84.0.0... (792.3KB)
+Removing: /Users/ay807100/homebrew/Cellar/python@3.14/3.14.8... (9,789 files, 242.7MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--packaging--26.3.tar.gz... (313.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--patch--3b52614eea77dfdb527ace4e734dfe396c99af9176f7ee9ae0ab03a70df2de3f.patch... (9.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--patch--5526b5b6158e07d18c3c657dc4ad6753321c81f7b6c08c1d005e7625764d6f6d.patch... (1.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--patch--8a8cdbeb9fd127926599ff0fe8d25a28325cf31dba041de7c1dd9ed69efd327d.patch... (8.7KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--patch--e9da44793e0c2bd4bc719846b2557883e5d2367ddcb341f067fdb4dd54c4aec8.patch... (1.5KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--patch--f2f6c479b6251cef684c71a5c89ca2fbae0180f813e5a84f1d88b735f3a6e171.patch... (321.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.14--wheel--0.48.0.tar.gz... (66.5KB)
+Removing: /Users/ay807100/homebrew/Cellar/python@3.15/3.15.0... (10,511 files, 259.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.15--3.15.0.tgz... (43.7MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.15--flit-core--4.1.0.tar.gz... (54.7KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.15--pip--26.2.1.tar.gz... (1.8MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.15--pip--26.2.2.tar.gz... (1.9MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/python@3.15_bottle_manifest--3.15.0... (108.8KB)
+Removing: /Users/ay807100/homebrew/Cellar/sqlite/3.53.4... (13 files, 5.3MB)
+Removing: /Users/ay807100/homebrew/Cellar/sqlite/3.54.0... (13 files, 5.4MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/sqlite--3.53.4... (2.5MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/sqlite--3.54.0... (2.5MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/sqlite_bottle_manifest--3.53.4-1... (35.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/sqlite_bottle_manifest--3.54.0... (22.6KB)
+Removing: /Users/ay807100/homebrew/Cellar/xorgproto/2025.1... (268 files, 4.1MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/xorgproto--2025.1... (720.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/xorgproto_bottle_manifest--2025.1... (16.5KB)
+==> Autoremoving 18 unneeded formulae:
+aom
+fribidi
+gdbm
+ghostscript
+imagemagick
+jbig2dec
+leptonica
+libarchive
+libb2
+libdatrie
+libde265
+libheif
+libidn
+libthai
+p7zip
+pango
+perl
+tesseract
+Uninstalling /Users/ay807100/homebrew/Cellar/ghostscript/10.08.0... (639 files, 112.8MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/perl/5.44.0... (2,887 files, 73.4MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/imagemagick/7.1.2-31... (679 files, 28MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libheif/1.23.4... (53 files, 8.8MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/gdbm/1.26... (25 files, 1.1MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/p7zip/17.06... (107 files, 9.6MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/tesseract/5.5.3... (74 files, 26.1MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/jbig2dec/0.20... (14 files, 397.1KB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libidn/1.44... (74 files, 1.1MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/pango/1.58.2... (69 files, 3.7MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/aom/3.15.0... (30 files, 11.3MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libde265/1.1.2... (18 files, 432.3KB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libarchive/3.8.9... (65 files, 4MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/leptonica/1.87.0... (55 files, 7.1MB)
+Uninstalling /Users/ay807100/homebrew/Cellar/fribidi/1.0.16... (68 files, 545KB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libb2/0.98.1... (9 files, 112.7KB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libthai/0.1.30... (30 files, 957.9KB)
+Uninstalling /Users/ay807100/homebrew/Cellar/libdatrie/0.2.14... (20 files, 276.1KB)
+
+This is a Tier 3 configuration:
+  https://docs.brew.sh/Support-Tiers#tier-3
+Please do not file Homebrew issues for problems specific to Tier 3.
+Ask the community on Homebrew Discussions:
+  https://github.com/orgs/Homebrew/discussions
+Removing: /Users/ay807100/Library/Caches/Homebrew/libzip--1.11.4_1... (144.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/texlive--texlive-texmf--20260301.tar.xz... (5GB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/texlive--texlive-extra--20260301.tar.xz... (2.1MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libffcall--2.5... (182.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/libsigsegv--2.15... (40.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/texlive--install-tl--20260301.tar.gz... (5.9MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/texlive--20260301.tar.xz... (99.4MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/pip_cache... (9 files, 2.2MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/luajit--2.1.1788856981... (917.4KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/openjdk--26.0.2.1... (223.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/tectonic--0.17.0... (7MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/clisp--2.49.92_1... (4.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/Cask/paraview--6.2.0,MPI-OSX11.0-Python3.12.dmg... (515.3MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/g/glib.rb... (8.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/g/gnupg.rb... (4.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/g/gobject-introspection.rb... (5.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/g/gpgme.rb... (2.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/lib/libgpg-error.rb... (1.8KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/lib/libidn2.rb... (3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/o/openssl@4.rb... (5.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/p/p11-kit.rb... (2.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/p/pkgconf.rb... (5.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/p/poppler.rb... (3.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/p/python@3.14.rb... (25.6KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/838baf7f923ffb881c08c60974b1e750e1e43598/Formula/p/python@3.15.rb... (22.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/c723061b05716ec872f3255eefe148ceb6f4165a/Formula/g/glib.rb... (8.1KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/c723061b05716ec872f3255eefe148ceb6f4165a/Formula/o/openssl@3.rb... (7.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/c723061b05716ec872f3255eefe148ceb6f4165a/Formula/p/python@3.14.rb... (25.9KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/e6d8b79a1738cb16f9a7d23c3bae6671d1f9a769/Formula/o/open-mpi.rb... (5.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/e6d8b79a1738cb16f9a7d23c3bae6671d1f9a769/Formula/o/openssl@4.rb... (5.2KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/api-source/Homebrew/homebrew-core/e6d8b79a1738cb16f9a7d23c3bae6671d1f9a769/Formula/p/pkgconf.rb... (5.3KB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/bootsnap/46e257d0a8e72096b45f5d8e4670a346f960fdf8c166aa1bba27bb2c2a72052e... (797 files, 7.4MB)
+Removing: /Users/ay807100/Library/Caches/Homebrew/bootsnap/1648b9c0eb5134fdce8dfbcecb391fcc931156d9b42dd086d11aea90ad04efe9... (1,116 files, 10.5MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/pstoedit... (2 files, 7.6KB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/libidn2... (6 files, 1.1MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/gpgme... (7 files, 864.1KB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/ghostscript... (8 files, 9.5MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/python@3.14... (16 files, 5.9MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/prrte... (6 files, 1.7MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/perl... (6 files, 2.1MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/glib... (18 files, 8MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/tesseract... (8 files, 2.4MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/libgpg-error... (6 files, 443.9KB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/gobject-introspection... (13 files, 1.1MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/fontconfig... (7 files, 448KB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/openssl@3... (6 files, 8.8MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/ca-certificates... (64B)
+Removing: /Users/ay807100/Library/Logs/Homebrew/gettext... (13 files, 14.1MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/openssl@4... (6 files, 7.9MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/libthai... (7 files, 195.8KB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/poppler... (15 files, 5.7MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/imagemagick... (6 files, 5.2MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/pmix... (6 files, 2.3MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/gnupg... (8 files, 2.6MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/p11-kit... (8 files, 1.2MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/libx11... (7 files, 5.2MB)
+Removing: /Users/ay807100/Library/Logs/Homebrew/gnutls... (64B)
+Removing: /Users/ay807100/homebrew/var/homebrew/tmp/.cellar/hdf5-mpi... (276 files, 24.1MB)
+Removing: /Users/ay807100/homebrew/var/homebrew/tmp/.cellar/hwloc... (995 files, 11.3MB)
+Removing: /Users/ay807100/homebrew/var/homebrew/tmp/.cellar/freetype... (67 files, 2.9MB)
+Removing: /Users/ay807100/homebrew/var/homebrew/tmp/.cellar/harfbuzz... (95 files, 14.3MB)
+Removing: /Users/ay807100/homebrew/var/homebrew/tmp/.cellar/zstd... (34 files, 2.7MB)
+Pruned 0 symbolic links and 65 directories from /Users/ay807100/homebrew
+==> Caveats
+==> open-mpi
+The following open-mpi executables are shadowed by commands in /Users/ay807100/anaconda3/bin:
+mpic++
+mpicc
+mpicxx
+mpiexec
+mpif77
+mpif90
+mpifort
+mpirun
+Running these by name will not invoke the version provided by Homebrew
+because the shadowing commands come earlier in your PATH.
+Disable this behaviour by setting `HOMEBREW_NO_PATH_SHADOW_CHECK=1`.
+Hide these hints with `HOMEBREW_NO_ENV_HINTS=1` (see `man brew`).
+exit=0

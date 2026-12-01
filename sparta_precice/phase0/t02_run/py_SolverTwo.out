@@ -1,0 +1,50 @@
+preCICE:[0m No convergence measures were defined for an implicit coupling scheme. It will always iterate the maximum amount iterations, which is 2. You may want to add a convergence measure in your <coupling-scheme:.../> in your configuration.
+preCICE:[0m No convergence measures were defined for an implicit coupling scheme. It will always iterate the maximum amount iterations, which is 2. You may want to add a convergence measure in your <coupling-scheme:.../> in your configuration.
+preCICE:[0m This is preCICE version 3.5.0
+preCICE:[0m Revision info: no-info [git failed to run]
+preCICE:[0m Build type: Release (without debug log)
+preCICE:[0m Working directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase0/t02_run"
+preCICE:[0m Configuring preCICE with configuration "precice-config.xml"
+preCICE:[0m I am participant "SolverTwo"
+preCICE:[0m Setting up primary communication to coupling partner/s
+preCICE:[0m Primary ranks are connected
+preCICE:[0m Setting up preliminary secondary communication to coupling partner/s
+preCICE:[0m Receive global mesh SolverOne-Mesh
+preCICE:[0m Prepare partition for mesh SolverTwo-Mesh
+preCICE:[0m Setting up secondary communication to coupling partner/s
+preCICE:[0m Secondary ranks are connected
+preCICE:[0m Computing "nearest-neighbor" mapping from mesh "SolverTwo-Mesh" to mesh "SolverOne-Mesh" in "write" direction.
+preCICE:[0m Mapping distance min:0 max:0 avg: 0 var: 0 cnt: 3
+preCICE:[0m Mapping "Data-Two" for t=0 from "SolverTwo-Mesh" to "SolverOne-Mesh" (skipped zero sample)
+preCICE:[0m Computing "nearest-neighbor" mapping from mesh "SolverOne-Mesh" to mesh "SolverTwo-Mesh" in "read" direction.
+preCICE:[0m Mapping distance min:0 max:0 avg: 0 var: 0 cnt: 3
+preCICE:[0m Mapping "Data-One" for t=0 from "SolverOne-Mesh" to "SolverTwo-Mesh" (skipped zero sample)
+preCICE:[0m Mapping "Data-One" for t=1 from "SolverOne-Mesh" to "SolverTwo-Mesh"
+preCICE:[0m it 1 (min: 2, max: 2), time-window 1 (max: 2), t 0, Dt 1, max-dt 1
+preCICE:[0m Mapping "Data-Two" for t=1 from "SolverTwo-Mesh" to "SolverOne-Mesh"
+preCICE:[0m No converge measures defined.
+preCICE:[0m Mapping "Data-One" for t=1 from "SolverOne-Mesh" to "SolverTwo-Mesh"
+preCICE:[0m it 2 (min: 2, max: 2), time-window 1 (max: 2), t 0, Dt 1, max-dt 1
+preCICE:[0m Mapping "Data-Two" for t=1 from "SolverTwo-Mesh" to "SolverOne-Mesh"
+preCICE:[0m No converge measures defined.
+preCICE:[0m Time window completed
+preCICE:[0m Mapping "Data-One" for t=2 from "SolverOne-Mesh" to "SolverTwo-Mesh"
+preCICE:[0m it 1 (min: 2, max: 2), time-window 2 (max: 2), t 1, Dt 1, max-dt 1
+preCICE:[0m Mapping "Data-Two" for t=2 from "SolverTwo-Mesh" to "SolverOne-Mesh"
+preCICE:[0m No converge measures defined.
+preCICE:[0m Mapping "Data-One" for t=2 from "SolverOne-Mesh" to "SolverTwo-Mesh"
+preCICE:[0m it 2 (min: 2, max: 2), time-window 2 (max: 2), t 1, Dt 1, max-dt 1
+preCICE:[0m Mapping "Data-Two" for t=2 from "SolverTwo-Mesh" to "SolverOne-Mesh"
+preCICE:[0m No converge measures defined.
+preCICE:[0m Time window completed
+preCICE:[0m Reached end at: final time-window: 2, final time: 2
+preCICE:[0m Close communication channels
+DUMMY: Writing iteration checkpoint
+DUMMY: Advancing in time
+DUMMY: Reading iteration checkpoint
+DUMMY: Advancing in time
+DUMMY: Writing iteration checkpoint
+DUMMY: Advancing in time
+DUMMY: Reading iteration checkpoint
+DUMMY: Advancing in time
+DUMMY: Closing python solver dummy...

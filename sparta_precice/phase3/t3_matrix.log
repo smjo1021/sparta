@@ -1,0 +1,144 @@
+=================== circle explicit np=1
+case=circle in=in.explicit np=1 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.10572 on 1 procs for 500 steps with 18669 particles
+PARTNER: saw 50 vertices of SPARTA-Mesh (dim 2)
+PARTNER: finished after 2 windows
+rank 0: 50 vertices
+T3.2 OK: ids == expected set (50), no duplicates
+T3.1 max |centroid diff| = 0.000e+00
+T3.3 OK: partner view of 50 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== circle explicit np=4
+case=circle in=in.explicit np=4 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.0392605 on 4 procs for 500 steps with 18693 particles
+PARTNER: saw 50 vertices of SPARTA-Mesh (dim 2)
+PARTNER: finished after 2 windows
+rank 0: 13 vertices
+rank 1: 13 vertices
+rank 2: 12 vertices
+rank 3: 12 vertices
+T3.2 OK: ids == expected set (50), no duplicates
+T3.1 max |centroid diff| = 0.000e+00
+T3.3 OK: partner view of 50 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== circle distributed np=1
+case=circle in=in.distributed np=1 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.105247 on 1 procs for 500 steps with 18669 particles
+PARTNER: saw 50 vertices of SPARTA-Mesh (dim 2)
+PARTNER: finished after 2 windows
+rank 0: 50 vertices
+T3.2 OK: ids == expected set (50), no duplicates
+T3.1 max |centroid diff| = 0.000e+00
+T3.3 OK: partner view of 50 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== circle distributed np=4
+case=circle in=in.distributed np=4 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.039202 on 4 procs for 500 steps with 18693 particles
+PARTNER: saw 50 vertices of SPARTA-Mesh (dim 2)
+PARTNER: finished after 2 windows
+rank 0: 13 vertices
+rank 1: 13 vertices
+rank 2: 12 vertices
+rank 3: 12 vertices
+T3.2 OK: ids == expected set (50), no duplicates
+T3.1 max |centroid diff| = 0.000e+00
+T3.3 OK: partner view of 50 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== sphere explicit np=1
+case=sphere in=in.explicit np=1 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.430704 on 1 procs for 500 steps with 26942 particles
+PARTNER: saw 300 vertices of SPARTA-Mesh (dim 3)
+PARTNER: finished after 2 windows
+rank 0: 300 vertices
+T3.2 OK: ids == expected set (300), no duplicates
+T3.1 max |centroid diff| = 5.551e-17
+T3.3 OK: partner view of 300 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== sphere explicit np=4
+case=sphere in=in.explicit np=4 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.133758 on 4 procs for 500 steps with 26645 particles
+PARTNER: saw 300 vertices of SPARTA-Mesh (dim 3)
+PARTNER: finished after 2 windows
+rank 0: 75 vertices
+rank 1: 75 vertices
+rank 2: 75 vertices
+rank 3: 75 vertices
+T3.2 OK: ids == expected set (300), no duplicates
+T3.1 max |centroid diff| = 5.551e-17
+T3.3 OK: partner view of 300 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== sphere distributed np=1
+case=sphere in=in.distributed np=1 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.428589 on 1 procs for 500 steps with 26942 particles
+PARTNER: saw 300 vertices of SPARTA-Mesh (dim 3)
+PARTNER: finished after 2 windows
+rank 0: 300 vertices
+T3.2 OK: ids == expected set (300), no duplicates
+T3.1 max |centroid diff| = 5.551e-17
+T3.3 OK: partner view of 300 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== sphere distributed np=4
+case=sphere in=in.distributed np=4 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.131053 on 4 procs for 500 steps with 26645 particles
+PARTNER: saw 300 vertices of SPARTA-Mesh (dim 3)
+PARTNER: finished after 2 windows
+rank 0: 75 vertices
+rank 1: 75 vertices
+rank 2: 75 vertices
+rank 3: 75 vertices
+T3.2 OK: ids == expected set (300), no duplicates
+T3.1 max |centroid diff| = 5.551e-17
+T3.3 OK: partner view of 300 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+=================== circle group2 (ids 1,2 only) np=4: ranks 2,3 must register 0 vertices
+case=circle in=in.group2 np=4 sparta_exit=0 partner_exit=0
+Fix precice: participant SPARTA, mesh SPARTA-Mesh, preCICE 3.5.0;no-info [git failed to run];PRECICE
+Fix precice: registered 2 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 500, stopping run
+Loop time of 0.038469 on 4 procs for 500 steps with 18693 particles
+PARTNER: saw 2 vertices of SPARTA-Mesh (dim 2)
+PARTNER: finished after 2 windows
+rank 0: 1 vertices
+rank 1: 1 vertices
+rank 2: 0 vertices
+rank 3: 0 vertices
+T3.2 OK: ids == expected set (2), no duplicates
+T3.1 max |centroid diff| = 0.000e+00
+T3.3 OK: partner view of 2 vertices matches, max |diff| = 0.000e+00
+T3 RESULT: PASS
+==> /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase3/cases/circle/run_group2_np4/mesh.0 <==
+# rank 0 nown 13 nvert 1 dimension 2
+
+==> /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase3/cases/circle/run_group2_np4/mesh.1 <==
+# rank 1 nown 13 nvert 1 dimension 2
+
+==> /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase3/cases/circle/run_group2_np4/mesh.2 <==
+# rank 2 nown 12 nvert 0 dimension 2
+
+==> /Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase3/cases/circle/run_group2_np4/mesh.3 <==
+# rank 3 nown 12 nvert 0 dimension 2
+T3 MATRIX FAIL=0

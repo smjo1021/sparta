@@ -1,0 +1,17 @@
+Test project /Users/ay807100/Documents/Codebase/git/dsmc/sparta/build_mpi_precice
+    Start 243: mac_mpi.in.circle.mirror.mpi_1
+1/6 Test #243: mac_mpi.in.circle.mirror.mpi_1 ...   Passed    1.75 sec
+    Start 244: mac_mpi.in.circle.radeq.mpi_1
+2/6 Test #244: mac_mpi.in.circle.radeq.mpi_1 ....   Passed    1.61 sec
+    Start 245: mac_mpi.in.sphere.radeq.mpi_1
+3/6 Test #245: mac_mpi.in.sphere.radeq.mpi_1 ....   Passed    9.16 sec
+    Start 246: mac_mpi.in.circle.mirror.mpi_4
+4/6 Test #246: mac_mpi.in.circle.mirror.mpi_4 ...   Passed    1.62 sec
+    Start 247: mac_mpi.in.circle.radeq.mpi_4
+5/6 Test #247: mac_mpi.in.circle.radeq.mpi_4 ....   Passed    1.37 sec
+    Start 248: mac_mpi.in.sphere.radeq.mpi_4
+6/6 Test #248: mac_mpi.in.sphere.radeq.mpi_4 ....   Passed    3.92 sec
+
+100% tests passed out of 6
+
+Total Test time (real) =  19.44 sec

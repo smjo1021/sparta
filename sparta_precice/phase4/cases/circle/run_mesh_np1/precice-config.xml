@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!-- Phase 4 T4.1b: MR provides a conformal MR-Mesh (same centroids) and reads SPARTA's data through a
+     nearest-neighbor consistent mapping. 4 windows. -->
+<precice-configuration>
+  <log><sink type="stream" output="stdout" filter="%Severity% > debug" enabled="true" /></log>
+  <data:scalar name="HeatFlux" />
+  <data:scalar name="Pressure" />
+  <data:vector name="Shear" />
+  <data:scalar name="MassFlux" />
+  <data:scalar name="HeatFlow" />
+  <mesh name="SPARTA-Mesh" dimensions="2">
+    <use-data name="HeatFlux" /><use-data name="Pressure" /><use-data name="Shear" /><use-data name="MassFlux" /><use-data name="HeatFlow" />
+  </mesh>
+  <mesh name="MR-Mesh" dimensions="2">
+    <use-data name="HeatFlux" /><use-data name="Pressure" /><use-data name="Shear" /><use-data name="MassFlux" /><use-data name="HeatFlow" />
+  </mesh>
+  <participant name="SPARTA">
+    <provide-mesh name="SPARTA-Mesh" />
+    <write-data name="HeatFlux" mesh="SPARTA-Mesh" /><write-data name="Pressure" mesh="SPARTA-Mesh" />
+    <write-data name="Shear" mesh="SPARTA-Mesh" /><write-data name="MassFlux" mesh="SPARTA-Mesh" />
+    <write-data name="HeatFlow" mesh="SPARTA-Mesh" />
+  </participant>
+  <participant name="MR">
+    <receive-mesh name="SPARTA-Mesh" from="SPARTA" />
+    <provide-mesh name="MR-Mesh" />
+    <mapping:nearest-neighbor direction="read" from="SPARTA-Mesh" to="MR-Mesh" constraint="consistent" />
+    <read-data name="HeatFlux" mesh="MR-Mesh" /><read-data name="Pressure" mesh="MR-Mesh" />
+    <read-data name="Shear" mesh="MR-Mesh" /><read-data name="MassFlux" mesh="MR-Mesh" />
+    <read-data name="HeatFlow" mesh="MR-Mesh" />
+  </participant>
+  <m2n:sockets acceptor="MR" connector="SPARTA" exchange-directory="." />
+  <coupling-scheme:serial-explicit>
+    <participants first="MR" second="SPARTA" />
+    <max-time-windows value="4" />
+    <time-window-size value="1.0" />
+    <exchange data="HeatFlux" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="Pressure" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="Shear" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="MassFlux" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+    <exchange data="HeatFlow" mesh="SPARTA-Mesh" from="SPARTA" to="MR" />
+  </coupling-scheme:serial-explicit>
+</precice-configuration>

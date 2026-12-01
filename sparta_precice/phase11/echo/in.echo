@@ -1,0 +1,30 @@
+# Phase 11 Test B: echo known patterns between two SPARTA participants (constant 300 K wall, 4 windows)
+variable            who index A
+variable            other index B
+variable            surf index circle.surf
+seed	    	    12345
+dimension   	    2
+global		    nrho 4.247e19 fnum 7e14 gridcut 0.01 comm/style all comm/sort yes
+timestep            3.5e-7
+boundary	    o ro p
+create_box          -0.2 0.65 0.0 0.4 -0.5 0.5
+create_grid 	    30 15 1 block * * *
+species             ar.species Ar
+mixture             all vstream 2634.1 0 0 temp 200.0
+collide             vss all ar.vss
+collide_modify      vremax 1000 yes
+read_surf	    ${surf} group 1
+custom              surf create tag float 0 file file.tag${who} 1 tag
+custom              surf create cxy float 2 file file.cxy${who} 2 cxy[1] cxy[2]
+compute             1 surf all all etot
+fix                 1 ave/surf all 1 250 250 c_1[1] ave one
+fix                 2 precice all 250 precice-config.xml SPARTA-${who} Mesh-${who} write Tag${who} s_tag write Cxy${who} vector s_cxy[1] s_cxy[2] write Flux${who} f_1 read Tag${other} s_tagin read Cxy${other} s_cxyin read Flux${other} s_fluxin initread no meshfile mesh${who}
+surf_collide        1 diffuse 300.0 1.0
+surf_modify         1 collide 1
+fix                 in emit/face all xlo twopass
+create_particles    all n 0 twopass
+dump                ds surf all 250 dump.${who}.txt id s_tag s_cxy[1] s_cxy[2] f_1 s_tagin s_cxyin[1] s_cxyin[2] s_fluxin
+dump_modify         ds format float %.17g
+stats_style         step cpu np nattempt ncoll nscoll
+stats               250
+run                 100000

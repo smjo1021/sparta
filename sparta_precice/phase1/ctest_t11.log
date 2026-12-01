@@ -1,0 +1,205 @@
+Test project /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi
+      Start  73: mac_mpi.in.sphere.mpi_1
+ 1/18 Test  #73: mac_mpi.in.sphere.mpi_1 ...............................   Passed    1.45 sec
+      Start  74: mac_mpi.in.sphere.distributed.mpi_1
+ 2/18 Test  #74: mac_mpi.in.sphere.distributed.mpi_1 ...................   Passed    1.48 sec
+      Start  75: mac_mpi.in.sphere.mpi_4
+ 3/18 Test  #75: mac_mpi.in.sphere.mpi_4 ...............................   Passed    0.67 sec
+      Start  76: mac_mpi.in.sphere.distributed.mpi_4
+ 4/18 Test  #76: mac_mpi.in.sphere.distributed.mpi_4 ...................   Passed    0.66 sec
+      Start  90: mac_mpi.in.emit.surf.flow.mpi_1
+ 5/18 Test  #90: mac_mpi.in.emit.surf.flow.mpi_1 .......................   Passed    0.19 sec
+      Start 100: mac_mpi.in.emit.surf.flow.mpi_4
+ 6/18 Test #100: mac_mpi.in.emit.surf.flow.mpi_4 .......................   Passed    0.24 sec
+      Start 149: mac_mpi.in.circle.adjust.mpi_1
+ 7/18 Test #149: mac_mpi.in.circle.adjust.mpi_1 ........................***Failed  Error regular expression found in output. Regex=[FAILED]  0.71 sec
+/Users/ay807100/Documents/Codebase/sparta_new/sparta/cmake/../tools/testing/regression.py:89: SyntaxWarning: "\*" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\*"? A raw string is also an option.
+  wildcards are expanded by Python, not the shell, so it may be necessary to escape * as \*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+start:  Fri Nov 27 22:50:00 2026
+ntests: 1
+default descriptor: mpi_1
+default norm: max
+default tolerance: 1e-07
+default relative error: False
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+subdirs = []
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+dir = /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp
+test = circle.adjust
+gold standard = log.14Oct24.mpi_1.circle.adjust
+2000 
+read 9 log entries
+2000 
+read 9 log entries
+==== comparing log.mpi_1.circle.adjust with log.14Oct24.mpi_1.circle.adjust ====
+Step     error  0.0 wrt norm  2000.0
+Np       error 51.0 wrt norm 25093.0
+Natt     error 35.0 wrt norm   301.0
+Ncoll    error 43.0 wrt norm   217.0
+Nscoll   error  6.0 wrt norm    18.0
+Ngrid    error 27.0 wrt norm  3630.0
+Maxlevel  error  0.0 wrt norm     8.0
+!!! test circle.adjust FAILED
+elapsed time = 0.6696262359619141 s for test circle.adjust
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end: Fri Nov 27 22:50:01 2026
+!!! 1 of 1 tests failed
+['/Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp/.', 'circle.adjust']
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+      Start 151: mac_mpi.in.sphere.adjust.mpi_1
+ 8/18 Test #151: mac_mpi.in.sphere.adjust.mpi_1 ........................***Failed  Error regular expression found in output. Regex=[FAILED]  7.53 sec
+/Users/ay807100/Documents/Codebase/sparta_new/sparta/cmake/../tools/testing/regression.py:89: SyntaxWarning: "\*" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\*"? A raw string is also an option.
+  wildcards are expanded by Python, not the shell, so it may be necessary to escape * as \*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+start:  Fri Nov 27 22:50:01 2026
+ntests: 1
+default descriptor: mpi_1
+default norm: max
+default tolerance: 1e-07
+default relative error: False
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+subdirs = []
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+dir = /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp
+test = sphere.adjust
+gold standard = log.14Oct24.mpi_1.sphere.adjust
+2000 
+read 9 log entries
+2000 
+read 9 log entries
+==== comparing log.mpi_1.sphere.adjust with log.14Oct24.mpi_1.sphere.adjust ====
+Step     error  0.0 wrt norm  2000.0
+Np       error 71.0 wrt norm 28904.0
+Natt     error 10.0 wrt norm    89.0
+Ncoll    error  9.0 wrt norm    66.0
+Nscoll   error  4.0 wrt norm     8.0
+Ngrid    error 2387.0 wrt norm 334602.0
+Maxlevel  error  0.0 wrt norm     3.0
+!!! test sphere.adjust FAILED
+elapsed time = 7.476423263549805 s for test sphere.adjust
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end: Fri Nov 27 22:50:08 2026
+!!! 1 of 1 tests failed
+['/Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp/.', 'sphere.adjust']
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+      Start 153: mac_mpi.in.circle.adjust.mpi_4
+ 9/18 Test #153: mac_mpi.in.circle.adjust.mpi_4 ........................***Failed  Error regular expression found in output. Regex=[FAILED]  0.48 sec
+/Users/ay807100/Documents/Codebase/sparta_new/sparta/cmake/../tools/testing/regression.py:89: SyntaxWarning: "\*" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\*"? A raw string is also an option.
+  wildcards are expanded by Python, not the shell, so it may be necessary to escape * as \*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+start:  Fri Nov 27 22:50:08 2026
+ntests: 1
+default descriptor: mpi_4
+default norm: max
+default tolerance: 1e-07
+default relative error: False
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+subdirs = []
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+dir = /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp
+test = circle.adjust
+gold standard = log.14Oct24.mpi_4.circle.adjust
+2000 
+read 9 log entries
+2000 
+read 9 log entries
+==== comparing log.mpi_4.circle.adjust with log.14Oct24.mpi_4.circle.adjust ====
+Step     error  0.0 wrt norm  2000.0
+Np       error 16.0 wrt norm 25097.0
+Natt     error  0.0 wrt norm   336.0
+Ncoll    error  0.0 wrt norm   239.0
+Nscoll   error  5.0 wrt norm    17.0
+Ngrid    error 60.0 wrt norm  3576.0
+Maxlevel  error  0.0 wrt norm     8.0
+!!! test circle.adjust FAILED
+elapsed time = 0.42435121536254883 s for test circle.adjust
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end: Fri Nov 27 22:50:09 2026
+!!! 1 of 1 tests failed
+['/Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp/.', 'circle.adjust']
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+      Start 155: mac_mpi.in.sphere.adjust.mpi_4
+10/18 Test #155: mac_mpi.in.sphere.adjust.mpi_4 ........................***Failed  Error regular expression found in output. Regex=[FAILED]  2.75 sec
+/Users/ay807100/Documents/Codebase/sparta_new/sparta/cmake/../tools/testing/regression.py:89: SyntaxWarning: "\*" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\*"? A raw string is also an option.
+  wildcards are expanded by Python, not the shell, so it may be necessary to escape * as \*
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+start:  Fri Nov 27 22:50:09 2026
+ntests: 1
+default descriptor: mpi_4
+default norm: max
+default tolerance: 1e-07
+default relative error: False
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+subdirs = []
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+dir = /Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp
+test = sphere.adjust
+gold standard = log.14Oct24.mpi_4.sphere.adjust
+2000 
+read 9 log entries
+2000 
+read 9 log entries
+==== comparing log.mpi_4.sphere.adjust with log.14Oct24.mpi_4.sphere.adjust ====
+Step     error  0.0 wrt norm  2000.0
+Np       error 193.0 wrt norm 29006.0
+Natt     error  7.0 wrt norm    96.0
+Ncoll    error  8.0 wrt norm    77.0
+Nscoll   error  6.0 wrt norm     9.0
+Ngrid    error 1183.0 wrt norm 330668.0
+Maxlevel  error  0.0 wrt norm     3.0
+!!! test sphere.adjust FAILED
+elapsed time = 2.696385145187378 s for test sphere.adjust
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end: Fri Nov 27 22:50:11 2026
+!!! 1 of 1 tests failed
+['/Users/ay807100/Documents/Codebase/sparta_new/sparta/build_mpi/examples/adjust_temp/.', 'sphere.adjust']
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+      Start 165: mac_mpi.in.custom.circle.file.mpi_1
+11/18 Test #165: mac_mpi.in.custom.circle.file.mpi_1 ...................   Passed    0.18 sec
+      Start 166: mac_mpi.in.custom.circle.file.distributed.mpi_1
+12/18 Test #166: mac_mpi.in.custom.circle.file.distributed.mpi_1 .......   Passed    0.16 sec
+      Start 167: mac_mpi.in.custom.circle.file.fix.mpi_1
+13/18 Test #167: mac_mpi.in.custom.circle.file.fix.mpi_1 ...............   Passed    0.15 sec
+      Start 168: mac_mpi.in.custom.circle.file.fix.distributed.mpi_1
+14/18 Test #168: mac_mpi.in.custom.circle.file.fix.distributed.mpi_1 ...   Passed    0.16 sec
+      Start 187: mac_mpi.in.custom.circle.file.mpi_4
+15/18 Test #187: mac_mpi.in.custom.circle.file.mpi_4 ...................   Passed    0.24 sec
+      Start 188: mac_mpi.in.custom.circle.file.distributed.mpi_4
+16/18 Test #188: mac_mpi.in.custom.circle.file.distributed.mpi_4 .......   Passed    0.21 sec
+      Start 189: mac_mpi.in.custom.circle.file.fix.mpi_4
+17/18 Test #189: mac_mpi.in.custom.circle.file.fix.mpi_4 ...............   Passed    0.22 sec
+      Start 190: mac_mpi.in.custom.circle.file.fix.distributed.mpi_4
+18/18 Test #190: mac_mpi.in.custom.circle.file.fix.distributed.mpi_4 ...   Passed    0.19 sec
+
+78% tests passed, 4 tests failed out of 18
+
+Total Test time (real) =  17.69 sec
+
+The following tests FAILED:
+	149 - mac_mpi.in.circle.adjust.mpi_1 (Failed)
+	151 - mac_mpi.in.sphere.adjust.mpi_1 (Failed)
+	153 - mac_mpi.in.circle.adjust.mpi_4 (Failed)
+	155 - mac_mpi.in.sphere.adjust.mpi_4 (Failed)
+Errors while running CTest
+ctest exit=8

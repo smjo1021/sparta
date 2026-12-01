@@ -1,0 +1,97 @@
+SPARTA (27 Aug 2026)
+KOKKOS mode is enabled (/Users/ay807100/Documents/Codebase/sparta_new/sparta/src/KOKKOS/kokkos.cpp:50)
+  requested 0 GPU(s) per node
+  requested 1 thread(s) per MPI task
+Running on 4 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.000226 secs
+  create/ghost percent = 47.7876 52.2124
+Reading surface file ...
+  50 lines
+  0 0.3048 xlo xhi
+  0 0.1524 ylo yhi
+  0 0 zlo zhi
+  0.00957368 min line length
+  21 0 = cells overlapping surfs, overlap cells with unmarked corner pts
+  390 39 21 = cells outside/inside/overlapping surfs
+  21 = surf cells with 1,2,etc splits
+  0.303541063193294 0.303541063193294 = cell-wise and global flow volume
+  CPU time = 0.000298 secs
+  read/check/sort/surf2grid/ghost/inout/particle percent = 52.0134 17.7852 2.01342 21.8121 6.37584 11.745 0
+  surf2grid time = 6.5e-05 secs
+  map/comm1/comm2/comm3/comm4/split percent = 27.6923 12.3077 12.3077 16.9231 6.15385 15.3846
+Creating particles ...
+Created 18416 particles
+  CPU time = 0.000266 secs
+Memory usage per proc in Mbytes:
+  particles (ave,min,max) = 1.56269 1.56269 1.56269
+  grid      (ave,min,max) = 1.51537 1.51532 1.51546
+  surf      (ave,min,max) = 0.101849 0.101845 0.101852
+  modify    (ave,min,max) = 0.0224113 0.0209274 0.0238953
+  total     (ave,min,max) = 3.20232 3.20084 3.20375
+Step CPU Np Natt Ncoll Nscoll Ngrid Maxlevel 
+       0 0    18416        0        0        0      450        1 
+     250 0.026401000000000008    18101      136       85       15     1596        2 
+     500 0.056473999999999996    18651      169      120        8     2028        3 
+     750 0.082390999999999992    20502      200      133       13     2301        4 
+    1000 0.11355599999999999    21949        1        1       13     2595        5 
+    1250 0.14549099999999998    22933      278      213       11     3033        6 
+    1500 0.18001299999999998    23793      289      225       11     3279        7 
+    1750 0.21627000000000002    24574      315      226       14     3522        8 
+    2000 0.25321100000000002    25137        0        0        9     3570        8 
+Loop time of 0.253223 on 4 procs for 2000 steps with 25137 particles
+Performance: 7898.169 timesteps/s, 198.536 Mparticle-step/s
+
+MPI task timing breakdown:
+Section |  min time  |  avg time  |  max time  |%varavg| %total
+---------------------------------------------------------------
+Move    | 0.089415   | 0.1001     | 0.11328    |   3.0 | 39.53
+Coll    | 0.010231   | 0.015444   | 0.026643   |   5.3 |  6.10
+Sort    | 0.010128   | 0.010956   | 0.011926   |   0.7 |  4.33
+Comm    | 0.005021   | 0.0055723  | 0.005889   |   0.5 |  2.20
+Modify  | 0.075102   | 0.082923   | 0.089136   |   1.8 | 32.75
+Output  | 0.000467   | 0.0005565  | 0.000628   |   0.0 |  0.22
+MPI Sync| 0.005105   | 0.036892   | 0.061912   |  11.2 | 14.57
+Other   |            | 0.0007828  |            |       |  0.31
+
+Particle moves    = 43095885 (43.1M)
+Cells touched     = 46150529 (46.2M)
+Particle comms    = 80231 (80.2K)
+Boundary collides = 6359 (6.36K)
+Boundary exits    = 37981 (38K)
+SurfColl checks   = 2768842 (2.77M)
+SurfColl occurs   = 27560 (27.6K)
+Surf reactions    = 0 (0K)
+Collide attempts  = 435434 (0.435M)
+Collide occurs    = 317403 (0.317M)
+Gas reactions     = 0 (0K)
+Particles stuck   = 0
+Axisymm bad moves = 0
+
+Particle-moves/CPUsec/proc: 4.25473e+07
+Particle-moves/step: 21547.9
+Cell-touches/particle/step: 1.07088
+Particle comm iterations/step: 1
+Particle fraction communicated: 0.00186169
+Particle fraction colliding with boundary: 0.000147555
+Particle fraction exiting boundary: 0.000881314
+Surface-checks/particle/step: 0.0642484
+Surface-collisions/particle/step: 0.000639504
+Surface-reactions/particle/step: 0
+Collision-attempts/particle/step: 0.0101038
+Collisions/particle/step: 0.00736504
+Gas-reactions/particle/step: 0
+
+Particles: 6284.25 ave 6757 max 5943 min
+Histogram: 1 1 0 0 1 0 0 0 0 1
+Cells:     892.5 ave 1937 max 401 min
+Histogram: 2 0 1 0 0 0 0 0 0 1
+GhostCell: 180.5 ave 294 max 28 min
+Histogram: 1 0 0 0 1 0 0 0 1 1
+EmptyCell: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+Surfs:     50 ave 50 max 50 min
+Histogram: 4 0 0 0 0 0 0 0 0 0
+GhostSurf: 0 ave 0 max 0 min
+Histogram: 4 0 0 0 0 0 0 0 0 0

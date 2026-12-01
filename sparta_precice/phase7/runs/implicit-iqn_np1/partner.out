@@ -1,0 +1,350 @@
+(0) 01:06:21 [impl::ParticipantImpl]:184 in configure: [0mThis is preCICE version 3.5.0
+(0) 01:06:21 [impl::ParticipantImpl]:185 in configure: [0mRevision info: no-info [git failed to run]
+(0) 01:06:21 [impl::ParticipantImpl]:204 in configure: [0mBuild type: Release (without debug log)
+(0) 01:06:21 [impl::ParticipantImpl]:206 in configure: [0mWorking directory "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase7/runs/implicit-iqn_np1"
+(0) 01:06:21 [impl::ParticipantImpl]:210 in configure: [0mConfiguring preCICE with configuration "precice-config.xml"
+(0) 01:06:21 [impl::ParticipantImpl]:211 in configure: [0mI am participant "MR"
+(0) 01:06:21 [impl::ParticipantImpl]:334 in setupCommunication: [0mSetting up primary communication to coupling partner/s
+(0) 01:06:21 [impl::ParticipantImpl]:350 in setupCommunication: [0mPrimary ranks are connected
+(0) 01:06:21 [impl::ParticipantImpl]:356 in setupCommunication: [0mSetting up preliminary secondary communication to coupling partner/s
+(0) 01:06:21 [partition::ProvidedPartition]:120 in prepare: [0mPrepare partition for mesh MR-Mesh
+(0) 01:06:21 [partition::ReceivedPartition]:69 in communicate: [0mReceive global mesh SPARTA-Mesh
+(0) 01:06:21 [impl::ParticipantImpl]:365 in setupCommunication: [0mSetting up secondary communication to coupling partner/s
+(0) 01:06:21 [impl::ParticipantImpl]:372 in setupCommunication: [0mSecondary ranks are connected
+(0) 01:06:21 [impl::ParticipantImpl]:1635 in computeMappings: [0mComputing "nearest-neighbor" mapping from mesh "MR-Mesh" to mesh "SPARTA-Mesh" in "write" direction.
+(0) 01:06:21 [mapping::NearestNeighborMapping]:80 in computeMapping: [0mMapping distance min:0 max:0 avg: 0 var: 0 cnt: 50
+(0) 01:06:21 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=0 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:21 [impl::ParticipantImpl]:1635 in computeMappings: [0mComputing "nearest-neighbor" mapping from mesh "SPARTA-Mesh" to mesh "MR-Mesh" in "read" direction.
+(0) 01:06:21 [mapping::NearestNeighborMapping]:80 in computeMapping: [0mMapping distance min:0 max:0 avg: 0 var: 0 cnt: 50
+(0) 01:06:21 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=0 from "SPARTA-Mesh" to "MR-Mesh" (skipped zero sample)
+(0) 01:06:21 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:21 [impl::ParticipantImpl]:297 in initialize: [0mit 1 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:21 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:21 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.54e-01, limit = 1.00e-03, normalization = 3.64e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 3.84e-01, limit = 1.00e-03, normalization = 3.37e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.20e-01, limit = 1.00e-03, normalization = 3.25e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.24e-01, limit = 1.00e-03, normalization = 3.17e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.03e-01, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.30e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.25e-01, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.47e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.47e-01, limit = 1.00e-03, normalization = 3.25e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=1 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 1 (max: 8), t 0, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=1 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.44e-01, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.69e-02, limit = 1.00e-03, normalization = 3.17e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.01e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:22 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:22 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:22 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.13e-01, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 7.84e-02, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 7.76e-02, limit = 1.00e-03, normalization = 3.19e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.29e-02, limit = 1.00e-03, normalization = 3.18e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.12e-02, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.11e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 7.90e-02, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=2 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 2 (max: 8), t 1, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=2 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 7.95e-02, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.05e-02, limit = 1.00e-03, normalization = 3.27e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.10e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:23 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:23 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:23 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.03e-01, limit = 1.00e-03, normalization = 3.18e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.87e-02, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.93e-02, limit = 1.00e-03, normalization = 3.27e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.16e-02, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.37e-02, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.86e-02, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.21e-01, limit = 1.00e-03, normalization = 3.28e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=3 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 3 (max: 8), t 2, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=3 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.04e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.60e-02, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.66e-02, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:24 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:24 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:24 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.07e-01, limit = 1.00e-03, normalization = 3.25e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.06e-02, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.89e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.07e-01, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.99e-02, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.74e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.07e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=4 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 4 (max: 8), t 3, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=4 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.66e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.31e-02, limit = 1.00e-03, normalization = 3.25e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.16e-01, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:25 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:25 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:25 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.19e-01, limit = 1.00e-03, normalization = 3.17e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.01e-02, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.16e-02, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.88e-02, limit = 1.00e-03, normalization = 3.22e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.65e-02, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.04e-01, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.02e-01, limit = 1.00e-03, normalization = 3.25e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=5 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 5 (max: 8), t 4, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=5 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.49e-02, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.13e-01, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.06e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:26 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:26 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:26 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.13e-01, limit = 1.00e-03, normalization = 3.27e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.01e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.03e-01, limit = 1.00e-03, normalization = 3.18e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.08e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.06e-01, limit = 1.00e-03, normalization = 3.27e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.01e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.04e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=6 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 6 (max: 8), t 5, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=6 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.26e-02, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.62e-02, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:27 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:27 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:27 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.07e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.17e-01, limit = 1.00e-03, normalization = 3.17e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.02e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.11e-01, limit = 1.00e-03, normalization = 3.26e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.32e-02, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.09e-02, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.08e-01, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 8.48e-02, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=7 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 7 (max: 8), t 6, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=7 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.05e-01, limit = 1.00e-03, normalization = 3.23e+03, conv = false
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 1 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.08e-01, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:28 [impl::ParticipantImpl]:458 in advance: [0mit 2 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:28 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:28 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.37e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 3 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.09e-01, limit = 1.00e-03, normalization = 3.24e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 4 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.17e-01, limit = 1.00e-03, normalization = 3.21e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 5 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.11e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 6 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.06e-01, limit = 1.00e-03, normalization = 3.16e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 7 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.04e-01, limit = 1.00e-03, normalization = 3.28e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 8 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.03e-01, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 9 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 1.05e-01, limit = 1.00e-03, normalization = 3.19e+03, conv = false
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "HeatFlux" for t=8 from "SPARTA-Mesh" to "MR-Mesh"
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mit 10 (min: 1, max: 10), time-window 8 (max: 8), t 7, Dt 1, max-dt 1
+(0) 01:06:29 [impl::DataContext]:157 in mapData: [0mMapping "Temperature" for t=8 from "MR-Mesh" to "SPARTA-Mesh"
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:735 in measureConvergence: [0mrelative convergence measure: relative two-norm diff of data "Temperature" = 9.67e-02, limit = 1.00e-03, normalization = 3.20e+03, conv = false
+(0) 01:06:29 [cplscheme::BaseCouplingScheme]:391 in secondExchange: [0mTime window completed
+(0) 01:06:29 [impl::ParticipantImpl]:458 in advance: [0mReached end at: final time-window: 8, final time: 8
+(0) 01:06:29 [impl::ParticipantImpl]:1835 in closeCommunicationChannels: [0mClose communication channels
+PARTNER: finished after 8 windows

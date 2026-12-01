@@ -1,0 +1,43 @@
+SPARTA coupled to an external code through preCICE (package PRECICE, command "fix precice")
+
+What this example does
+----------------------
+The 2-D circle flow of examples/adjust_temp (Ar at 2634 m/s, 25k particles, grid adaptation) with the wall
+temperature of every surface element computed OUTSIDE SPARTA by a partner program and exchanged through the
+preCICE coupling library (https://precice.org):
+
+  SPARTA  --HeatFlux (etot, averaged over 250 steps)-->  partner_radeq.py  --Temperature-->  SPARTA
+
+partner_radeq.py applies exactly the radiative-equilibrium law of SPARTA's own "fix surf/temp"
+(T = (q/(0.9 sigma))^1/4, T = 100 K when q <= 1e-6 W/m2), so this coupled run reproduces
+examples/adjust_temp/in.circle.adjust bit for bit (same seed, same number of MPI ranks): see the shipped logs.
+Replace partner_radeq.py by your own solver (any language with a preCICE binding) to couple real physics.
+
+Files
+-----
+in.circle.radeq              SPARTA input; starts the partner itself with the "shell" command, then "fix precice"
+partner_radeq.py             the partner (needs python3 with pyprecice >= 3: pip install pyprecice)
+partner.sh                   starts the partner detached from the MPI job environment of the SPARTA rank
+precice-config.xml           serial-explicit scheme, 8 time windows, SPARTA first, partner second
+precice-config-implicit.xml  serial-implicit (Aitken on Temperature, tolerance 0.15, <= 10 iterations per window)
+circle.surf, ar.species, ar.vss   data files
+run.sh                       convenience launcher
+log.*                        reference logs from the machine the example was made on
+
+Running
+-------
+  mpirun -np 4 spa_mac_mpi -in in.circle.radeq
+  mpirun -np 4 spa_mac_mpi -in in.circle.radeq -var config precice-config-implicit.xml
+  mpirun -np 4 spa_mac_mpi -in in.circle.radeq -var python /path/to/venv/bin/python   (python with pyprecice)
+
+Both processes must run in this directory (preCICE handshake files in precice-run/). The "run 100000" is ended
+by the coupling scheme after 8 windows (2000 steps). The partner's output is in partner.out.
+
+Notes
+-----
+* The implicit scheme's tolerance (0.15) is deliberately above the DSMC sampling noise of a 250-step window
+  (about 17 % per-element flux scatter here); with a tighter tolerance the iterations never converge, because every
+  iteration re-samples the flow (fix precice does not roll particles back). Raise Nevery for lower noise.
+* With SPARTA as the first participant, the partner must provide the initial temperature (exchange
+  initialize="true"); the fix's "init"/"initread" keywords cover other layouts. See doc/fix_precice.txt.
+* Transport is sockets; preCICE's MPI-ports transport does not connect under Open MPI 5 on macOS.

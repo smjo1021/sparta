@@ -1,0 +1,58 @@
+=================== T8.1 circle np=1 (fix balance active, explicit surfs)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle in=in.native np=1 tag=native exit=0
+Loop time of 0.567334 on 1 procs for 2000 steps with 25144 particles
+coupled circle np=1 tag=coupled sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 0.603348 on 1 procs for 2000 steps with 25144 particles
+PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+last block (step 2000) attribute col(s) not compared: native ['702.85042380212087'], coupled ['678.68233582718312'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T8.1 circle np=2 (fix balance active, explicit surfs)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle in=in.native np=2 tag=native exit=0
+Loop time of 0.313778 on 2 procs for 2000 steps with 25186 particles
+coupled circle np=2 tag=coupled sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 0.316472 on 2 procs for 2000 steps with 25186 particles
+PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+last block (step 2000) attribute col(s) not compared: native ['667.78060614672449'], coupled ['656.16403804908987'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T8.1 circle np=4 (fix balance active, explicit surfs)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle in=in.native np=4 tag=native exit=0
+Loop time of 0.1762 on 4 procs for 2000 steps with 25091 particles
+coupled circle np=4 tag=coupled sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 0.185274 on 4 procs for 2000 steps with 25091 particles
+PARTNER: finished after 8 windows
+dump columns compared: 850 values, identical
+last block (step 2000) attribute col(s) not compared: native ['680.28432603385068'], coupled ['693.14363808844519'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T8.2 sphere np=4 (distributed surfs + fix balance, ownership check live)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/sphere in=in.native np=4 tag=native exit=0
+Loop time of 2.47593 on 4 procs for 2000 steps with 29008 particles
+coupled sphere np=4 tag=coupled sparta_exit=0 partner_exit=0
+Fix precice: coupling finished at step 2000, stopping run
+Loop time of 2.38097 on 4 procs for 2000 steps with 29008 particles
+PARTNER: finished after 8 windows
+dump columns compared: 5100 values, identical
+last block (step 2000) attribute col(s) not compared: native ['823.19203485584194'], coupled ['766.05403379274185'] (surf 1)
+stats rows identical: 9 rows
+T5 RESULT: PASS
+=================== T8.3 circle np=4 over m2n:mpi (vs the sockets run above)
+coupled circle np=4 tag=mpi sparta_exit=137 partner_exit=1
+Traceback (most recent call last):
+  File "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/tools/compare_dumps.py", line 79, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/tools/compare_dumps.py", line 47, in main
+    A, B = parse_dump(args.a), parse_dump(args.b)
+                               ~~~~~~~~~~^^^^^^^^
+  File "/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/tools/compare_dumps.py", line 14, in parse_dump
+    with open(path) as f:
+         ~~~~^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase8/cases/circle/run_mpi_np4/dump.surf.txt'
+T8 MATRIX FAIL=1

@@ -1,0 +1,82 @@
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_circle in=in.case np=1 tag=a exit=0
+Loop time of 0.593247 on 1 procs for 2000 steps with 25144 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_circle in=in.case np=1 tag=b exit=0
+Loop time of 0.576802 on 1 procs for 2000 steps with 25144 particles
+--- compare adjust_circle np=1 dump:
+OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+--- compare adjust_circle np=1 stats (CPU column removed):
+OK: identical (       9 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_circle in=in.case np=4 tag=a exit=0
+Loop time of 0.236456 on 4 procs for 2000 steps with 25113 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_circle in=in.case np=4 tag=b exit=0
+Loop time of 0.237191 on 4 procs for 2000 steps with 25113 particles
+--- compare adjust_circle np=4 dump:
+OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+--- compare adjust_circle np=4 stats (CPU column removed):
+OK: identical (       9 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_sphere in=in.case np=1 tag=a exit=0
+Loop time of 7.54115 on 1 procs for 2000 steps with 28975 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_sphere in=in.case np=1 tag=b exit=0
+Loop time of 7.36371 on 1 procs for 2000 steps with 28975 particles
+--- compare adjust_sphere np=1 dump:
+OK: 9 blocks, 2700 rows compared, max |diff| = 0.000e+00
+--- compare adjust_sphere np=1 stats (CPU column removed):
+OK: identical (       9 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_sphere in=in.case np=4 tag=a exit=0
+Loop time of 2.54403 on 4 procs for 2000 steps with 28825 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/adjust_sphere in=in.case np=4 tag=b exit=0
+Loop time of 2.50815 on 4 procs for 2000 steps with 28825 particles
+--- compare adjust_sphere np=4 dump:
+OK: 9 blocks, 2700 rows compared, max |diff| = 0.000e+00
+--- compare adjust_sphere np=4 stats (CPU column removed):
+OK: identical (       9 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/custom_file in=in.case np=1 tag=a exit=0
+Loop time of 0.002509 on 1 procs for 2000 steps with 43 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/custom_file in=in.case np=1 tag=b exit=0
+Loop time of 0.00277 on 1 procs for 2000 steps with 43 particles
+--- compare custom_file np=1 dump:
+OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+--- compare custom_file np=1 stats (CPU column removed):
+OK: identical (      21 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/custom_file in=in.case np=4 tag=a exit=0
+Loop time of 0.004735 on 4 procs for 2000 steps with 31 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/custom_file in=in.case np=4 tag=b exit=0
+Loop time of 0.006128 on 4 procs for 2000 steps with 31 particles
+--- compare custom_file np=4 dump:
+OK: 9 blocks, 450 rows compared, max |diff| = 0.000e+00
+--- compare custom_file np=4 stats (CPU column removed):
+OK: identical (      21 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/emit_surf in=in.case np=1 tag=a exit=0
+Loop time of 0.028123 on 1 procs for 300 steps with 14963 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/emit_surf in=in.case np=1 tag=b exit=0
+Loop time of 0.027969 on 1 procs for 300 steps with 14963 particles
+--- compare emit_surf np=1 dump:
+OK: 4 blocks, 200 rows compared, max |diff| = 0.000e+00
+--- compare emit_surf np=1 stats (CPU column removed):
+OK: identical (       4 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/emit_surf in=in.case np=4 tag=a exit=0
+Loop time of 0.010674 on 4 procs for 300 steps with 15084 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/emit_surf in=in.case np=4 tag=b exit=0
+Loop time of 0.010942 on 4 procs for 300 steps with 15084 particles
+--- compare emit_surf np=4 dump:
+OK: 4 blocks, 200 rows compared, max |diff| = 0.000e+00
+--- compare emit_surf np=4 stats (CPU column removed):
+OK: identical (       4 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/sphere_dist in=in.case np=1 tag=a exit=0
+Loop time of 1.33419 on 1 procs for 1000 steps with 72780 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/sphere_dist in=in.case np=1 tag=b exit=0
+Loop time of 1.32961 on 1 procs for 1000 steps with 72780 particles
+--- compare sphere_dist np=1 dump:
+OK: 5 blocks, 6000 rows compared, max |diff| = 0.000e+00
+--- compare sphere_dist np=1 stats (CPU column removed):
+OK: identical (      11 lines)
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/sphere_dist in=in.case np=4 tag=a exit=0
+Loop time of 0.452959 on 4 procs for 1000 steps with 73254 particles
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase1/cases/sphere_dist in=in.case np=4 tag=b exit=0
+Loop time of 0.450505 on 4 procs for 1000 steps with 73254 particles
+--- compare sphere_dist np=4 dump:
+OK: 5 blocks, 6000 rows compared, max |diff| = 0.000e+00
+--- compare sphere_dist np=4 stats (CPU column removed):
+OK: identical (      11 lines)
+T1.2 overall FAIL=0
+script exit=0

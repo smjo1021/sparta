@@ -1,0 +1,6 @@
+slab explicit seed1 exit=0 60 advances; PARTNER: finished after 60 windows (substeps per window: 43)
+slab explicit seed2 exit=0 60 advances; PARTNER: finished after 60 windows (substeps per window: 43)
+slab explicit seed3 exit=0 60 advances; PARTNER: finished after 60 windows (substeps per window: 43)
+slab explicit seed4 exit=0 60 advances; PARTNER: finished after 60 windows (substeps per window: 43)
+/bin/bash: line 1: 18586 Killed: 9               perl -e 'alarm 1800; exec @ARGV' /Users/ay807100/homebrew/bin/mpirun -np 1 $SPA -in in.coupled -log log.sparta > sparta.out 2>&1
+slab explicit seed5 exit=137 50 advances; PARTNER: finished after 60 windows (substeps per window: 43)

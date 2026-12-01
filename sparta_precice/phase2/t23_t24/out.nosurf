@@ -1,0 +1,16 @@
+SPARTA (27 Aug 2026)
+Running on 1 MPI task(s)
+Created orthogonal box = (-0.2 0 -0.5) to (0.65 0.4 0.5)
+Created 450 child grid cells
+  CPU time = 0.000169 secs
+  create/ghost percent = 69.8225 30.1775
+ERROR: Cannot use fix precice with no surfs defined (/Users/ay807100/Documents/Codebase/sparta_new/sparta/src/PRECICE/fix_precice.cpp:53)
+Last command: fix                 pc precice all 250 precice-config.xml SPARTA SPARTA-Mesh
+--------------------------------------------------------------------------
+
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-CECSH7WH66J0LX-98195@1,0]
+   Exit code:    1
+--------------------------------------------------------------------------

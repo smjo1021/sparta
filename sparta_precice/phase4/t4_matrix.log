@@ -1,0 +1,149 @@
+=================== circle in.coupled np=4 mode=access
+case=circle in=in.coupled np=4 mode=access sparta_exit=0 partner_exit=0
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.09808 on 4 procs for 1000 steps with 22097 particles
+PARTNER: mode access, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.434620145230e+03 sum(HeatFlow)=3.434620145230e+03 c_qsum=3.434620145230e+03 rel=1.3e-16/0.0e+00 OK
+window 2 step 500: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.652207328076e+03 sum(HeatFlow)=2.652207328076e+03 c_qsum=2.652207328076e+03 rel=3.4e-16/3.4e-16 OK
+window 3 step 750: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.281075827964e+03 sum(HeatFlow)=2.281075827964e+03 c_qsum=2.281075827964e+03 rel=2.0e-16/2.0e-16 OK
+window 4 step 1000: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.039074918960e+03 sum(HeatFlow)=2.039074918960e+03 c_qsum=2.039074918960e+03 rel=3.3e-16/1.1e-16 OK
+T4 RESULT: PASS (200 rows compared)
+=================== circle in.coupled np=1 mode=mesh
+case=circle in=in.coupled np=1 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.240736 on 1 procs for 1000 steps with 22013 particles
+PARTNER: mode mesh, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.415174806933e+03 sum(HeatFlow)=3.415174806933e+03 c_qsum=3.415174806933e+03 rel=1.3e-16/0.0e+00 OK
+window 2 step 500: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.715437190408e+03 sum(HeatFlow)=2.715437190408e+03 c_qsum=2.715437190408e+03 rel=1.7e-16/0.0e+00 OK
+window 3 step 750: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.313690207060e+03 sum(HeatFlow)=2.313690207060e+03 c_qsum=2.313690207060e+03 rel=2.0e-16/0.0e+00 OK
+window 4 step 1000: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.074014832967e+03 sum(HeatFlow)=2.074014832967e+03 c_qsum=2.074014832967e+03 rel=0.0e+00/0.0e+00 OK
+T4 RESULT: PASS (200 rows compared)
+=================== circle in.coupled np=4 mode=mesh
+case=circle in=in.coupled np=4 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.102729 on 4 procs for 1000 steps with 22097 particles
+PARTNER: mode mesh, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.434620145230e+03 sum(HeatFlow)=3.434620145230e+03 c_qsum=3.434620145230e+03 rel=2.6e-16/1.3e-16 OK
+window 2 step 500: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.652207328076e+03 sum(HeatFlow)=2.652207328076e+03 c_qsum=2.652207328076e+03 rel=3.4e-16/1.7e-16 OK
+window 3 step 750: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.281075827964e+03 sum(HeatFlow)=2.281075827964e+03 c_qsum=2.281075827964e+03 rel=4.0e-16/2.0e-16 OK
+window 4 step 1000: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.039074918960e+03 sum(HeatFlow)=2.039074918960e+03 c_qsum=2.039074918960e+03 rel=0.0e+00/0.0e+00 OK
+T4 RESULT: PASS (200 rows compared)
+=================== circle in.coupled.distributed np=4 mode=access
+case=circle in=in.coupled.distributed np=4 mode=access sparta_exit=0 partner_exit=0
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.097663 on 4 procs for 1000 steps with 22097 particles
+PARTNER: mode access, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.434620145230e+03 sum(HeatFlow)=3.434620145230e+03 c_qsum=3.434620145230e+03 rel=1.3e-16/0.0e+00 OK
+window 2 step 500: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.652207328076e+03 sum(HeatFlow)=2.652207328076e+03 c_qsum=2.652207328076e+03 rel=3.4e-16/3.4e-16 OK
+window 3 step 750: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.281075827964e+03 sum(HeatFlow)=2.281075827964e+03 c_qsum=2.281075827964e+03 rel=2.0e-16/2.0e-16 OK
+window 4 step 1000: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.039074918960e+03 sum(HeatFlow)=2.039074918960e+03 c_qsum=2.039074918960e+03 rel=3.3e-16/1.1e-16 OK
+T4 RESULT: PASS (200 rows compared)
+=================== circle in.coupled.distributed np=4 mode=mesh
+case=circle in=in.coupled.distributed np=4 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 50 vertices on mesh SPARTA-Mesh (2-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.098918 on 4 procs for 1000 steps with 22097 particles
+PARTNER: mode mesh, 50 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 2, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.434620145230e+03 sum(HeatFlow)=3.434620145230e+03 c_qsum=3.434620145230e+03 rel=2.6e-16/1.3e-16 OK
+window 2 step 500: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.652207328076e+03 sum(HeatFlow)=2.652207328076e+03 c_qsum=2.652207328076e+03 rel=3.4e-16/1.7e-16 OK
+window 3 step 750: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.281075827964e+03 sum(HeatFlow)=2.281075827964e+03 c_qsum=2.281075827964e+03 rel=4.0e-16/2.0e-16 OK
+window 4 step 1000: 50 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.039074918960e+03 sum(HeatFlow)=2.039074918960e+03 c_qsum=2.039074918960e+03 rel=0.0e+00/0.0e+00 OK
+T4 RESULT: PASS (200 rows compared)
+=================== sphere in.coupled np=1 mode=access
+case=sphere in=in.coupled np=1 mode=access sparta_exit=0 partner_exit=0
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 2.365 on 1 procs for 1000 steps with 27953 particles
+PARTNER: mode access, 300 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 3, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=4.154706077754e+02 sum(HeatFlow)=4.154706077754e+02 c_qsum=4.154706077754e+02 rel=2.7e-16/0.0e+00 OK
+window 2 step 500: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.377920568606e+02 sum(HeatFlow)=3.377920568606e+02 c_qsum=3.377920568606e+02 rel=1.7e-16/0.0e+00 OK
+window 3 step 750: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.590920425623e+02 sum(HeatFlow)=3.590920425623e+02 c_qsum=3.590920425623e+02 rel=0.0e+00/0.0e+00 OK
+window 4 step 1000: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.920010719156e+02 sum(HeatFlow)=2.920010719156e+02 c_qsum=2.920010719156e+02 rel=0.0e+00/0.0e+00 OK
+T4 RESULT: PASS (1200 rows compared)
+=================== sphere in.coupled np=4 mode=access
+case=sphere in=in.coupled np=4 mode=access sparta_exit=0 partner_exit=0
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.779235 on 4 procs for 1000 steps with 27791 particles
+PARTNER: mode access, 300 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 3, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=4.256141169811e+02 sum(HeatFlow)=4.256141169811e+02 c_qsum=4.256141169811e+02 rel=0.0e+00/2.7e-16 OK
+window 2 step 500: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.520068549901e+02 sum(HeatFlow)=3.520068549901e+02 c_qsum=3.520068549901e+02 rel=3.2e-16/3.2e-16 OK
+window 3 step 750: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.383100123389e+02 sum(HeatFlow)=3.383100123389e+02 c_qsum=3.383100123389e+02 rel=0.0e+00/1.7e-16 OK
+window 4 step 1000: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.094568801528e+02 sum(HeatFlow)=3.094568801528e+02 c_qsum=3.094568801528e+02 rel=7.3e-16/7.3e-16 OK
+T4 RESULT: PASS (1200 rows compared)
+=================== sphere in.coupled np=1 mode=mesh
+case=sphere in=in.coupled np=1 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 2.3673 on 1 procs for 1000 steps with 27953 particles
+PARTNER: mode mesh, 300 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 3, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=4.154706077754e+02 sum(HeatFlow)=4.154706077754e+02 c_qsum=4.154706077754e+02 rel=2.7e-16/0.0e+00 OK
+window 2 step 500: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.377920568606e+02 sum(HeatFlow)=3.377920568606e+02 c_qsum=3.377920568606e+02 rel=1.7e-16/0.0e+00 OK
+window 3 step 750: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.590920425623e+02 sum(HeatFlow)=3.590920425623e+02 c_qsum=3.590920425623e+02 rel=0.0e+00/0.0e+00 OK
+window 4 step 1000: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=2.920010719156e+02 sum(HeatFlow)=2.920010719156e+02 c_qsum=2.920010719156e+02 rel=0.0e+00/0.0e+00 OK
+T4 RESULT: PASS (1200 rows compared)
+=================== sphere in.coupled np=4 mode=mesh
+case=sphere in=in.coupled np=4 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.761849 on 4 procs for 1000 steps with 27791 particles
+PARTNER: mode mesh, 300 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 3, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=4.256141169811e+02 sum(HeatFlow)=4.256141169811e+02 c_qsum=4.256141169811e+02 rel=1.3e-16/1.3e-16 OK
+window 2 step 500: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.520068549901e+02 sum(HeatFlow)=3.520068549901e+02 c_qsum=3.520068549901e+02 rel=0.0e+00/1.6e-16 OK
+window 3 step 750: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.383100123389e+02 sum(HeatFlow)=3.383100123389e+02 c_qsum=3.383100123389e+02 rel=1.7e-16/1.7e-16 OK
+window 4 step 1000: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.094568801528e+02 sum(HeatFlow)=3.094568801528e+02 c_qsum=3.094568801528e+02 rel=5.5e-16/5.5e-16 OK
+T4 RESULT: PASS (1200 rows compared)
+=================== sphere in.coupled.distributed np=4 mode=mesh
+case=sphere in=in.coupled.distributed np=4 mode=mesh sparta_exit=0 partner_exit=0
+Fix precice: registered 300 vertices on mesh SPARTA-Mesh (3-d)
+Fix precice: coupling finished at step 1000, stopping run
+Loop time of 0.762651 on 4 procs for 1000 steps with 27791 particles
+PARTNER: mode mesh, 300 vertices, data ['HeatFlux', 'Pressure', 'Shear', 'MassFlux', 'HeatFlow'] dims [1, 1, 3, 1, 1]
+PARTNER: finished after 4 windows
+window 1 step 250: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=4.256141169811e+02 sum(HeatFlow)=4.256141169811e+02 c_qsum=4.256141169811e+02 rel=1.3e-16/1.3e-16 OK
+window 2 step 500: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.520068549901e+02 sum(HeatFlow)=3.520068549901e+02 c_qsum=3.520068549901e+02 rel=0.0e+00/1.6e-16 OK
+window 3 step 750: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.383100123389e+02 sum(HeatFlow)=3.383100123389e+02 c_qsum=3.383100123389e+02 rel=1.7e-16/1.7e-16 OK
+window 4 step 1000: 300 rows bit-identical=True | T4.2 sum(HeatFlux*area)=3.094568801528e+02 sum(HeatFlow)=3.094568801528e+02 c_qsum=3.094568801528e+02 rel=5.5e-16/5.5e-16 OK
+T4 RESULT: PASS (1200 rows compared)
+=================== T4.4 circle np=1 uncoupled vs coupled
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase4/cases/circle in=in.uncoupled np=1 tag=uncoupled exit=0
+Loop time of 0.236517 on 1 procs for 1000 steps with 22013 particles
+OK: 5 blocks, 250 rows compared, max |diff| = 0.000e+00
+stats MISMATCH
+4a5
+> Fix  coupling finished at step 1000, stopping run
+=================== T4.4 circle np=4 uncoupled vs coupled
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase4/cases/circle in=in.uncoupled np=4 tag=uncoupled exit=0
+Loop time of 0.092374 on 4 procs for 1000 steps with 22097 particles
+OK: 5 blocks, 250 rows compared, max |diff| = 0.000e+00
+stats MISMATCH
+4a5
+> Fix  coupling finished at step 1000, stopping run
+=================== T4.4 sphere np=1 uncoupled vs coupled
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase4/cases/sphere in=in.uncoupled np=1 tag=uncoupled exit=0
+Loop time of 2.3287 on 1 procs for 1000 steps with 27953 particles
+OK: 5 blocks, 1500 rows compared, max |diff| = 0.000e+00
+stats MISMATCH
+4a5
+> Fix  coupling finished at step 1000, stopping run
+=================== T4.4 sphere np=4 uncoupled vs coupled
+case=/Users/ay807100/Documents/Codebase/sparta_new/sparta_precice/phase4/cases/sphere in=in.uncoupled np=4 tag=uncoupled exit=0
+Loop time of 0.764874 on 4 procs for 1000 steps with 27791 particles
+OK: 5 blocks, 1500 rows compared, max |diff| = 0.000e+00
+stats MISMATCH
+4a5
+> Fix  coupling finished at step 1000, stopping run
+T4 MATRIX FAIL=1
