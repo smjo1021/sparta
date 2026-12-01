@@ -41,7 +41,7 @@ endif
 
 # Package variables
 
-PACKAGE = fft python
+PACKAGE = fft python precice
 
 PACKALL = $(PACKAGE)
 

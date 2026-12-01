@@ -87,6 +87,7 @@ styles available in SPARTA:
 * :doc:`grid/check <fix_grid_check>` - check if particles are in the correct grid cell
 * :doc:`halt <fix_halt>` - stop the simulation early if a condition is met
 * :doc:`move/surf <fix_move_surf>` - move surfaces dynamically during a simulation
+* :doc:`precice <fix_precice>` - couple per-surf data to another code via preCICE
 * :doc:`print <fix_print>` - print text and variables during a simulation
 * :doc:`surf/temp <fix_surf_temp>` - compute per-surf temperatures dynamically
 * :doc:`temp/global/rescale <fix_temp_global_rescale>` - rescale particle temperatures

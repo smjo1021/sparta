@@ -1,0 +1,6 @@
+# Settings that the PRECICE package will import when SPARTA is built with it
+# (included by src/Makefile.package.settings via PRECICE/Install.sh).
+# preCICE must be discoverable by pkg-config (libprecice.pc).
+
+precice_SYSINC = $(shell pkg-config --cflags libprecice)
+precice_SYSLIB = $(shell pkg-config --libs libprecice)

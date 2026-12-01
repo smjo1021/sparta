@@ -224,6 +224,18 @@ if(PKG_VTK)
     set(SPARTA_ENABLED_TEST_SUITES ${SPARTA_ENABLED_TEST_SUITES} "vtk")
   endif()
 endif()
+if(PKG_PRECICE)
+  set(TARGET_SPARTA_PKG_PRECICE pkg_precice)
+  list(APPEND TARGET_SPARTA_PKGS ${TARGET_SPARTA_PKG_PRECICE})
+  set(SPARTA_DEFAULT_CXX_COMPILE_FLAGS -DSPARTA_PRECICE
+                                       ${SPARTA_DEFAULT_CXX_COMPILE_FLAGS})
+  # PKG_PRECICE depends on the preCICE third-party library
+  set(BUILD_PRECICE ON)
+  # the examples/precice regression suite needs the package and a Python with pyprecice on PATH
+  if(SPARTA_ENABLE_TESTING)
+    set(SPARTA_ENABLED_TEST_SUITES ${SPARTA_ENABLED_TEST_SUITES} "precice")
+  endif()
+endif()
 # ################### END PROCESS PKGS ####################
 
 # ################### BEGIN PROCESS TPLS ####################
@@ -255,6 +267,15 @@ if(BUILD_PNG)
   set(TARGET_SPARTA_BUILD_PNG PNG::PNG)
   list(APPEND TARGET_SPARTA_BUILD_TPLS ${TARGET_SPARTA_BUILD_PNG})
   set(SPARTA_DEFAULT_CXX_COMPILE_FLAGS -DSPARTA_PNG
+                                       ${SPARTA_DEFAULT_CXX_COMPILE_FLAGS})
+endif()
+
+if(BUILD_PRECICE)
+  # preCICE >= 3 (CMake config package; set precice_DIR for a non-standard install)
+  find_package(precice 3 REQUIRED CONFIG)
+  set(TARGET_SPARTA_BUILD_PRECICE precice::precice)
+  list(APPEND TARGET_SPARTA_BUILD_TPLS ${TARGET_SPARTA_BUILD_PRECICE})
+  set(SPARTA_DEFAULT_CXX_COMPILE_FLAGS -DSPARTA_PRECICE
                                        ${SPARTA_DEFAULT_CXX_COMPILE_FLAGS})
 endif()
 
