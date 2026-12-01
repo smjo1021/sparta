@@ -15,12 +15,22 @@ Replace partner_radeq.py by your own solver (any language with a preCICE binding
 
 Files
 -----
-in.circle.radeq              SPARTA input; starts the partner itself with the "shell" command, then "fix precice"
+Three inputs, each self-contained; every input starts its coupling partner itself.
+
+in.circle.radeq              2-D circle, SPARTA coupled to partner_radeq.py (needs python3 + pyprecice)
+in.sphere.radeq              the same in 3-D (300 triangles, 8 s on 1 rank); config precice-config-3d.xml
+in.circle.mirror             SPARTA coupled to SPARTA: no external code at all. Participant A starts participant B
+                             ("mirror twins"): each run's wall temperature is computed from the OTHER run's heat flux
+                             with the fix surf/temp law written as a surf-style variable + fix custom. With equal
+                             rank counts on both sides the two runs are identical and both reproduce in.circle.adjust.
+
 partner_radeq.py             the partner (needs python3 with pyprecice >= 3: pip install pyprecice)
 partner.sh                   starts the partner detached from the MPI job environment of the SPARTA rank
 precice-config.xml           serial-explicit scheme, 8 time windows, SPARTA first, partner second
 precice-config-implicit.xml  serial-implicit (Aitken on Temperature, tolerance 0.15, <= 10 iterations per window)
-circle.surf, ar.species, ar.vss   data files
+precice-config-3d.xml        the explicit scheme for the 3-D sphere
+precice-config-mirror.xml    parallel-explicit scheme for the SPARTA-SPARTA mirror case (both participants parallel)
+circle.surf, sphere.surf, ar.species, ar.vss   data files
 run.sh                       convenience launcher
 log.*                        reference logs from the machine the example was made on
 
@@ -29,6 +39,10 @@ Running
   mpirun -np 4 spa_mac_mpi -in in.circle.radeq
   mpirun -np 4 spa_mac_mpi -in in.circle.radeq -var config precice-config-implicit.xml
   mpirun -np 4 spa_mac_mpi -in in.circle.radeq -var python /path/to/venv/bin/python   (python with pyprecice)
+  mpirun -np 4 spa_mac_mpi -in in.sphere.radeq
+  mpirun -np 4 spa_mac_mpi -in in.circle.mirror -var sparta /path/to/spa_mac_mpi -var mpirun /path/to/mpirun -var np 4
+     (SPARTA-SPARTA: A on 4 ranks starts B on "np" ranks; use the same np for the exact twin property; the
+      regression logs log.*.circle.mirror were made with B on 1 rank, which is what the test harness runs)
 
 Both processes must run in this directory (preCICE handshake files in precice-run/). The "run 100000" is ended
 by the coupling scheme after 8 windows (2000 steps). The partner's output is in partner.out.
@@ -41,3 +55,6 @@ Notes
 * With SPARTA as the first participant, the partner must provide the initial temperature (exchange
   initialize="true"); the fix's "init"/"initread" keywords cover other layouts. See doc/fix_precice.txt.
 * Transport is sockets; preCICE's MPI-ports transport does not connect under Open MPI 5 on macOS.
+* in.circle.mirror: the wall law is written inline, (abs(s_qin)*(1.0/(0.9*5.670374419e-8)))^0.25, because an
+  equal-style variable referenced from another variable is passed with 15 digits (would break bit-identity) and a
+  negative leeward flux would make the power NaN. Participant B inherits every -var except "who", "other", "spawn".
